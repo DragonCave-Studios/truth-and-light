@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="refresh" content="3600" />
+  <title>Truth &amp; Light — Veritas et Lux</title>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e1e1e" />
+  <link rel="apple-touch-icon" href="logo.jpg" />
+  <style>
+    :root {
+      --bg: #fafafa; --surface: #ffffff; --text: #1a1a1a; --muted: #555555;
+      --border: #dcdcdc; --badge-bg: #f0f4f8; --badge-text: #1b365d;
+      --log-bg: #f7f7f7; --link: #1b365d;
+    }
+    body.dark {
+      --bg: #121212; --surface: #1e1e1e; --text: #eaeaea; --muted: #a0a0a0;
+      --border: #333333; --badge-bg: #263242; --badge-text: #9ec5fe;
+      --log-bg: #252525; --link: #8ab4f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: Georgia, serif; line-height: 1.65; transition: background 0.2s, color 0.2s; overflow-x: hidden; }
+    header { background: #1e1e1e; color: #eaeaea; border-bottom: 2px solid #333333; padding: 1.5rem 1rem 0; text-align: center; position: relative; }
+    .logo-wrap { display: inline-flex; flex-direction: column; align-items: center; }
+    .brand-emblem {
+      width: 78px; height: 78px; margin-bottom: 0.45rem;
+      border-radius: 50%; object-fit: cover; object-position: center;
+      border: 2px solid #c59b27; display: block;
+    }
+    .brand-title { margin: 0; font-size: 2.25rem; letter-spacing: 0.03em; color: #ffffff; }
+    .brand-motto { margin: 0.2rem 0 1rem; font-style: italic; font-size: 0.92rem; letter-spacing: 0.16em; text-transform: uppercase; color: #a8a8a8; }
+
+    .hamburger-btn {
+      display: none;
+      margin: 0 auto 0.85rem;
+      background: #2b2b2b;
+      color: #ffffff;
+      border: 1px solid #444444;
+      border-radius: 4px;
+      padding: 0.5rem 1rem;
+      font-family: sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .hamburger-icon { display: inline-flex; flex-direction: column; gap: 4px; width: 18px; }
+    .hamburger-icon span { display: block; height: 2px; width: 100%; background: #ffffff; border-radius: 1px; }
+
+    nav.main-nav { display: flex; justify-content: center; gap: 0.4rem; flex-wrap: wrap; max-width: 760px; margin: 0 auto; }
+    nav.main-nav button {
+      background: transparent; border: 1px solid transparent; border-bottom: none;
+      color: #a8a8a8; font-family: sans-serif; font-size: 0.88rem; font-weight: 600;
+      padding: 0.65rem 1rem; cursor: pointer; border-radius: 4px 4px 0 0;
+    }
+    nav.main-nav button.active { background: var(--bg); color: var(--text); border-color: var(--border); }
+
+    .controls-bar {
+      max-width: 760px; margin: 1.25rem auto 0; padding: 0.75rem 1rem;
+      background: var(--surface); border: 1px solid var(--border); font-family: sans-serif;
+      font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: space-between; align-items: center;
+    }
+    .filter-group { display: flex; gap: 0.6rem; align-items: center; flex-wrap: wrap; }
+    select, input[type="text"], textarea, button.theme-btn, button.action-btn {
+      padding: 0.45rem 0.65rem; font-size: 0.88rem; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); border-radius: 4px; min-height: 38px;
+    }
+    button.theme-btn, button.action-btn { cursor: pointer; }
+    main { max-width: 760px; margin: 1.5rem auto 3rem; padding: 0 1rem; }
+    article, .panel { background: var(--surface); border: 1px solid var(--border); padding: 2rem; margin-bottom: 1.75rem; overflow-wrap: break-word; }
+    .article-top { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
+    .meta { font-family: sans-serif; font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .relevance-badge { font-family: sans-serif; font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.6rem; border-radius: 4px; }
+    h2 { margin-top: 0.25rem; font-size: 1.5rem; line-height: 1.3; }
+    a { color: var(--link); }
+    a.cite-fact { display: inline-block; background: #1b365d; color: #fff; font-family: sans-serif; font-size: 0.75rem; font-weight: 700; padding: 0.08rem 0.42rem; border-radius: 3px; text-decoration: none; vertical-align: super; margin-left: 2px; }
+    a.cite-claim { display: inline-block; background: #f4f1ea; color: #6b5328; border: 1px dashed #bfa36f; font-family: sans-serif; font-size: 0.75rem; font-style: italic; font-weight: 600; padding: 0.05rem 0.4rem; border-radius: 3px; text-decoration: none; vertical-align: super; margin-left: 2px; }
+    .sources-section { margin-top: 1.75rem; padding-top: 1rem; border-top: 1px solid var(--border); font-family: sans-serif; font-size: 0.88rem; }
+    .sources-section h3 { font-size: 0.9rem; text-transform: uppercase; margin-bottom: 0.4rem; }
+    .sources-section ul { padding-left: 1.15rem; }
+    .accountability-box { margin-top: 1.5rem; padding: 0.9rem; background: var(--log-bg); border-left: 3px solid var(--text); font-family: sans-serif; font-size: 0.83rem; }
+    .dispute-form { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px dashed var(--border); display: none; flex-direction: column; gap: 0.5rem; }
+
+    @media (max-width: 600px) {
+      .brand-title { font-size: 1.85rem; }
+      .hamburger-btn { display: inline-flex; }
+      nav.main-nav { display: none; flex-direction: column; gap: 0.3rem; padding-bottom: 0.85rem; }
+      nav.main-nav.open { display: flex; }
+      nav.main-nav button { width: 100%; border-radius: 4px; border: 1px solid #3a3a3a; padding: 0.75rem; }
+      nav.main-nav button.active { border-color: var(--border); }
+      .controls-bar { margin: 0.75rem 0.75rem 0; flex-direction: column; align-items: stretch; }
+      .filter-group { flex-direction: column; align-items: stretch; width: 100%; }
+      select, input[type="text"], textarea, button.theme-btn { width: 100%; font-size: 16px; }
+      main { margin: 1rem auto 2rem; padding: 0 0.75rem; }
+      article, .panel { padding: 1.2rem; margin-bottom: 1.25rem; }
+      h2 { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-wrap">
+      <img class="brand-emblem" src="logo.jpg" alt="Truth &amp; Light — Veritas et Lux Seal" />
+      <h1 class="brand-title">Truth &amp; Light</h1>
+      <p class="brand-motto">Veritas et Lux</p>
+    </div>
+
+    <div>
+      <button class="hamburger-btn" aria-label="Toggle navigation menu" onclick="document.getElementById('mainNav').classList.toggle('open')">
+        <span class="hamburger-icon"><span></span><span></span><span></span></span>
+        <span>Sections</span>
+      </button>
+    </div>
+
+    <nav id="mainNav" class="main-nav">
+      <button id="tab-feed" class="active" onclick="switchView('feed'); document.getElementById('mainNav').classList.remove('open')">News Feed</button>
+      <button id="tab-citations" onclick="switchView('citations'); document.getElementById('mainNav').classList.remove('open')">All Citations Index</button>
+      <button id="tab-charter" onclick="switchView('charter'); document.getElementById('mainNav').classList.remove('open')">How We Work &amp; Corrections Charter</button>
+    </nav>
+  </header>
+
+  <div class="controls-bar">
+    <div class="filter-group" id="feedFilters">
+      <select id="topicSelect" onchange="renderView()">
+        <option value="All">All Topics</option>
+        <option value="Politics & Law">Politics &amp; Law</option>
+        <option value="Transport & Infrastructure">Transport &amp; Infrastructure</option>
+        <option value="Economy & Finance">Economy &amp; Finance</option>
+        <option value="Health & Science">Health &amp; Science</option>
+      </select>
+      <select id="regionSelect" onchange="saveRegion()">
+        <option value="All">Region: All UK</option>
+        <option value="South West">Region: South West</option>
+        <option value="South East">Region: South East</option>
+        <option value="London">Region: London</option>
+        <option value="Midlands">Region: Midlands</option>
+        <option value="East of England">Region: East of England</option>
+        <option value="North West">Region: North West</option>
+        <option value="North East">Region: North East</option>
+        <option value="Yorkshire">Region: Yorkshire</option>
+        <option value="Scotland">Region: Scotland</option>
+        <option value="Wales">Region: Wales</option>
+        <option value="Northern Ireland">Region: Northern Ireland</option>
+      </select>
+      <label style="cursor:pointer; padding: 0.25rem 0;"><input type="checkbox" id="strictRegion" onchange="renderView()"> Region Page Only</label>
+    </div>
+    <div class="filter-group">
+      <span id="refreshTimer" style="color:var(--muted); font-size:0.78rem;">Auto-refresh: 60m</span>
+      <button id="themeBtn" class="theme-btn" onclick="toggleTheme()">Dark Mode</button>
+    </div>
+  </div>
+
+  <main id="appContainer"></main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+     navigator.serviceWorker.register("./sw.js");
+   }
+  </script>
+</body>
+</html>

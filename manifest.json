@@ -1,0 +1,17 @@
+{
+  "name": "Truth & Light — Veritas et Lux",
+  "short_name": "Truth & Light",
+  "description": "Fact-first, non-partisan news synthesis with transparent citations.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1e1e1e",
+  "theme_color": "#1e1e1e",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

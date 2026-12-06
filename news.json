@@ -1,0 +1,49 @@
+{
+  "updated_gmt": "06 Dec 2026, 19:25 GMT",
+  "articles": [
+    {
+      "headline": "UK Subscription Auto-Renewal Rules Confirmed for January 2027",
+      "public_impact": 88,
+      "scope": "UK National",
+      "region": "All",
+      "body_html": "<p>Under the Digital Markets, Competition and Consumers Act 2024, new UK rules governing subscription contracts take effect on 1 January 2027 <a class=\"cite-fact\" href=\"https://legislation.gov.uk\" target=\"_blank\">[1]</a> <a class=\"cite-fact\" href=\"https://www.gov.uk\" target=\"_blank\">[2]</a>. Businesses offering online sign-ups must provide a straightforward online cancellation mechanism <a class=\"cite-fact\" href=\"https://legislation.gov.uk\" target=\"_blank\">[1]</a>.</p><p>Consumer groups estimate the rules will save UK households hundreds of millions of pounds annually <a class=\"cite-claim\" href=\"https://which.co.uk\" target=\"_blank\">[a]</a>, while trade bodies state that reminder requirements will raise compliance costs for smaller publishers <a class=\"cite-claim\" href=\"https://newsmediauk.org\" target=\"_blank\">[b]</a>.</p>",
+      "verified_sources": [
+        {"id": "1", "label": "UK Legislation — Digital Markets, Competition and Consumers Act 2024", "url": "https://legislation.gov.uk"},
+        {"id": "2", "label": "GOV.UK — Subscription Contracts Guidance", "url": "https://www.gov.uk"}
+      ],
+      "claim_sources": [
+        {"id": "a", "label": "Consumer Advocacy Estimate — Household Savings Projection", "url": "https://which.co.uk"},
+        {"id": "b", "label": "Publishing Trade Body — Compliance Cost Commentary", "url": "https://newsmediauk.org"}
+      ],
+      "changelog": "Initial test synthesis published. No corrections logged."
+    },
+    {
+      "headline": "Wiltshire Council Approves Updated Rural Bus Route Timetable",
+      "public_impact": 64,
+      "scope": "UK Regional",
+      "region": "South West",
+      "body_html": "<p>Wiltshire Council confirmed revised weekday bus timetables connecting Trowbridge, Bath, and Salisbury starting next month <a class=\"cite-fact\" href=\"https://wiltshire.gov.uk\" target=\"_blank\">[1]</a> <a class=\"cite-fact\" href=\"https://bbc.co.uk\" target=\"_blank\">[2]</a>. Evening services on two commuter routes will run until 22:30 <a class=\"cite-fact\" href=\"https://wiltshire.gov.uk\" target=\"_blank\">[1]</a>.</p><p>Local transport campaigners stated that lower fares are still needed to boost passenger numbers <a class=\"cite-claim\" href=\"https://bbc.co.uk\" target=\"_blank\">[a]</a>.</p>",
+      "verified_sources": [
+        {"id": "1", "label": "Wiltshire Council — Transport Press Notice", "url": "https://wiltshire.gov.uk"},
+        {"id": "2", "label": "BBC News Wiltshire — Timetable Update Report", "url": "https://bbc.co.uk"}
+      ],
+      "claim_sources": [
+        {"id": "a", "label": "Local Campaign Group Statement — Fare Reduction Call", "url": "https://bbc.co.uk"}
+      ],
+      "changelog": "Initial test synthesis published. No corrections logged."
+    },
+    {
+      "headline": "Tyne and Wear Metro Announces Weekend Track Maintenance Closures",
+      "public_impact": 68,
+      "scope": "UK Regional",
+      "region": "North East",
+      "body_html": "<p>Nexus confirmed scheduled weekend engineering closures between Newcastle Central and South Shields for overhead line upgrades <a class=\"cite-fact\" href=\"https://nexus.org.uk\" target=\"_blank\">[1]</a> <a class=\"cite-fact\" href=\"https://bbc.co.uk\" target=\"_blank\">[2]</a>. Replacement bus services will operate every 15 minutes during closure hours <a class=\"cite-fact\" href=\"https://nexus.org.uk\" target=\"_blank\">[1]</a>.</p>",
+      "verified_sources": [
+        {"id": "1", "label": "Nexus — Metro Service Disruption Bulletin", "url": "https://nexus.org.uk"},
+        {"id": "2", "label": "BBC News Tyne & Wear — Engineering Works Summary", "url": "https://bbc.co.uk"}
+      ],
+      "claim_sources": [],
+      "changelog": "Initial test synthesis published. No corrections logged."
+    }
+  ]
+}
