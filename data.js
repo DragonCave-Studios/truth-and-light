@@ -1,6 +1,262 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "10 Dec 2026, 04:47 GMT",
+  "updated_gmt": "10 Dec 2026, 20:25 GMT",
   "articles": [
+    {
+      "headline": "UK Implements Blanket Visa Suspension for Eritrean Nationals",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Home Office has suspended visitor visas for all nationals from Eritrea, marking the first time the United Kingdom has enacted a blanket travel ban against an entire country. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+            }
+          ]
+        },
+        {
+          "text": "Government officials stated that the measure was implemented in direct response to the Eritrean government's refusal to accept the return of convicted criminals and individuals whose asylum applications were rejected. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Eritrean nationals blocked from visiting UK after row over migrant returns",
+          "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 20:25 GMT"
+    },
+    {
+      "headline": "Police Scotland Charges Three Men in Organised Sexual Assault Inquiry",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "Three men have been arrested and formally charged following a police investigation into eighteen allegations of organised drug-facilitated sexual assault targeting women in Scotland. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
+            }
+          ]
+        },
+        {
+          "text": "Law enforcement agencies have described the scale of the alleged offences as significant as inquiries into the connected incidents continue. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Police investigating drugging and sexual assault of 18 women in Scotland",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three men charged as police investigate alleged drugging and sexual assault of 18 women",
+          "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Three men charged as police investigate alleged drugging and sexual assault of 18 women",
+          "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 20:25 GMT"
+    },
+    {
+      "headline": "Hospital Influenza Cases Reach Highest Level Since 2021",
+      "topic": "Health & Science",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The number of patients admitted to hospitals in England with influenza has risen to 5,793, marking the highest recorded total since 2021. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Health service representatives have issued warnings regarding severe operational pressures across healthcare facilities during the winter period. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Flu cases in hospital hit record high as NHS warns of tough winter",
+          "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 20:25 GMT"
+    },
+    {
+      "headline": "Broadcaster Eamonn Holmes Dies Aged 67",
+      "topic": "Health & Science",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Television presenter Eamonn Holmes has died at the age of 67 following a career spanning several decades on British broadcasting networks. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
+            }
+          ]
+        },
+        {
+          "text": "Holmes was widely recognised for anchoring major daytime television programmes including GMTV and This Morning. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — TV presenter Eamonn Holmes dies aged 67",
+          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Eamonn Holmes, breakfast TV host, dies aged 67",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 20:25 GMT"
+    },
+    {
+      "headline": "Simeon Barclay Receives Turner Prize for M62 Performance Artwork",
+      "topic": "Politics & Law",
+      "public_impact": 20,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Artist Simeon Barclay has won the 2026 Turner Prize for his video and performance installation focusing on regional landscape and masculinity. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The winning entry, titled The Ruin, incorporates elements inspired by a night drive along the M62 motorway originating from Huddersfield. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
+        },
+        {
+          "id": "2",
+          "label": "BBC UK News — Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 20:25 GMT"
+    },
     {
       "headline": "UK Government Announces Funding Overhaul for Maternity Services in England",
       "topic": "Health & Science",
@@ -1037,288 +1293,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "British Men Freed Following Eighteen Years of Detention in Dubai",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two British men have been released and returned to the United Kingdom after spending 18 years in a Dubai prison following extended detentions beyond their original sentences. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        },
-        {
-          "text": "Their repatriation followed diplomatic interventions by the UK government after authorities in the United Arab Emirates prolonged their confinement past their completed terms. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two British men freed after 18 years in Dubai prison",
-          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two British men freed after 18 years in Dubai prison",
-          "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "Metropolitan Police Review Specific Aspect of Lucy Letby Investigation",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Metropolitan Police have been requested to examine a specific aspect of the original investigation surrounding convicted serial killer nurse Lucy Letby. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        },
-        {
-          "text": "Authorities confirmed that the inquiry focuses narrowly on one distinct component of the wider review into the historic case. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police probe part of Lucy Letby investigation",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Specific aspect' of Lucy Letby convictions being investigated by Met Police",
-          "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "Arrests Made Following Migrant Fatality During English Channel Crossing",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men have been arrested by Kent Police on suspicion of manslaughter following an incident in the English Channel that resulted in the death of a young girl. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        },
-        {
-          "text": "The arrests coincide with increased small boat arrivals across the Channel, reflecting ongoing cross-border security challenges. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men arrested after girl dies crossing Channel",
-          "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "2",
-          "label": "Sky News UK — Two arrested over Channel death of 11-year-old girl",
-          "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "Body of Missing Child Recovered from Surrey Pond",
-      "topic": "Health & Science",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Surrey Police confirmed that the body of a young child reported missing has been discovered in a pond in Guildford. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement officials stated that the death is currently being treated as unexplained but not suspicious while investigations continue. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Body of missing child found in pond, say police",
-          "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Body of missing four-year-old found in pond",
-          "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "Manchester City Financial Judgment Published Following Independent Commission Review",
-      "topic": "Economy & Finance",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Premier League has published a 958-page judgment detailing findings from an independent commission regarding financial rule breaches by Manchester City. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        },
-        {
-          "text": "The document asserts that at least nine senior figures at the club were aware of disguised funding schemes, though the owner was not implicated. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            },
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Manchester City released a statement maintaining that the ruling contains material errors of law and fact. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "claim",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man City financial breaches judgment",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "2",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
     }
   ]
 };
