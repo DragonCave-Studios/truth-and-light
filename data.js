@@ -1,6 +1,317 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "09 Dec 2026, 01:12 GMT",
+  "updated_gmt": "10 Dec 2026, 04:47 GMT",
   "articles": [
+    {
+      "headline": "UK Government Announces Funding Overhaul for Maternity Services in England",
+      "topic": "Health & Science",
+      "public_impact": 82,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The government has committed a financial package to address standards within maternity and neonatal care across England ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
+            }
+          ]
+        },
+        {
+          "text": "The initiative aims to introduce named midwives and improve urgent triage assessments within a ten-year timeframe ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
+            }
+          ]
+        },
+        {
+          "text": "However, independent campaigners have expressed skepticism regarding the long-term efficacy of the proposed structural measures ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Every pregnant woman in England to have named midwife in maternity overhaul",
+          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Health secretary pledges £70m to help end maternity care inequalities within 10 years",
+          "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Every pregnant woman in England to have named midwife in maternity overhaul",
+          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
+    {
+      "headline": "Investment Firm Hargreaves Lansdown Confirms Client Data Compromised in Cyber Attack",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Investment firm Hargreaves Lansdown has confirmed that personal information and account details were accessed by unauthorized actors in a security incident ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
+            }
+          ]
+        },
+        {
+          "text": "Compromised data categories include National Insurance numbers, names, and dates of birth ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Client data obtained in cyber attack on investment firm",
+          "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
+    {
+      "headline": "Culture Secretary Warns BBC License Fee Requires Urgent Reform",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Cabinet ministers have indicated that the British Broadcasting Corporation faces institutional decline if its funding model is not modernized ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have also noted potential administrative challenges if alternative collection methods, such as council tax integration, are pursued ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — BBC will cease to exist in current form without licence fee reform",
+          "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Why the BBC and licence fee are under pressure, in six charts",
+          "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
+    {
+      "headline": "Met Office Forecasts Record Global Temperatures for Upcoming Year",
+      "topic": "Health & Science",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Meteorological projections indicate that global average temperatures are likely to reach unprecedented highs ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+            }
+          ]
+        },
+        {
+          "text": "Experts attribute the anticipated rise to a combination of long-term greenhouse gas accumulation and cyclical climate patterns ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Truly alarming: Met Office forecasts 2027 will be hottest year on record",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
+    {
+      "headline": "Labour Party Initiates Investigation Following Internal Cyber Security Incident",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Labour Party has confirmed that internal administrative and campaigning systems were impacted by a digital security incident ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+            }
+          ]
+        },
+        {
+          "text": "Party representatives stated that containment measures were implemented while assessments regarding data exposure continue ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Labour Party investigating potential hack of members' details",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Labour investigating after cyber incident hits party systems",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
+    {
+      "headline": "Arrests Made Following Attack on Member of Parliament's Constituency Office",
+      "topic": "Politics & Law",
+      "public_impact": 35,
+      "scope": "UK Regional",
+      "region": "North West",
+      "paragraphs": [
+        {
+          "text": "Police responded to an incident involving property damage at the office of Member of Parliament Christian Wakeford in Radcliffe ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Law enforcement officials confirmed that a suspect was detained following the deployment to the Greater Manchester location ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Man arrested after MP's office attacked with hammer",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "10 Dec 2026, 04:47 GMT"
+    },
     {
       "headline": "National Crime Agency uncovers widespread online networks targeting women",
       "topic": "Politics & Law",
@@ -1008,325 +1319,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "Gadi Eisenkot Announces Agreement to Form New Israeli Government",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Israeli opposition leader and Yashar party chief Gadi Eisenkot has announced the formation of a new emergency government aimed at replacing Prime Minister Benjamin Netanyahu. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-            }
-          ]
-        },
-        {
-          "text": "The proposed coalition is set to face a confidence vote in the Knesset to determine whether it secures parliamentary approval. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Eisenkot announces he can form government and oust Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "Two Arrests Made Following Migrant Fatality in the English Channel",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Kent Police have arrested two men on suspicion of manslaughter following an incident in which a young girl died during a small boat crossing in the English Channel. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        },
-        {
-          "text": "Authorities reported that hundreds of additional arrivals crossed via small boats over the weekend. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men arrested after girl dies crossing Channel",
-          "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two arrested over Channel death of 11-year-old girl",
-          "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "Metropolitan Police Examine Aspect of Lucy Letby Investigation",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Metropolitan Police have been asked to review a specific aspect of the original investigation surrounding the convictions of nurse Lucy Letby. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        },
-        {
-          "text": "The inquiry involves targeted parameters as part of ongoing evaluations into the case details. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police probe part of Lucy Letby investigation",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Specific aspect of Lucy Letby convictions being investigated by Met Police",
-          "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "Police Investigate Unexplained Death of Young Child in Surrey Pond",
-      "topic": "Politics & Law",
-      "public_impact": 35,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Surrey Police have launched an investigation after the body of a child was recovered from a pond in Guildford. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        },
-        {
-          "text": "Officers stated that the death is currently being treated as unexplained but not suspicious while inquiries continue. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Body of missing child found in pond, say police",
-          "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Body of missing four-year-old found in pond",
-          "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "British Nationals Released Following Long-Term Detention in Dubai",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two British men have returned to the United Kingdom after being released from prison in Dubai following an 18-year period of detention. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        },
-        {
-          "text": "The individuals had completed their initial custodial sentences years prior, but local authorities had extended their detention before recent government engagement facilitated their release. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two British men freed after 18 years in Dubai prison",
-          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two British men freed after 18 years in Dubai prison",
-          "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 21:35 GMT"
-    },
-    {
-      "headline": "Full Judgment Published From Independent Commission Inquiry Into Manchester City Financial Breaches",
-      "topic": "Economy & Finance",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Premier League has published the full 958-page judgment detailing an independent commission's findings on Manchester City's financial rule breaches. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        },
-        {
-          "text": "The documentation asserts that multiple senior club officials were aware of disguised funding arrangements, though the club has issued a statement characterizing the ruling as containing material errors. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged."
     }
   ]
 };
