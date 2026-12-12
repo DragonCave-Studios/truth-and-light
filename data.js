@@ -1,6 +1,300 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "12 Dec 2026, 03:51 GMT",
+  "updated_gmt": "12 Dec 2026, 19:04 GMT",
   "articles": [
+    {
+      "headline": "UK Nuclear Research Agency Suspends Operations Following Cybersecurity Breach",
+      "topic": "Health & Science",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The UK Atomic Energy Authority confirmed it has been forced to suspend a range of operations following a cybersecurity breach discovered earlier in the week. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
+            }
+          ]
+        },
+        {
+          "text": "As a precautionary measure, the authority closed some of its Microsoft services while national cybersecurity agencies assisted with the response. Officials have not yet disclosed the specific cause or identified a perpetrator behind the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
+    {
+      "headline": "Multiple Fatalities Reported Following Major Explosion at Serbian Factory",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "At least 11 people were killed and more than 1,600 injured following a powerful explosion at a state-owned defense facility near Belgrade. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+            }
+          ]
+        },
+        {
+          "text": "The blast occurred at the Prva Iskra explosives factory in Baric, triggering secondary detonations and causing structural damage to nearby residential and industrial areas. Emergency services responded overnight as authorities launched investigations into the disaster. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Serbia factory blast: What we know about the disaster and its implications",
+          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
+    {
+      "headline": "Emergency Caesarean Performed in Gaza Following Fatal Airstrike",
+      "topic": "Health & Science",
+      "public_impact": 60,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Medical personnel in Gaza successfully delivered an infant via emergency caesarean section after an overnight airstrike resulted in the deaths of the child's parents. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
+            }
+          ]
+        },
+        {
+          "text": "Doctors detected vital signs from the unborn infant following the attack on the family home and performed the procedure to save the baby after the mother succumbed to her injuries. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
+    {
+      "headline": "Man Detained Under Mental Health Act Following Attempted Kidnapping in Streatham",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 24-year-old man was arrested and subsequently detained under the Mental Health Act following an attempted abduction of a three-year-old girl in south London. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
+            }
+          ]
+        },
+        {
+          "text": "Metropolitan Police officers apprehended the suspect at an address in Greenwich after reviewing CCTV footage of the incident in Streatham. The individual remains hospitalized on medical bail. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man arrested over Streatham attempted kidnapping",
+          "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
+    {
+      "headline": "NHS Updates Pre-Operative Guidelines to Permit Water Intake",
+      "topic": "Health & Science",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The NHS has revised surgical guidelines, abandoning the traditional policy that required patients to abstain from all fluids for hours prior to undergoing operations. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
+            }
+          ]
+        },
+        {
+          "text": "Under the updated protocols, the majority of patients will be permitted to consume sips of water right up until the point of their procedure. Medical authorities indicate the change reflects more modern clinical evidence regarding patient hydration and comfort. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Outdated 'no water' advice for surgery patients scrapped by NHS",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
+    {
+      "headline": "Police Recover Cannabis Haul in Peterhead Property Raid",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "A 66-year-old man has appeared in court following a police operation that recovered a quantity of illegal substances from a residential property in Peterhead. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
+            }
+          ]
+        },
+        {
+          "text": "Officers executing the search warrant seized an estimated £150,000 worth of cannabis during the raid. Local law enforcement inquiries into the supply network remain ongoing. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Man, 66, in court after police seize £150,000 cannabis haul",
+          "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 19:04 GMT"
+    },
     {
       "headline": "Global Data Exposure Incident Affects Ryanair Customers and Passport Systems",
       "topic": "Politics & Law",
@@ -889,315 +1183,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "UK receives initial gas delivery following maritime route disruptions",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Kingdom has accepted its first shipment of Qatari liquefied natural gas dispatched since regional military escalations affected key shipping lanes. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450"
-            }
-          ]
-        },
-        {
-          "text": "The delivery follows a gradual resumption of vessel movements through the Strait of Hormuz. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — UK receives first gas shipment loaded since Iran war",
-          "url": "https://news.sky.com/story/uk-receives-first-gas-tanker-loaded-since-iran-war-13621450"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "Watchdog warns thousands of students face university financial instability",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A report by the National Audit Office has indicated that numerous higher education providers across England face severe financial pressures. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.guardian.co.uk/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog"
-            }
-          ]
-        },
-        {
-          "text": "The watchdog estimates that tens of thousands of students are enrolled at institutions carrying a heightened risk of closure within the coming year. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.guardian.co.uk/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Up to 44,000 students are at universities facing closure, spending watchdog warns",
-          "url": "https://www.guardian.co.uk/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "Hospitals to Face Scrutiny Over Corridor Care Rates",
-      "topic": "Health & Science",
-      "public_impact": 88,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Health authorities in England have announced that hospitals will be subjected to new league tables and targets aimed at eliminating the practice of corridor care by December 2028. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hospitals-to-be-named-and-shamed-for-high-rates-of-corridor-care-as-government-pushes-to-end-practice-13621034"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
-            }
-          ]
-        },
-        {
-          "text": "Under the newly established measures, facilities exhibiting high frequencies of overflow placements will be publicly identified, and hospital management face dismissal if targets are not met. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hospitals-to-be-named-and-shamed-for-high-rates-of-corridor-care-as-government-pushes-to-end-practice-13621034"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Hospital bosses given one month to draw up plans to end corridor care",
-          "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Hospitals to be 'named and shamed' for high rates of corridor care",
-          "url": "https://news.sky.com/story/hospitals-to-be-named-and-shamed-for-high-rates-of-corridor-care-as-government-pushes-to-end-practice-13621034"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-          "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "Premier League Publishes Full Manchester City Judgment",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "An independent judicial commission has released a 958-page document detailing its findings regarding financial rule breaches by Manchester City. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
-            }
-          ]
-        },
-        {
-          "text": "The text indicates that multiple senior figures at the club were aware of disguised funding arrangements. In response, the club issued a statement asserting that the ruling contains material errors. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — ‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
-          "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "British Men Released After Long Detention in Dubai",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two British citizens have returned to the United Kingdom following their release from a prison in Dubai after 18 years of detention. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        },
-        {
-          "text": "The individuals had completed their initial ten-year prison terms in 2018, but their detention had been extended by local authorities prior to recent government intervention. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two British men freed after 18 years in Dubai prison",
-          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two British men freed after 18 years in Dubai prison",
-          "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "Arrests Made Following Child Fatality in English Channel",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK National",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Two men aged 23 and 26 have been arrested on suspicion of manslaughter following an incident in the English Channel that resulted in the death of a young girl. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        },
-        {
-          "text": "Kent Police confirmed the detentions as authorities reported hundreds of small boat arrivals over the weekend. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men arrested after girl dies crossing Channel",
-          "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two arrested over Channel death of 11-year-old girl",
-          "url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
     }
   ]
 };
