@@ -1,6 +1,127 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "10 Dec 2026, 20:25 GMT",
+  "updated_gmt": "12 Dec 2026, 03:51 GMT",
   "articles": [
+    {
+      "headline": "Global Data Exposure Incident Affects Ryanair Customers and Passport Systems",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        "A cybersecurity incident has compromised the personal information of 500,000 airline customers, according to an announcement by Ryanair ",
+        "Simultaneously, a security researcher reported vulnerabilities in multiple national immigration systems that allegedly exposed millions of passport and visa records, including high-profile figures ",
+        "Authorities have initiated investigations into the digital breaches, while affected organizations work to secure their networks and notify impacted individuals "
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Half a million Ryanair customers victim of cyber attack",
+          "url": "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Ryanair confirms data breach affecting 500,000 customers",
+          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+        },
+        {
+          "id": "3",
+          "label": "BBC UK News — Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Passport hack has 'implications for British security', Andy Burnham says",
+          "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 03:51 GMT"
+    },
+    {
+      "headline": "Anthony Joshua Defeats Tyson Fury by Majority Decision in Cardiff Heavyweight Bout",
+      "topic": "Economy & Finance",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        "Anthony Joshua secured victory over Tyson Fury via a 12-round majority decision during their heavyweight boxing match held in Cardiff ",
+        "The bout concluded with judges scoring the fight in favour of Joshua, earning him the vacant WBA title belt and making him a three-time world champion "
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Anthony Joshua defeats Tyson Fury by majority decision in heavyweight grudge match",
+          "url": "https://www.guardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+          "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 03:51 GMT"
+    },
+    {
+      "headline": "Death of Ethel Caterham, Britain's Oldest Recorded Resident, at Age 117",
+      "topic": "Health & Science",
+      "public_impact": 30,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        "Ethel Caterham, recognized as the world's oldest person and the oldest recorded individual in UK history, has died at the age of 117 ",
+        "Residing in a care facility in Surrey, she passed away peacefully in her sleep, according to global longevity research organizations "
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — World's oldest person, Ethel Caterham, dies aged 117",
+          "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — World’s oldest person, Ethel Caterham, dies aged 117 in England",
+          "url": "https://www.guardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey"
+        },
+        {
+          "id": "3",
+          "label": "BBC UK News — World's oldest person dies aged 117",
+          "url": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 03:51 GMT"
+    },
+    {
+      "headline": "Police Appeal for Information Following Attempted Child Abduction in South London",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        "Metropolitan Police have launched an investigation following an incident in south London where a man allegedly attempted to abduct a three-year-old girl walking with her mother ",
+        "Authorities are reviewing CCTV footage of the encounter and have urged members of the public to come forward with any relevant information to assist the search for the suspect "
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Police hunt man after alleged attempt to abduct three-year-old girl in south London",
+          "url": "https://www.guardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london"
+        },
+        {
+          "id": "2",
+          "label": "BBC England Regions — Appeal after attempted kidnap of child, 3, in street",
+          "url": "https://www.bbc.co.uk/news/articles/ck3rg0dy9358o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "12 Dec 2026, 03:51 GMT"
+    },
     {
       "headline": "UK Implements Blanket Visa Suspension for Eritrean Nationals",
       "topic": "Politics & Law",
@@ -1077,222 +1198,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "Metropolitan Police to Examine Aspect of Lucy Letby Investigation",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The Metropolitan Police have been requested to review a specific aspect of the original investigation surrounding the convictions of nurse Lucy Letby. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement agencies are currently scoping the parameters of this targeted inquiry. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police probe part of Lucy Letby investigation",
-          "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Specific aspect' of Lucy Letby convictions being investigated by Met Police",
-          "url": "https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "Surrey Police Investigate Recovery of Child's Body in Guildford Pond",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Surrey Police have recovered the body of a child from a pond in Guildford following reports of a missing minor. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        },
-        {
-          "text": "Investigators have stated that the death is currently being treated as unexplained but not suspicious while inquiries continue. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Body of missing child found in pond, say police",
-          "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Body of missing four-year-old found in pond",
-          "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "07 Dec 2026, 03:53 GMT"
-    },
-    {
-      "headline": "Manchester City Financial Judgment Details Senior Knowledge of Disguised Funding",
-      "topic": "Economy & Finance",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The full 958-page judgment from an independent commission regarding Manchester City's financial rule breaches indicates that multiple senior figures at the club were aware of disguised funding schemes. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        },
-        {
-          "text": "While the document outlines extensive internal knowledge among club executives, Manchester City disputed the findings, stating that the ruling contains material errors of law, principle, and fact. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
-          "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
-    },
-    {
-      "headline": "Gadi Eisenkot Announces New Emergency Government in Israel",
-      "topic": "Politics & Law",
-      "public_impact": 88,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Israeli opposition leader and Yashar party chief Gadi Eisenkot announced the formation of a new emergency government aimed at unseating Prime Minister Benjamin Netanyahu. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-            }
-          ]
-        },
-        {
-          "text": "A confidence vote is expected in the Knesset to determine whether the proposed coalition will secure parliamentary approval to take leadership. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Israel’s Eisenkot announces he can form government and oust Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "06 Dec 2026, 22:14 GMT"
     }
   ]
 };
