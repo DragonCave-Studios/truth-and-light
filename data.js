@@ -1,40 +1,30 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "12 Dec 2026, 19:04 GMT",
+  "updated_gmt": "13 Dec 2026, 08:17 GMT",
   "articles": [
     {
       "headline": "UK Nuclear Research Agency Suspends Operations Following Cybersecurity Breach",
-      "topic": "Health & Science",
-      "public_impact": 65,
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
       "scope": "UK National",
       "region": "All",
       "paragraphs": [
         {
-          "text": "The UK Atomic Energy Authority confirmed it has been forced to suspend a range of operations following a cybersecurity breach discovered earlier in the week. ",
+          "text": "The UK Atomic Energy Authority confirmed it has been forced to suspend a range of operations after identifying a cybersecurity breach earlier in the week. ",
           "cites": [
             {
               "id": "1",
               "type": "fact",
               "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
             }
           ]
         },
         {
-          "text": "As a precautionary measure, the authority closed some of its Microsoft services while national cybersecurity agencies assisted with the response. Officials have not yet disclosed the specific cause or identified a perpetrator behind the incident. ",
+          "text": "As a precautionary measure, the agency has closed some of its Microsoft services while officials investigate the origin and impact of the incident. ",
           "cites": [
             {
               "id": "1",
               "type": "fact",
               "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
             }
           ]
         }
@@ -44,16 +34,227 @@ const FALLBACK_DATA = {
           "id": "1",
           "label": "The Guardian UK — UK’s nuclear agency forced to suspend operations after cybersecurity breach",
           "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-incident-cybersecurity"
         }
       ],
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
+    },
+    {
+      "headline": "Regulator Investigates Auditors and Accountants Over Manchester City Financial Inflations",
+      "topic": "Economy & Finance",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The industry regulator has launched an investigation into an audit firm and four accountants following findings that Premier League club Manchester City inflated their reported income. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
+            }
+          ]
+        },
+        {
+          "text": "The inquiry will examine the responsibilities of the financial professionals involved in reviewing the club's accounts during the period in question. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Man City accountants and audit firm under investigation by watchdog",
+          "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
+    },
+    {
+      "headline": "High Court Dismisses Hundreds of Concussion Claims Against Rugby Governing Bodies",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "More than 500 legal claims brought by former rugby players alleging career-ending brain injuries have been dismissed by the High Court prior to trial. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
+            }
+          ]
+        },
+        {
+          "text": "The claimants had sought damages from rugby's governing bodies over alleged failures to protect players from repetitive head impacts, though the initial litigation has now failed to proceed. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Hundreds of head injury claims by former rugby players thrown out of court",
+          "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
+    },
+    {
+      "headline": "Escaped Zoo Tiger Captured in India After Multi-Day Search Operation",
+      "topic": "Health & Science",
+      "public_impact": 30,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A 12-year-old male tiger that escaped from an enclosure at Tamil Nadu’s Arignar Anna Zoological Park has been captured alive following an extensive search. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
+            }
+          ]
+        },
+        {
+          "text": "Authorities utilized drones, elephants, and dart-delivered tranquilizers to secure the animal after it broke out on December 5, prompting local safety alerts. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Escaped tiger in India captured alive after search involving drones and elephants",
+          "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Escaped tiger captured in India after eight-day search",
+          "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
+    },
+    {
+      "headline": "School in Preston Spent Funds on Unproven Wellness Training Technique",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "North West",
+      "paragraphs": [
+        {
+          "text": "Longridge High School in Preston allocated 10,000 pounds toward mentoring sessions utilizing a wellness framework linked to the Belief Coding brand. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
+            }
+          ]
+        },
+        {
+          "text": "The expenditure has drawn scrutiny over the allocation of educational funds toward commercial programs lacking widespread scientific validation. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — School spent £10k on mentors trained in Apprentice star's unproven technique",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — School spent £10k on mentors trained in Apprentice star's unproven technique",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
+    },
+    {
+      "headline": "Police Launch Murder Inquiry Following Discovery of Body on Disused Railway Line",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Law enforcement agencies have opened a murder investigation after a body was discovered on a disused railway line. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
+            }
+          ]
+        },
+        {
+          "text": "Investigators stated they have a strong indication of the deceased person's identity, though formal identification procedures remain pending. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Murder inquiry over body on disused railway line",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "13 Dec 2026, 08:17 GMT"
     },
     {
       "headline": "Multiple Fatalities Reported Following Major Explosion at Serbian Factory",
@@ -943,246 +1144,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "Arrests Made Following Attack on Member of Parliament's Constituency Office",
-      "topic": "Politics & Law",
-      "public_impact": 35,
-      "scope": "UK Regional",
-      "region": "North West",
-      "paragraphs": [
-        {
-          "text": "Police responded to an incident involving property damage at the office of Member of Parliament Christian Wakeford in Radcliffe ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement officials confirmed that a suspect was detained following the deployment to the Greater Manchester location ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Man arrested after MP's office attacked with hammer",
-          "url": "https://www.bbc.co.uk/news/articles/ckge3p4wy1nwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "National Crime Agency uncovers widespread online networks targeting women",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Law enforcement authorities have identified hundreds of illicit online platforms operating globally where individuals exchange instructions on facilitating sexual offenses. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hundreds-of-networks-where-men-share-tips-to-drug-and-rape-women-detected-after-gisele-pelicot-case-13621449"
-            }
-          ]
-        },
-        {
-          "text": "The coordinated international effort has resulted in dozens of arrests both within the United Kingdom and internationally. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Thousands involved in online drug rape networks, says NCA",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Hundreds of networks where men share tips to drug and rape women detected",
-          "url": "https://news.sky.com/story/hundreds-of-networks-where-men-share-tips-to-drug-and-rape-women-detected-after-gisele-pelicot-case-13621449"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "Teenager convicted of murder following investigation in South Wales",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "Wales",
-      "paragraphs": [
-        {
-          "text": "A 14-year-old boy has been found guilty of murdering another teenager whose body was discovered following a missing person report. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-found-guilty-of-murdering-14-year-old-girl-lilly-jones-13621390"
-            }
-          ]
-        },
-        {
-          "text": "The victim, also aged 14, sustained fatal stab injuries near her home in South Wales. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-found-guilty-of-murdering-14-year-old-girl-lilly-jones-13621390"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Boy, 14, found guilty of murdering teenager stabbed multiple times",
-          "url": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Boy found guilty of murdering 14-year-old girl",
-          "url": "https://news.sky.com/story/boy-found-guilty-of-murdering-14-year-old-girl-lilly-jones-13621390"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "Three teenagers arrested following fatal bus incident in Teesside",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Police have arrested three teenage boys on suspicion of murder after a 69-year-old woman was struck by a projectile thrown at a bus. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/woman-dies-after-brick-thrown-at-bus-as-three-boys-arrested-on-suspicion-of-murder-13621510"
-            }
-          ]
-        },
-        {
-          "text": "The incident occurred late Saturday evening in Thornaby, resulting in the victim dying from her injuries in hospital. ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.guardian.co.uk/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Woman dies after brick thrown at bus",
-          "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Woman dies after brick thrown at bus",
-          "url": "https://news.sky.com/story/woman-dies-after-brick-thrown-at-bus-as-three-boys-arrested-on-suspicion-of-murder-13621510"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Three teenage boys arrested on suspicion of murder after woman hit by brick thrown at Teesside bus",
-          "url": "https://www.guardian.co.uk/uk-news/2026/dec/08/three-teenage-boys-arrested-on-suspicion-of-after-woman-hit-by-brick-thrown-at-teesside-bus"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
-    },
-    {
-      "headline": "Arrests made following discovery of child's body in Surrey pond",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Two individuals have been arrested on suspicion of neglect following the recovery of a young child's body from a body of water. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-and-woman-arrested-on-suspicion-of-neglect-following-death-of-four-year-old-boy-13621304"
-            }
-          ]
-        },
-        {
-          "text": "Local police forces confirmed that a man and a woman remain in custody while inquiries into the incident continue. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-and-woman-arrested-on-suspicion-of-neglect-following-death-of-four-year-old-boy-13621304"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Two held on suspicion of neglect after boy's body found in pond",
-          "url": "https://www.bbc.co.uk/news/articles/c63eg247jdw7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Arrests after boy found dead in pond",
-          "url": "https://news.sky.com/story/man-and-woman-arrested-on-suspicion-of-neglect-following-death-of-four-year-old-boy-13621304"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "09 Dec 2026, 01:12 GMT"
     }
   ]
 };
