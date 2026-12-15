@@ -1,6 +1,301 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "13 Dec 2026, 08:17 GMT",
+  "updated_gmt": "15 Dec 2026, 11:53 GMT",
   "articles": [
+    {
+      "headline": "Financial Conduct Authority Abandons Multi-Billion Motor Finance Compensation Scheme",
+      "topic": "Economy & Finance",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Financial Conduct Authority has dropped its planned compensation scheme for motor finance agreements following calculation and data errors identified during legal challenges ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
+            }
+          ]
+        },
+        {
+          "text": "An estimated 19 million complaints were previously affected by the review into discretionary commission arrangements, with lenders and industry analysts warning that abandoning the industry-wide scheme risks creating a fragmented redress landscape ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
+            },
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Millions of drivers face possible payment delays after car finance compensation scheme axed",
+          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — UK's £9.1bn motor finance compensation scheme dropped by regulator",
+          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — UK motor finance compensation scheme abandoned in 'absolute shambles'",
+          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Business Live updates",
+          "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
+    {
+      "headline": "Independent Report Urges Radical Overhaul of England's Adult Social Care System",
+      "topic": "Politics & Law",
+      "public_impact": 90,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "An independent interim review led by Louise Casey has concluded that England's adult social care system is fundamentally flawed, describing the current framework as a dysfunctional burden heavily reliant on unpaid carers ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
+            }
+          ]
+        },
+        {
+          "text": "The report warns that state support in England remains significantly less generous than in comparable nations, leaving many individuals facing high personal care costs and the prospect of selling their homes ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Social care failings in England enough to make blood boil, says government review",
+          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Social care in England 'fundamentally flawed', Louise Casey's damning report finds",
+          "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
+    {
+      "headline": "UK Military Chief Warns of Capability Gaps as NATO Prepares for Potential Conflict",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Air Chief Marshal Sir Richard Knighton has stated that certain British defence capabilities will reach their lowest point in coming years as older equipment is retired before replacements are fully operational ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
+            }
+          ]
+        },
+        {
+          "text": "The warning coincides with broader directives for NATO allies to enhance readiness amid ongoing geopolitical tensions and security concerns involving Russia ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Some UK defence capabilities will soon be at lowest point, military chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — UK military chief warns of weakness as NATO ordered to prepare for war",
+          "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
+    {
+      "headline": "Prime Minister Defends G20 Stance on Russia Following Strategic Defeat Comments",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has defended his diplomatic approach at the G20 summit following criticism from political figures regarding remarks about Russia's invasion of Ukraine ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+            }
+          ]
+        },
+        {
+          "text": "Critics including Boris Johnson and Ben Wallace argued that comments regarding the UK not seeking a strategic defeat for Moscow represented a departure from established policy, a claim the prime minister has disputed ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Burnham insists he took a firm line on Russia at G20 despite 'strategic defeat' row",
+          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
+    {
+      "headline": "Two Arrested on Suspicion of Murder Following Death of Elderly Woman in Liverpool",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "North West",
+      "paragraphs": [
+        {
+          "text": "Merseyside Police have arrested two women on suspicion of murder following the discovery of a woman in her 80s dead at a residential property in Liverpool ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have launched a formal investigation into the circumstances surrounding the incident, with inquiries ongoing at the scene ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Two women arrested after woman in her 80s found dead",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
+    {
+      "headline": "Newcastle City Council Introduces Fines to Curb Street Harassment Filming",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "Newcastle City Council has announced new measures targeting individuals who film vulnerable people on public streets and publish the material online without consent ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
+            }
+          ]
+        },
+        {
+          "text": "The local authority stated that the practice targets vulnerable citizens for online entertainment, prompting the implementation of fines to deter such behavior ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — 'Bullies' face fines for street harassment filming",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "15 Dec 2026, 11:53 GMT"
+    },
     {
       "headline": "UK Nuclear Research Agency Suspends Operations Following Cybersecurity Breach",
       "topic": "Transport & Infrastructure",
@@ -818,332 +1113,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "10 Dec 2026, 20:25 GMT"
-    },
-    {
-      "headline": "Simeon Barclay Receives Turner Prize for M62 Performance Artwork",
-      "topic": "Politics & Law",
-      "public_impact": 20,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "Artist Simeon Barclay has won the 2026 Turner Prize for his video and performance installation focusing on regional landscape and masculinity. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "The winning entry, titled The Ruin, incorporates elements inspired by a night drive along the M62 motorway originating from Huddersfield. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize"
-        },
-        {
-          "id": "2",
-          "label": "BBC UK News — Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 20:25 GMT"
-    },
-    {
-      "headline": "UK Government Announces Funding Overhaul for Maternity Services in England",
-      "topic": "Health & Science",
-      "public_impact": 82,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The government has committed a financial package to address standards within maternity and neonatal care across England ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
-            }
-          ]
-        },
-        {
-          "text": "The initiative aims to introduce named midwives and improve urgent triage assessments within a ten-year timeframe ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
-            }
-          ]
-        },
-        {
-          "text": "However, independent campaigners have expressed skepticism regarding the long-term efficacy of the proposed structural measures ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Every pregnant woman in England to have named midwife in maternity overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Health secretary pledges £70m to help end maternity care inequalities within 10 years",
-          "url": "https://www.theguardian.com/society/2026/dec/09/inequalities-maternity-neonatal-nhs-england-uk"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Every pregnant woman in England to have named midwife in maternity overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "Investment Firm Hargreaves Lansdown Confirms Client Data Compromised in Cyber Attack",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Investment firm Hargreaves Lansdown has confirmed that personal information and account details were accessed by unauthorized actors in a security incident ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
-            }
-          ]
-        },
-        {
-          "text": "Compromised data categories include National Insurance numbers, names, and dates of birth ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Client data obtained in cyber attack on investment firm",
-          "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "Culture Secretary Warns BBC License Fee Requires Urgent Reform",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Cabinet ministers have indicated that the British Broadcasting Corporation faces institutional decline if its funding model is not modernized ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have also noted potential administrative challenges if alternative collection methods, such as council tax integration, are pursued ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — BBC will cease to exist in current form without licence fee reform",
-          "url": "https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Why the BBC and licence fee are under pressure, in six charts",
-          "url": "https://www.theguardian.com/media/2026/dec/09/why-the-bbc-and-licence-fee-are-under-pressure-in-six-charts"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Authorities warn adding BBC levy to council tax could see non-payment rise",
-          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "Met Office Forecasts Record Global Temperatures for Upcoming Year",
-      "topic": "Health & Science",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Meteorological projections indicate that global average temperatures are likely to reach unprecedented highs ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
-            }
-          ]
-        },
-        {
-          "text": "Experts attribute the anticipated rise to a combination of long-term greenhouse gas accumulation and cyclical climate patterns ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Truly alarming: Met Office forecasts 2027 will be hottest year on record",
-          "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
-    },
-    {
-      "headline": "Labour Party Initiates Investigation Following Internal Cyber Security Incident",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Labour Party has confirmed that internal administrative and campaigning systems were impacted by a digital security incident ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
-            }
-          ]
-        },
-        {
-          "text": "Party representatives stated that containment measures were implemented while assessments regarding data exposure continue ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Labour Party investigating potential hack of members' details",
-          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Labour investigating after cyber incident hits party systems",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 04:47 GMT"
     }
   ]
 };
