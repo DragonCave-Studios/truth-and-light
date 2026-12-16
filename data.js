@@ -1,6 +1,288 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "15 Dec 2026, 11:53 GMT",
+  "updated_gmt": "16 Dec 2026, 05:20 GMT",
   "articles": [
+    {
+      "headline": "Financial Conduct Authority Drops Motor Finance Compensation Scheme",
+      "topic": "Economy & Finance",
+      "public_impact": 88,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Financial Conduct Authority has dropped its planned compensation scheme for motorists affected by mis-sold car finance agreements, a project previously estimated at nine billion pounds ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
+            }
+          ]
+        },
+        {
+          "text": "Regulators stated the decision was made due to methodological errors identified in the data used to calculate potential payouts ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca"
+            }
+          ]
+        },
+        {
+          "text": "Millions of consumers seeking redress are now expected to face procedural delays and potential complications in securing compensation through alternative routes ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News — UK's £9.1bn motor finance compensation scheme dropped by regulator",
+          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — £9.1bn car finance compensation scheme scrapped: what happens with payouts?",
+          "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News — UK's £9.1bn motor finance compensation scheme dropped by regulator",
+          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "16 Dec 2026, 05:20 GMT"
+    },
+    {
+      "headline": "London Underground Tube Strikes Suspended Following Last-Minute Negotiations",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Planned industrial action by London Underground drivers that threatened widespread transport disruption ahead of the Christmas period has been suspended ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
+            }
+          ]
+        },
+        {
+          "text": "The Rail, Maritime and Transport union confirmed that upcoming 24-hour strikes were called off following conciliation talks with Transport for London management facilitated by Acas ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Pre-Christmas Tube strikes called off after talks",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — London tube drivers’ strike called off after last-minute talks",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "16 Dec 2026, 05:20 GMT"
+    },
+    {
+      "headline": "Sainsbury's Investigating Potential Customer Data Breach Following Cyber Incident",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Supermarket chain Sainsbury's has disclosed a cyber security incident affecting its Food to Order platform ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072"
+            }
+          ]
+        },
+        {
+          "text": "Preliminary internal assessments indicate that personal data including customer names, telephone numbers, and email addresses may have been accessed by unauthorized parties ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Sainsbury's hit by data breach as spate of cyber incidents continues",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Sainsbury's hit by cyber attack with some customer data potentially breached",
+          "url": "https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "16 Dec 2026, 05:20 GMT"
+    },
+    {
+      "headline": "Legal Proceedings Set for Donald Trump Deposition in Defamation Lawsuit Against BBC",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "United States President Donald Trump has agreed to sit for a deposition in January as part of an ongoing defamation lawsuit filed against the BBC ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+            }
+          ]
+        },
+        {
+          "text": "Legal representatives established the schedule during a brief court hearing, scheduling the formal interview to take place over a multi-day period ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News — Trump to sit for deposition in $10bn BBC lawsuit",
+          "url": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "16 Dec 2026, 05:20 GMT"
+    },
+    {
+      "headline": "Deportation Date Confirmed for Mother of Henry Nowak's Killer",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Legal documents indicate that Kiran Kaur, the mother of the perpetrator convicted in the killing of Henry Nowak, is scheduled to be deported from the United Kingdom next month ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk"
+            }
+          ]
+        },
+        {
+          "text": "Government officials have stated their intention to contest potential legal challenges regarding the enforcement of the removal order ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Mother of Henry Nowak's killer to be deported on 9 January",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Date set for mother of Henry Nowak's killer to be deported",
+          "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Mother of Henry Nowak’s killer faces deportation from UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Date set for mother of Henry Nowak's killer to be deported",
+          "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "16 Dec 2026, 05:20 GMT"
+    },
     {
       "headline": "Financial Conduct Authority Abandons Multi-Billion Motor Finance Compensation Scheme",
       "topic": "Economy & Finance",
@@ -885,234 +1167,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "12 Dec 2026, 03:51 GMT"
-    },
-    {
-      "headline": "Police Appeal for Information Following Attempted Child Abduction in South London",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        "Metropolitan Police have launched an investigation following an incident in south London where a man allegedly attempted to abduct a three-year-old girl walking with her mother ",
-        "Authorities are reviewing CCTV footage of the encounter and have urged members of the public to come forward with any relevant information to assist the search for the suspect "
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Police hunt man after alleged attempt to abduct three-year-old girl in south London",
-          "url": "https://www.guardian.com/uk-news/2026/dec/11/police-hunt-man-alleged-attempted-abduction-girl-3-south-london"
-        },
-        {
-          "id": "2",
-          "label": "BBC England Regions — Appeal after attempted kidnap of child, 3, in street",
-          "url": "https://www.bbc.co.uk/news/articles/ck3rg0dy9358o"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 03:51 GMT"
-    },
-    {
-      "headline": "UK Implements Blanket Visa Suspension for Eritrean Nationals",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Home Office has suspended visitor visas for all nationals from Eritrea, marking the first time the United Kingdom has enacted a blanket travel ban against an entire country. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
-            }
-          ]
-        },
-        {
-          "text": "Government officials stated that the measure was implemented in direct response to the Eritrean government's refusal to accept the return of convicted criminals and individuals whose asylum applications were rejected. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Eritrean nationals blocked from visiting UK after row over migrant returns",
-          "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Home Office bans all Eritreans from visiting UK in unprecedented move",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 20:25 GMT"
-    },
-    {
-      "headline": "Police Scotland Charges Three Men in Organised Sexual Assault Inquiry",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Three men have been arrested and formally charged following a police investigation into eighteen allegations of organised drug-facilitated sexual assault targeting women in Scotland. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement agencies have described the scale of the alleged offences as significant as inquiries into the connected incidents continue. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police investigating drugging and sexual assault of 18 women in Scotland",
-          "url": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three men charged as police investigate alleged drugging and sexual assault of 18 women",
-          "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Three men charged as police investigate alleged drugging and sexual assault of 18 women",
-          "url": "https://news.sky.com/story/three-men-charged-over-allegations-18-women-were-drugged-and-sexually-assaulted-13622338"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 20:25 GMT"
-    },
-    {
-      "headline": "Hospital Influenza Cases Reach Highest Level Since 2021",
-      "topic": "Health & Science",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The number of patients admitted to hospitals in England with influenza has risen to 5,793, marking the highest recorded total since 2021. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Health service representatives have issued warnings regarding severe operational pressures across healthcare facilities during the winter period. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Flu cases in hospital hit record high as NHS warns of tough winter",
-          "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 20:25 GMT"
-    },
-    {
-      "headline": "Broadcaster Eamonn Holmes Dies Aged 67",
-      "topic": "Health & Science",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Television presenter Eamonn Holmes has died at the age of 67 following a career spanning several decades on British broadcasting networks. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
-            }
-          ]
-        },
-        {
-          "text": "Holmes was widely recognised for anchoring major daytime television programmes including GMTV and This Morning. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — TV presenter Eamonn Holmes dies aged 67",
-          "url": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Eamonn Holmes, breakfast TV host, dies aged 67",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/eamonn-holmes-breakfast-tv-host-dies"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "10 Dec 2026, 20:25 GMT"
     }
   ]
 };
