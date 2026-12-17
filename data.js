@@ -1,6 +1,336 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "16 Dec 2026, 05:20 GMT",
+  "updated_gmt": "17 Dec 2026, 03:45 GMT",
   "articles": [
+    {
+      "headline": "Government Unveils New Universal Household BBC Funding Plan",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The culture secretary has outlined a new funding model for the BBC that introduces a universal national media licence covering all households ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
+            }
+          ]
+        },
+        {
+          "text": "Set to begin in 2028, the mandatory fee will be priced at £150 annually, replacing the current £180 charge previously paid by roughly 23 million households ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
+            }
+          ]
+        },
+        {
+          "text": "Proponents argue the policy functions effectively as a tax reduction for the majority of citizens, while critics have raised concerns regarding the mandatory universal scope of the levy ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — New BBC licence fee plan for every household set out by culture secretary",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
+        },
+        {
+          "id": "3",
+          "label": "Al Jazeera World — BBC to be funded by all UK households under reduced TV licence fee",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — New BBC licence fee is really a tax cut – but try telling Kemi and Nige",
+          "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
+    {
+      "headline": "Met Office Confirms 2026 as Warmest Year on Record for the UK",
+      "topic": "Health & Science",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Met Office has announced that 2026 is projected to be the hottest year in the UK since official records began in 1884 ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+            }
+          ]
+        },
+        {
+          "text": "Average mean temperatures are expected to reach approximately 10.25C, surpassing the previous record set during the preceding year ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+            }
+          ]
+        },
+        {
+          "text": "Researchers attribute the milestone to an unusually high frequency of days exceeding 30C, particularly across southern regions ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — This year will be the UK's hottest ever, Met Office says",
+          "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — 2026 likely to have been UK’s hottest year on record, Met Office says",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
+    {
+      "headline": "Former MP Conor McGinn Convicted of Sexual Assault",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Former Member of Parliament Conor McGinn has been found guilty of sexually assaulting a parliamentary staff member ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595"
+            }
+          ]
+        },
+        {
+          "text": "The incident occurred in 2022 at a central London venue where the 42-year-old kissed and groped the victim ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Ex-MP guilty of sexually assaulting woman",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Former Labour MP found guilty of sexual assault",
+          "url": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
+    {
+      "headline": "Terror Plotter Sentenced to 20 Years Imprisonment",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "An individual who plotted mass casualty attacks has been sentenced to 20 years in prison following legal proceedings ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/terrorist-who-planned-mass-casualty-attack-and-write-he-would-behead-royal-family-jailed-13624142"
+            }
+          ]
+        },
+        {
+          "text": "The court heard that Ilyas Akhtar's preparations were near completion and had reached an advanced operational stage before intervention ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man who plotted terror attacks jailed for 20 years",
+          "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 'Lone wolf' terrorist who planned mass casualty attack and wrote he would 'behead' Royal Family jailed",
+          "url": "https://news.sky.com/story/terrorist-who-planned-mass-casualty-attack-and-write-he-would-behead-royal-family-jailed-13624142"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
+    {
+      "headline": "Banksy Confirms Artwork on Newport Vape Shop Exterior",
+      "topic": "Politics & Law",
+      "public_impact": 15,
+      "scope": "UK Regional",
+      "region": "Wales",
+      "paragraphs": [
+        {
+          "text": "The anonymous street artist Banksy has verified that a mural painted in Newport is his authentic creation ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
+            }
+          ]
+        },
+        {
+          "text": "The artwork, titled \"the office party\", depicts a hot air balloon colliding with electricity pylons on Skinner Street ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Banksy unveils new artwork in Wales",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Banksy confirms new mural on Newport vape shop is his work",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
+    {
+      "headline": "Sheffield Council Plans Preservation of Signage Following Arson Attack",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 30,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Sheffield City Council has announced plans to clear and preserve the original signage of a local club slated for demolition ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The demolition order follows significant structural damage sustained during a recent arson incident at the premises ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Full Monty club to be demolished after arson attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 03:45 GMT"
+    },
     {
       "headline": "Financial Conduct Authority Drops Motor Finance Compensation Scheme",
       "topic": "Economy & Finance",
@@ -940,233 +1270,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "12 Dec 2026, 19:04 GMT"
-    },
-    {
-      "headline": "Man Detained Under Mental Health Act Following Attempted Kidnapping in Streatham",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 24-year-old man was arrested and subsequently detained under the Mental Health Act following an attempted abduction of a three-year-old girl in south London. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
-            }
-          ]
-        },
-        {
-          "text": "Metropolitan Police officers apprehended the suspect at an address in Greenwich after reviewing CCTV footage of the incident in Streatham. The individual remains hospitalized on medical bail. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man arrested over Streatham attempted kidnapping",
-          "url": "https://www.bbc.co.uk/news/articles/cq0k6mn03e73o"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
-    },
-    {
-      "headline": "NHS Updates Pre-Operative Guidelines to Permit Water Intake",
-      "topic": "Health & Science",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The NHS has revised surgical guidelines, abandoning the traditional policy that required patients to abstain from all fluids for hours prior to undergoing operations. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
-            }
-          ]
-        },
-        {
-          "text": "Under the updated protocols, the majority of patients will be permitted to consume sips of water right up until the point of their procedure. Medical authorities indicate the change reflects more modern clinical evidence regarding patient hydration and comfort. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Outdated 'no water' advice for surgery patients scrapped by NHS",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
-    },
-    {
-      "headline": "Police Recover Cannabis Haul in Peterhead Property Raid",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "A 66-year-old man has appeared in court following a police operation that recovered a quantity of illegal substances from a residential property in Peterhead. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
-            }
-          ]
-        },
-        {
-          "text": "Officers executing the search warrant seized an estimated £150,000 worth of cannabis during the raid. Local law enforcement inquiries into the supply network remain ongoing. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Man, 66, in court after police seize £150,000 cannabis haul",
-          "url": "https://www.bbc.co.uk/news/articles/cmedqjw6p14xo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
-    },
-    {
-      "headline": "Global Data Exposure Incident Affects Ryanair Customers and Passport Systems",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        "A cybersecurity incident has compromised the personal information of 500,000 airline customers, according to an announcement by Ryanair ",
-        "Simultaneously, a security researcher reported vulnerabilities in multiple national immigration systems that allegedly exposed millions of passport and visa records, including high-profile figures ",
-        "Authorities have initiated investigations into the digital breaches, while affected organizations work to secure their networks and notify impacted individuals "
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Half a million Ryanair customers victim of cyber attack",
-          "url": "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Ryanair confirms data breach affecting 500,000 customers",
-          "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
-        },
-        {
-          "id": "3",
-          "label": "BBC UK News — Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Passport hack has 'implications for British security', Andy Burnham says",
-          "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 03:51 GMT"
-    },
-    {
-      "headline": "Anthony Joshua Defeats Tyson Fury by Majority Decision in Cardiff Heavyweight Bout",
-      "topic": "Economy & Finance",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        "Anthony Joshua secured victory over Tyson Fury via a 12-round majority decision during their heavyweight boxing match held in Cardiff ",
-        "The bout concluded with judges scoring the fight in favour of Joshua, earning him the vacant WBA title belt and making him a three-time world champion "
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Anthony Joshua defeats Tyson Fury by majority decision in heavyweight grudge match",
-          "url": "https://www.guardian.com/sport/live/2026/dec/11/tyson-fury-v-anthony-joshua-heavyweight-boxing-updates-live"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-          "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 03:51 GMT"
-    },
-    {
-      "headline": "Death of Ethel Caterham, Britain's Oldest Recorded Resident, at Age 117",
-      "topic": "Health & Science",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        "Ethel Caterham, recognized as the world's oldest person and the oldest recorded individual in UK history, has died at the age of 117 ",
-        "Residing in a care facility in Surrey, she passed away peacefully in her sleep, according to global longevity research organizations "
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — World's oldest person, Ethel Caterham, dies aged 117",
-          "url": "https://news.sky.com/story/worlds-oldest-person-ethel-caterham-dies-aged-117-13622752"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — World’s oldest person, Ethel Caterham, dies aged 117 in England",
-          "url": "https://www.guardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey"
-        },
-        {
-          "id": "3",
-          "label": "BBC UK News — World's oldest person dies aged 117",
-          "url": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 03:51 GMT"
     }
   ]
 };
