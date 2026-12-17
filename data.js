@@ -1,6 +1,320 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "17 Dec 2026, 03:45 GMT",
+  "updated_gmt": "17 Dec 2026, 20:58 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Unveils 10-Year Policy Blueprint Featuring Constitutional and Economic Reforms",
+      "topic": "Politics & Law",
+      "public_impact": 88,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has introduced a 10-year strategic plan for the United Kingdom, encompassing proposed changes to public ownership, transportation, and governance structures. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            }
+          ]
+        },
+        {
+          "text": "Central to the proposal is the replacement of the House of Lords with an indirectly elected senate of the nations and regions, a move that has prompted direct administrative scrutiny from Buckingham Palace and expressions of concern from parliamentary officials. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            }
+          ]
+        },
+        {
+          "text": "Additional measures within the comprehensive blueprint include shifting failing water companies into public or not-for-profit models, capping long-distance train fares, and introducing local public control over bus networks. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Failing water companies to become public-owned or not for profit, says Burnham",
+          "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Rescue Agreement Secured for Retailer Poundland Protecting Thousands of Jobs",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Discount retail chain Poundland has been acquired through a last-minute rescue deal designed to secure more than 10,000 jobs across its hundreds of store locations in the UK and Ireland. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        },
+        {
+          "text": "The transaction follows an extended period of financial uncertainty for the company. The incoming ownership group has committed substantial capital investment to reconstruct the retailer's supply infrastructure. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
+          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Two Individuals Convicted and Jailed for Spying on Behalf of Iran in London",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men have been convicted and sentenced following an investigation by security service MI5 into intelligence-gathering operations directed against dissidents and journalists within the United Kingdom. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+            }
+          ]
+        },
+        {
+          "text": "The defendants were found guilty of assisting Iran's Islamic Revolutionary Guard Corps by conducting surveillance and tracking targets operating inside British territory. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
+          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
+          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Police Watchdog Investigates Conduct of Officers Over Targeted Stop-and-Search Operations",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "The Independent Office for Police Conduct has launched a formal investigation into the actions of 23 police officers concerning stop-and-search practices on the London Underground network. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
+            }
+          ]
+        },
+        {
+          "text": "Investigators are examining allegations that individual sergeants instructed subordinate officers to specifically target Algerian nationals during routine transit security checks. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Alleged targeting of Algerians by British Transport Police investigated",
+          "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 23 police officers under investigation over London Underground 'stop and search' operation",
+          "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Emergency Funding Package Awarded to Cleveland Police Force",
+      "topic": "Politics & Law",
+      "public_impact": 58,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "Cleveland Police has been allocated a financial funding boost totaling £20 million to address operational constraints and resource shortages within the regional constabulary. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
+            }
+          ]
+        },
+        {
+          "text": "The package includes £15 million in immediate emergency funding, with an additional £5 million slated for supplementary support in subsequent operating years. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
+          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Inquest Hears Allegations Regarding Unauthorized Viewing of Tiger Attack Victim's Body",
+      "topic": "Health & Science",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "An ongoing coroner's inquest has been told that medical personnel viewed the body of a fatal animal attack victim without proper authorization following an incident at Yorkshire Wildlife Park. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo"
+            }
+          ]
+        },
+        {
+          "text": "The legal proceedings are examining the circumstances surrounding the death of the 24-year-old man who entered the enclosure, alongside subsequent handling procedures by responding professionals. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Medics viewed tiger attack victim's body without permission, inquest told",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "17 Dec 2026, 20:58 GMT"
+    },
     {
       "headline": "Government Unveils New Universal Household BBC Funding Plan",
       "topic": "Politics & Law",
@@ -985,291 +1299,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "High Court Dismisses Hundreds of Concussion Claims Against Rugby Governing Bodies",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "More than 500 legal claims brought by former rugby players alleging career-ending brain injuries have been dismissed by the High Court prior to trial. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
-            }
-          ]
-        },
-        {
-          "text": "The claimants had sought damages from rugby's governing bodies over alleged failures to protect players from repetitive head impacts, though the initial litigation has now failed to proceed. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Hundreds of head injury claims by former rugby players thrown out of court",
-          "url": "https://news.sky.com/story/hundreds-of-head-injury-claims-from-former-rugby-players-thrown-out-of-court-13622703"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "Escaped Zoo Tiger Captured in India After Multi-Day Search Operation",
-      "topic": "Health & Science",
-      "public_impact": 30,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A 12-year-old male tiger that escaped from an enclosure at Tamil Nadu’s Arignar Anna Zoological Park has been captured alive following an extensive search. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
-            }
-          ]
-        },
-        {
-          "text": "Authorities utilized drones, elephants, and dart-delivered tranquilizers to secure the animal after it broke out on December 5, prompting local safety alerts. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Escaped tiger in India captured alive after search involving drones and elephants",
-          "url": "https://www.theguardian.com/world/2026/dec/13/escaped-tiger-in-india-captured-alive-after-search-involving-drones-and-elephants"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Escaped tiger captured in India after eight-day search",
-          "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "School in Preston Spent Funds on Unproven Wellness Training Technique",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "North West",
-      "paragraphs": [
-        {
-          "text": "Longridge High School in Preston allocated 10,000 pounds toward mentoring sessions utilizing a wellness framework linked to the Belief Coding brand. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
-            }
-          ]
-        },
-        {
-          "text": "The expenditure has drawn scrutiny over the allocation of educational funds toward commercial programs lacking widespread scientific validation. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — School spent £10k on mentors trained in Apprentice star's unproven technique",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — School spent £10k on mentors trained in Apprentice star's unproven technique",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "Police Launch Murder Inquiry Following Discovery of Body on Disused Railway Line",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Law enforcement agencies have opened a murder investigation after a body was discovered on a disused railway line. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
-            }
-          ]
-        },
-        {
-          "text": "Investigators stated they have a strong indication of the deceased person's identity, though formal identification procedures remain pending. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Murder inquiry over body on disused railway line",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy0lxjej4po"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "Multiple Fatalities Reported Following Major Explosion at Serbian Factory",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "At least 11 people were killed and more than 1,600 injured following a powerful explosion at a state-owned defense facility near Belgrade. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
-            }
-          ]
-        },
-        {
-          "text": "The blast occurred at the Prva Iskra explosives factory in Baric, triggering secondary detonations and causing structural damage to nearby residential and industrial areas. Emergency services responded overnight as authorities launched investigations into the disaster. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Huge blast at Serbian explosives factory kills at least 11 people",
-          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Serbia factory blast: What we know about the disaster and its implications",
-          "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
-    },
-    {
-      "headline": "Emergency Caesarean Performed in Gaza Following Fatal Airstrike",
-      "topic": "Health & Science",
-      "public_impact": 60,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Medical personnel in Gaza successfully delivered an infant via emergency caesarean section after an overnight airstrike resulted in the deaths of the child's parents. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
-            }
-          ]
-        },
-        {
-          "text": "Doctors detected vital signs from the unborn infant following the attack on the family home and performed the procedure to save the baby after the mother succumbed to her injuries. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Gaza baby saved by C-section after Israeli airstrike kills mother",
-          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "12 Dec 2026, 19:04 GMT"
     }
   ]
 };
