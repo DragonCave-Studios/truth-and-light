@@ -1,6 +1,340 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "18 Dec 2026, 00:10 GMT",
+  "updated_gmt": "18 Dec 2026, 05:59 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Andy Burnham Unveils 10-Year Plan Including House of Lords Abolition",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has released a 10-year policy blueprint for the United Kingdom, proposing structural overhauls across public services, transport, and constitutional arrangements ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
+            }
+          ]
+        },
+        {
+          "text": "A central component of the strategy is the replacement of the House of Lords with an indirectly elected senate of the nations and regions, prompting discussions with Buckingham Palace regarding the constitutional implications ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
+            }
+          ]
+        },
+        {
+          "text": "Additional measures outlined in the document include a national care service, reforms to water company ownership, and capped long-distance train fares ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Failing water companies to become public-owned or not for profit, says Burnham",
+          "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
+    {
+      "headline": "Two Men Convicted and Jailed for Spying on UK Journalists for Iranian Intelligence",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two individuals have received prison sentences following an investigation by MI5 into surveillance operations targeting journalists in the United Kingdom on behalf of Iran's Islamic Revolutionary Guard Corps ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+            }
+          ]
+        },
+        {
+          "text": "Mostafa Sepahvand, aged 41, and Farhad Javadi Manesh, aged 46, were convicted of assisting foreign intelligence operations aimed at staff working for London-based Persian-language media outlets ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
+          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
+          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Two Iranian men jailed for spying on UK-based journalists",
+          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
+    {
+      "headline": "Poundland Secured Through Rescue Deal and Pledges Investment",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Discount retailer Poundland has been acquired in a last-minute rescue agreement designed to protect over 10,000 jobs across its UK and Ireland store network ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        },
+        {
+          "text": "Following weeks of financial uncertainty, the new ownership group has committed substantial funding toward rebuilding the retailer's supply chain and operations ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
+          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
+    {
+      "headline": "US Congress Overrides Presidential Veto to Release Further Epstein Files",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Both chambers of the United States Congress voted to override a presidential veto regarding legislation aimed at compelling the release of additional documents associated with the late sex offender Jeffrey Epstein ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
+            }
+          ]
+        },
+        {
+          "text": "Lawmakers in the House of Representatives and the Senate rejected the veto by large margins, allowing the transparency bill to become law without executive approval ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Republicans defy Trump and override veto to release Epstein files",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
+    {
+      "headline": "Cleveland Police Awarded Emergency Funding Boost",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "Cleveland Police is set to receive a financial package totaling £20m, consisting of £15m in immediate emergency funding and an additional £5m scheduled for support in 2027 ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
+            }
+          ]
+        },
+        {
+          "text": "Local police leadership described the funding injection as a defining moment for regional resources and operational capacity ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
+          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
+    {
+      "headline": "Inquest Hears Medical Staff Viewed Tiger Attack Victim's Body Without Permission",
+      "topic": "Health & Science",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "A pre-inquest review into the death of William Chapman, who died following an incident at Yorkshire Wildlife Park, was told that medical professionals viewed his body without authorization ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+            }
+          ]
+        },
+        {
+          "text": "The victim's parents expressed profound disappointment regarding the handling of their son's remains following the fatal event ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Medics viewed tiger attack victim's body without permission, inquest told",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Tiger victim's parents disappointed by medics who 'disrespected' his body",
+          "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 05:59 GMT"
+    },
     {
       "headline": "Prime Minister Unveils 10-Year Plan Including House of Lords Overhaul",
       "topic": "Politics & Law",
@@ -1034,347 +1368,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "16 Dec 2026, 05:20 GMT"
-    },
-    {
-      "headline": "Sainsbury's Investigating Potential Customer Data Breach Following Cyber Incident",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Supermarket chain Sainsbury's has disclosed a cyber security incident affecting its Food to Order platform ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072"
-            }
-          ]
-        },
-        {
-          "text": "Preliminary internal assessments indicate that personal data including customer names, telephone numbers, and email addresses may have been accessed by unauthorized parties ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Sainsbury's hit by data breach as spate of cyber incidents continues",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Sainsbury's hit by cyber attack with some customer data potentially breached",
-          "url": "https://news.sky.com/story/sainsburys-hit-by-cyber-attack-with-some-customer-data-potentially-breached-13624072"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "16 Dec 2026, 05:20 GMT"
-    },
-    {
-      "headline": "Legal Proceedings Set for Donald Trump Deposition in Defamation Lawsuit Against BBC",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "United States President Donald Trump has agreed to sit for a deposition in January as part of an ongoing defamation lawsuit filed against the BBC ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
-            }
-          ]
-        },
-        {
-          "text": "Legal representatives established the schedule during a brief court hearing, scheduling the formal interview to take place over a multi-day period ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News — Trump to sit for deposition in $10bn BBC lawsuit",
-          "url": "https://news.sky.com/story/trump-to-sit-for-deposition-next-month-in-10bn-bbc-defamation-lawsuit-13624176"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "16 Dec 2026, 05:20 GMT"
-    },
-    {
-      "headline": "Deportation Date Confirmed for Mother of Henry Nowak's Killer",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Legal documents indicate that Kiran Kaur, the mother of the perpetrator convicted in the killing of Henry Nowak, is scheduled to be deported from the United Kingdom next month ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk"
-            }
-          ]
-        },
-        {
-          "text": "Government officials have stated their intention to contest potential legal challenges regarding the enforcement of the removal order ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Mother of Henry Nowak's killer to be deported on 9 January",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Date set for mother of Henry Nowak's killer to be deported",
-          "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Mother of Henry Nowak’s killer faces deportation from UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Date set for mother of Henry Nowak's killer to be deported",
-          "url": "https://news.sky.com/story/government-to-defend-any-legal-challenge-to-deporting-mother-of-henry-nowaks-killer-13624197"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "16 Dec 2026, 05:20 GMT"
-    },
-    {
-      "headline": "Financial Conduct Authority Abandons Multi-Billion Motor Finance Compensation Scheme",
-      "topic": "Economy & Finance",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Financial Conduct Authority has dropped its planned compensation scheme for motor finance agreements following calculation and data errors identified during legal challenges ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
-            }
-          ]
-        },
-        {
-          "text": "An estimated 19 million complaints were previously affected by the review into discretionary commission arrangements, with lenders and industry analysts warning that abandoning the industry-wide scheme risks creating a fragmented redress landscape ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
-            },
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Millions of drivers face possible payment delays after car finance compensation scheme axed",
-          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — UK's £9.1bn motor finance compensation scheme dropped by regulator",
-          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — UK motor finance compensation scheme abandoned in 'absolute shambles'",
-          "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Business Live updates",
-          "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "Independent Report Urges Radical Overhaul of England's Adult Social Care System",
-      "topic": "Politics & Law",
-      "public_impact": 90,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "An independent interim review led by Louise Casey has concluded that England's adult social care system is fundamentally flawed, describing the current framework as a dysfunctional burden heavily reliant on unpaid carers ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
-            }
-          ]
-        },
-        {
-          "text": "The report warns that state support in England remains significantly less generous than in comparable nations, leaving many individuals facing high personal care costs and the prospect of selling their homes ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Social care failings in England enough to make blood boil, says government review",
-          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Social care in England 'fundamentally flawed', Louise Casey's damning report finds",
-          "url": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "UK Military Chief Warns of Capability Gaps as NATO Prepares for Potential Conflict",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Air Chief Marshal Sir Richard Knighton has stated that certain British defence capabilities will reach their lowest point in coming years as older equipment is retired before replacements are fully operational ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
-            }
-          ]
-        },
-        {
-          "text": "The warning coincides with broader directives for NATO allies to enhance readiness amid ongoing geopolitical tensions and security concerns involving Russia ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Some UK defence capabilities will soon be at lowest point, military chief warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — UK military chief warns of weakness as NATO ordered to prepare for war",
-          "url": "https://news.sky.com/story/uk-military-chief-warns-of-weakness-as-nato-ordered-to-prepare-for-war-13623833"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
     }
   ]
 };
