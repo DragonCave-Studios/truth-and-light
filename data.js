@@ -1,6 +1,337 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "18 Dec 2026, 05:59 GMT",
+  "updated_gmt": "18 Dec 2026, 21:26 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Defends House of Lords Reform Proposals Following Royal Intervention",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has defended his administration's proposals to replace the House of Lords, stating that the nation cannot remain a museum state ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+            }
+          ]
+        },
+        {
+          "text": "The remarks follow a rare public intervention from Buckingham Palace, where officials expressed concern regarding how the legislative scrutiny and experience of the upper chamber will be safeguarded under the new plans ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/18/king-charles-andy-burnham-plan-pm-government"
+            }
+          ]
+        },
+        {
+          "text": "Government sources indicated that despite the royal feedback, the prime minister remains committed to pushing forward with the constitutional overhaul ",
+          "cites": [
+            {
+              "id": "4",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/king-charles-andy-burnham-plan-pm-government"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "4",
+          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
+    {
+      "headline": "Court Suspends Power of Attorney for Wife of Explorer Sir Ranulph Fiennes",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A judge has suspended the lasting power of attorney held by the wife of British explorer Sir Ranulph Fiennes following welfare concerns raised by relatives ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+            }
+          ]
+        },
+        {
+          "text": "Justice Stephen Cobb stated that the allegations regarding the care of the 82-year-old explorer warranted interim protection and further formal investigation ",
+          "cites": [
+            {
+              "id": "4",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+          "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Wife of Sir Ranulph Fiennes has power of attorney suspended",
+          "url": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+        },
+        {
+          "id": "4",
+          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
+    {
+      "headline": "Teenager Detained for 15 Years Over School Murder Attempt",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A 16-year-old boy has been sentenced to detention for 15 years for the attempted murder of a fellow pupil at a school ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+            }
+          ]
+        },
+        {
+          "text": "The court heard during proceedings that the offender harbored a hatred of women and displayed an obsession with violent killers prior to the attack ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
+          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+        },
+        {
+          "id": "3",
+          "label": "BBC England Regions — Boy detained for 15 years for school murder attempt",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
+    {
+      "headline": "Official Data Points to Marginal Retail Rise Driven by Black Friday Sales",
+      "topic": "Economy & Finance",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Official figures indicate that UK retail sales volumes increased by 0.3% in November compared to the previous month, aided by promotional discounting ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
+            }
+          ]
+        },
+        {
+          "text": "Analysts noted that despite recording the strongest Black Friday sales impact in three years, the figures reflect cautious spending habits among consumers approaching the festive period ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "claim",
+              "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Huge demand for Grand Theft Auto VI drives up shop sales",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Strongest Black Friday effect for three years fails to ignite retail sales",
+          "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "3",
+          "label": "Sky News UK — Strongest Black Friday effect for three years fails to ignite retail sales",
+          "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
+    {
+      "headline": "Woman in Life-Threatening Condition Following Ride Incident at Glasgow Indoor Carnival",
+      "topic": "Health & Science",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "A 44-year-old woman is reported to be in a life-threatening condition following an accident on a ride at the Irn-Bru Carnival held at the Scottish Event Campus in Glasgow ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services transported two additional individuals, including a nine-year-old girl and a 21-year-old woman, to the hospital for treatment following the Friday incident ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
+    {
+      "headline": "Former Chancellor Urges Progress on Proposed Leeds Tram Network",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Former chancellor Rachel Reeves has called on government ministers to proceed with the delivery of the multi-billion-pound Leeds tram project ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
+            }
+          ]
+        },
+        {
+          "text": "The intervention comes as current transport officials review the infrastructure plans to determine whether the proposed system provides sufficient value for public funds ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 21:26 GMT"
+    },
     {
       "headline": "Prime Minister Andy Burnham Unveils 10-Year Plan Including House of Lords Abolition",
       "topic": "Politics & Law",
@@ -1058,316 +1389,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Former MP Conor McGinn Convicted of Sexual Assault",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Former Member of Parliament Conor McGinn has been found guilty of sexually assaulting a parliamentary staff member ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595"
-            }
-          ]
-        },
-        {
-          "text": "The incident occurred in 2022 at a central London venue where the 42-year-old kissed and groped the victim ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Ex-MP guilty of sexually assaulting woman",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Former Labour MP found guilty of sexual assault",
-          "url": "https://news.sky.com/story/former-labour-mp-conor-mcginn-found-guilty-of-sexual-assault-13623595"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Terror Plotter Sentenced to 20 Years Imprisonment",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "An individual who plotted mass casualty attacks has been sentenced to 20 years in prison following legal proceedings ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/terrorist-who-planned-mass-casualty-attack-and-write-he-would-behead-royal-family-jailed-13624142"
-            }
-          ]
-        },
-        {
-          "text": "The court heard that Ilyas Akhtar's preparations were near completion and had reached an advanced operational stage before intervention ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man who plotted terror attacks jailed for 20 years",
-          "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Lone wolf' terrorist who planned mass casualty attack and wrote he would 'behead' Royal Family jailed",
-          "url": "https://news.sky.com/story/terrorist-who-planned-mass-casualty-attack-and-write-he-would-behead-royal-family-jailed-13624142"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Banksy Confirms Artwork on Newport Vape Shop Exterior",
-      "topic": "Politics & Law",
-      "public_impact": 15,
-      "scope": "UK Regional",
-      "region": "Wales",
-      "paragraphs": [
-        {
-          "text": "The anonymous street artist Banksy has verified that a mural painted in Newport is his authentic creation ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
-            }
-          ]
-        },
-        {
-          "text": "The artwork, titled \"the office party\", depicts a hot air balloon colliding with electricity pylons on Skinner Street ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Banksy unveils new artwork in Wales",
-          "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Banksy confirms new mural on Newport vape shop is his work",
-          "url": "https://www.theguardian.com/artanddesign/2026/dec/16/banksy-confirms-new-mural-on-wall-of-newport-vape-shop-is-his-work"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Sheffield Council Plans Preservation of Signage Following Arson Attack",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 30,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "Sheffield City Council has announced plans to clear and preserve the original signage of a local club slated for demolition ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "The demolition order follows significant structural damage sustained during a recent arson incident at the premises ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Full Monty club to be demolished after arson attack",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Financial Conduct Authority Drops Motor Finance Compensation Scheme",
-      "topic": "Economy & Finance",
-      "public_impact": 88,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Financial Conduct Authority has dropped its planned compensation scheme for motorists affected by mis-sold car finance agreements, a project previously estimated at nine billion pounds ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca"
-            }
-          ]
-        },
-        {
-          "text": "Regulators stated the decision was made due to methodological errors identified in the data used to calculate potential payouts ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca"
-            }
-          ]
-        },
-        {
-          "text": "Millions of consumers seeking redress are now expected to face procedural delays and potential complications in securing compensation through alternative routes ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News — UK's £9.1bn motor finance compensation scheme dropped by regulator",
-          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — £9.1bn car finance compensation scheme scrapped: what happens with payouts?",
-          "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News — UK's £9.1bn motor finance compensation scheme dropped by regulator",
-          "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "16 Dec 2026, 05:20 GMT"
-    },
-    {
-      "headline": "London Underground Tube Strikes Suspended Following Last-Minute Negotiations",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Planned industrial action by London Underground drivers that threatened widespread transport disruption ahead of the Christmas period has been suspended ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
-            }
-          ]
-        },
-        {
-          "text": "The Rail, Maritime and Transport union confirmed that upcoming 24-hour strikes were called off following conciliation talks with Transport for London management facilitated by Acas ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Pre-Christmas Tube strikes called off after talks",
-          "url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — London tube drivers’ strike called off after last-minute talks",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "16 Dec 2026, 05:20 GMT"
     }
   ]
 };
