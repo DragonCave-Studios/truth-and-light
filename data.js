@@ -1,6 +1,277 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "17 Dec 2026, 20:58 GMT",
+  "updated_gmt": "18 Dec 2026, 00:10 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Unveils 10-Year Plan Including House of Lords Overhaul",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has introduced a 10-year policy blueprint for the United Kingdom, featuring proposals to replace the House of Lords with an indirectly elected senate of the nations and regions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            }
+          ]
+        },
+        {
+          "text": "The sweeping proposals have drawn immediate concerns from Buckingham Palace regarding the details of the upper chamber's replacement ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            }
+          ]
+        },
+        {
+          "text": "Additional measures in the strategy include a national care service, caps on rail fares, and reforms to public water ownership ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan?",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 00:10 GMT"
+    },
+    {
+      "headline": "Poundland Rescued from Administration in Last-Minute Deal",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Discount retailer Poundland has been saved from collapse through a last-minute acquisition agreement that secures over 10,000 jobs across the UK and Ireland ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        },
+        {
+          "text": "The new owner has pledged a multi-million-pound investment to rebuild the company's supply base following weeks of commercial uncertainty ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
+          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 00:10 GMT"
+    },
+    {
+      "headline": "Two Individuals Convicted of Aiding Iranian Intelligence Operations in UK",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men have been convicted for assisting Iran's Islamic Revolutionary Guard Corps by targeting journalists and individuals within the United Kingdom ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+            }
+          ]
+        },
+        {
+          "text": "Security services intervened to stop the planned intelligence operations, leading to subsequent criminal prosecutions and prison sentences ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
+          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
+          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 00:10 GMT"
+    },
+    {
+      "headline": "Inquest Hears Medical Staff Viewed Tiger Attack Victim's Body Without Authorization",
+      "topic": "Health & Science",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "During a pre-inquest review into the death of a man killed inside a wildlife park tiger enclosure, it was revealed that medical professionals viewed his body without permission ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+            }
+          ]
+        },
+        {
+          "text": "The victim's parents expressed deep disappointment over the improper handling and viewing of their son's remains ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Medics viewed tiger attack victim's body without permission, inquest told",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Tiger victim's parents disappointed by medics who 'disrespected' his body",
+          "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 00:10 GMT"
+    },
+    {
+      "headline": "Cleveland Police Receive Emergency Funding Package",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "Cleveland Police is set to receive an emergency funding boost of millions of pounds to support regional operations over the coming years ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Local police leadership described the financial package as a significant development for regional law enforcement capabilities ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
+          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "18 Dec 2026, 00:10 GMT"
+    },
     {
       "headline": "Prime Minister Unveils 10-Year Policy Blueprint Featuring Constitutional and Economic Reforms",
       "topic": "Politics & Law",
@@ -1104,201 +1375,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "Prime Minister Defends G20 Stance on Russia Following Strategic Defeat Comments",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has defended his diplomatic approach at the G20 summit following criticism from political figures regarding remarks about Russia's invasion of Ukraine ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
-            }
-          ]
-        },
-        {
-          "text": "Critics including Boris Johnson and Ben Wallace argued that comments regarding the UK not seeking a strategic defeat for Moscow represented a departure from established policy, a claim the prime minister has disputed ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Burnham insists he took a firm line on Russia at G20 despite 'strategic defeat' row",
-          "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "Two Arrested on Suspicion of Murder Following Death of Elderly Woman in Liverpool",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "North West",
-      "paragraphs": [
-        {
-          "text": "Merseyside Police have arrested two women on suspicion of murder following the discovery of a woman in her 80s dead at a residential property in Liverpool ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have launched a formal investigation into the circumstances surrounding the incident, with inquiries ongoing at the scene ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Two women arrested after woman in her 80s found dead",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0l4180ezvo"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "Newcastle City Council Introduces Fines to Curb Street Harassment Filming",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Newcastle City Council has announced new measures targeting individuals who film vulnerable people on public streets and publish the material online without consent ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
-            }
-          ]
-        },
-        {
-          "text": "The local authority stated that the practice targets vulnerable citizens for online entertainment, prompting the implementation of fines to deter such behavior ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — 'Bullies' face fines for street harassment filming",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1mjll80lo"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "15 Dec 2026, 11:53 GMT"
-    },
-    {
-      "headline": "UK Nuclear Research Agency Suspends Operations Following Cybersecurity Breach",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The UK Atomic Energy Authority confirmed it has been forced to suspend a range of operations after identifying a cybersecurity breach earlier in the week. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-            }
-          ]
-        },
-        {
-          "text": "As a precautionary measure, the agency has closed some of its Microsoft services while officials investigate the origin and impact of the incident. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — UK’s nuclear agency forced to suspend operations after cybersecurity breach",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
-    },
-    {
-      "headline": "Regulator Investigates Auditors and Accountants Over Manchester City Financial Inflations",
-      "topic": "Economy & Finance",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The industry regulator has launched an investigation into an audit firm and four accountants following findings that Premier League club Manchester City inflated their reported income. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
-            }
-          ]
-        },
-        {
-          "text": "The inquiry will examine the responsibilities of the financial professionals involved in reviewing the club's accounts during the period in question. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Man City accountants and audit firm under investigation by watchdog",
-          "url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "13 Dec 2026, 08:17 GMT"
     }
   ]
 };
