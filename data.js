@@ -1,6 +1,217 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "19 Dec 2026, 11:10 GMT",
+  "updated_gmt": "19 Dec 2026, 19:59 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Defends Plans to Abolish House of Lords Amid Palace Discussions",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has defended proposed legislation to abolish the House of Lords and replace it with an elected senate, stating that the current upper chamber is not fully representative ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+            }
+          ]
+        },
+        {
+          "text": "Cabinet ministers have welcomed recent commentary from Buckingham Palace regarding the constitutional overhaul, emphasising that the discussions are part of standard democratic debate ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Burnham defends plans to abolish House of Lords",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham welcomes king's comments on plans to abolish House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 19:59 GMT"
+    },
+    {
+      "headline": "Carnival Cancelled Following Serious Ride Accident in Glasgow",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Irn-Bru Carnival in Glasgow has been permanently cancelled for the remainder of the season following a severe accident on one of its attractions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services attended the incident after a 44-year-old woman sustained life-threatening injuries, alongside injuries reported to other attendees ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Glasgow carnival ride accident",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Glasgow carnival will not reopen",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 19:59 GMT"
+    },
+    {
+      "headline": "Fatal House Fire Investigated in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three adults died at the scene of an overnight house fire in Londonderry, according to local police reports ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "Two additional individuals were transported to a nearby hospital for treatment following exposure to smoke inhalation during the incident ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 19:59 GMT"
+    },
+    {
+      "headline": "University Investigates Cambridge Chancellor Following Misconduct Allegations",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The University of Cambridge has conducted an internal inquiry into Labour peer Lord Chris Smith regarding allegations of inappropriate staff-student relationships ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
+            }
+          ]
+        },
+        {
+          "text": "Following the investigation, the chancellor has stepped back from certain official responsibilities while continuing to deny the claims made against him ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Cambridge chancellor denies misconduct towards students",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Cambridge chancellor steps back from some duties",
+          "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 19:59 GMT"
+    },
     {
       "headline": "University of Cambridge Chancellor Steps Back Amid Misconduct Investigation",
       "topic": "Politics & Law",
@@ -1122,223 +1333,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "US Congress Overrides Presidential Veto to Release Further Epstein Files",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Both chambers of the United States Congress voted to override a presidential veto regarding legislation aimed at compelling the release of additional documents associated with the late sex offender Jeffrey Epstein ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
-            }
-          ]
-        },
-        {
-          "text": "Lawmakers in the House of Representatives and the Senate rejected the veto by large margins, allowing the transparency bill to become law without executive approval ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Republicans defy Trump and override veto to release Epstein files",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "Cleveland Police Awarded Emergency Funding Boost",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Cleveland Police is set to receive a financial package totaling £20m, consisting of £15m in immediate emergency funding and an additional £5m scheduled for support in 2027 ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
-            }
-          ]
-        },
-        {
-          "text": "Local police leadership described the funding injection as a defining moment for regional resources and operational capacity ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
-          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "Inquest Hears Medical Staff Viewed Tiger Attack Victim's Body Without Permission",
-      "topic": "Health & Science",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "A pre-inquest review into the death of William Chapman, who died following an incident at Yorkshire Wildlife Park, was told that medical professionals viewed his body without authorization ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-            }
-          ]
-        },
-        {
-          "text": "The victim's parents expressed profound disappointment regarding the handling of their son's remains following the fatal event ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Medics viewed tiger attack victim's body without permission, inquest told",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Tiger victim's parents disappointed by medics who 'disrespected' his body",
-          "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "Prime Minister Unveils 10-Year Plan Including House of Lords Overhaul",
-      "topic": "Politics & Law",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has introduced a 10-year policy blueprint for the United Kingdom, featuring proposals to replace the House of Lords with an indirectly elected senate of the nations and regions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            }
-          ]
-        },
-        {
-          "text": "The sweeping proposals have drawn immediate concerns from Buckingham Palace regarding the details of the upper chamber's replacement ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            }
-          ]
-        },
-        {
-          "text": "Additional measures in the strategy include a national care service, caps on rail fares, and reforms to public water ownership ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan?",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 00:10 GMT"
     }
   ]
 };
