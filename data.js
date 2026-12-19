@@ -1,6 +1,316 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "18 Dec 2026, 21:26 GMT",
+  "updated_gmt": "19 Dec 2026, 00:57 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Defends Constitutional Reform Plans Following Palace Intervention",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has reiterated his commitment to governmental restructuring, stating that the country cannot remain a museum state following public expressions of concern from Buckingham Palace regarding proposals to alter the upper chamber ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+            }
+          ]
+        },
+        {
+          "text": "Whitehall sources indicated surprise at the unusual public intervention by the sovereign regarding ongoing legislative plans, though administration officials maintained that the reform agenda remains unaffected ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
+    {
+      "headline": "Federal Court Sentences Luigi Mangione Over UnitedHealthcare Executive Killing",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Luigi Mangione has been sentenced in a Manhattan federal court to over 35 years of imprisonment following the fatal shooting of healthcare executive Brian Thompson ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+            }
+          ]
+        },
+        {
+          "text": "During the proceedings, prosecutors had sought a life sentence, while the defendant expressed remorse directly to the victim's grieving family members ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Luigi Mangione sentenced to more than 35 years after health exec killing",
+          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
+    {
+      "headline": "Court Suspends Power of Attorney Regarding Explorer Sir Ranulph Fiennes",
+      "topic": "Politics & Law",
+      "public_impact": 30,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A judge has suspended the lasting power of attorney held by the wife of British explorer Sir Ranulph Fiennes following formal legal applications ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+            }
+          ]
+        },
+        {
+          "text": "The interim ruling was issued after relatives raised formal concerns regarding the welfare and physical accessibility of the 82-year-old explorer ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
+          "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
+    {
+      "headline": "Teenager Sentenced to 15 Years Detention for School Murder Attempt",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A 16-year-old male has been ordered to serve a 15-year custodial sentence following an attempted murder conviction after a knife attack at a school ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+            }
+          ]
+        },
+        {
+          "text": "Court proceedings revealed that the youth harbored explicit hostility toward women and demonstrated a significant preoccupation with violent offenders prior to the incident ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
+          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
+    {
+      "headline": "Undercover Investigation Alleges Pay Violations at Midlands Warehouses",
+      "topic": "Economy & Finance",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "An investigative report has suggested that minimum-wage workers operating within Midlands distribution hubs linked to major online retailers have faced systemic payment irregularities ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+            }
+          ]
+        },
+        {
+          "text": "Agency personnel employed by third-party logistics firms reportedly experienced withheld statutory entitlements alongside mandatory 12-hour shift schedules across six-day work weeks ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
+    {
+      "headline": "Ride Incident at Glasgow Indoor Carnival Leaves Three Hospitalised",
+      "topic": "Health & Science",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "Three individuals have required hospital treatment following a technical failure or accident involving an amusement ride at the indoor festive event hosted within the Scottish Event Campus ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the scene on Friday evening, confirming that a 44-year-old female visitor sustained life-threatening injuries during the incident ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Woman very seriously injured on ride at Glasgow indoor carnival",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Woman very seriously injured on ride at Glasgow indoor carnival",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 00:57 GMT"
+    },
     {
       "headline": "Prime Minister Defends House of Lords Reform Proposals Following Royal Intervention",
       "topic": "Politics & Law",
@@ -1064,331 +1374,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Two Individuals Convicted and Jailed for Spying on Behalf of Iran in London",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men have been convicted and sentenced following an investigation by security service MI5 into intelligence-gathering operations directed against dissidents and journalists within the United Kingdom. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-            }
-          ]
-        },
-        {
-          "text": "The defendants were found guilty of assisting Iran's Islamic Revolutionary Guard Corps by conducting surveillance and tracking targets operating inside British territory. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
-          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
-          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Police Watchdog Investigates Conduct of Officers Over Targeted Stop-and-Search Operations",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The Independent Office for Police Conduct has launched a formal investigation into the actions of 23 police officers concerning stop-and-search practices on the London Underground network. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
-            }
-          ]
-        },
-        {
-          "text": "Investigators are examining allegations that individual sergeants instructed subordinate officers to specifically target Algerian nationals during routine transit security checks. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Alleged targeting of Algerians by British Transport Police investigated",
-          "url": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 23 police officers under investigation over London Underground 'stop and search' operation",
-          "url": "https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Emergency Funding Package Awarded to Cleveland Police Force",
-      "topic": "Politics & Law",
-      "public_impact": 58,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Cleveland Police has been allocated a financial funding boost totaling £20 million to address operational constraints and resource shortages within the regional constabulary. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
-            }
-          ]
-        },
-        {
-          "text": "The package includes £15 million in immediate emergency funding, with an additional £5 million slated for supplementary support in subsequent operating years. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
-          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Inquest Hears Allegations Regarding Unauthorized Viewing of Tiger Attack Victim's Body",
-      "topic": "Health & Science",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "An ongoing coroner's inquest has been told that medical personnel viewed the body of a fatal animal attack victim without proper authorization following an incident at Yorkshire Wildlife Park. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo"
-            }
-          ]
-        },
-        {
-          "text": "The legal proceedings are examining the circumstances surrounding the death of the 24-year-old man who entered the enclosure, alongside subsequent handling procedures by responding professionals. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Medics viewed tiger attack victim's body without permission, inquest told",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Government Unveils New Universal Household BBC Funding Plan",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The culture secretary has outlined a new funding model for the BBC that introduces a universal national media licence covering all households ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
-            }
-          ]
-        },
-        {
-          "text": "Set to begin in 2028, the mandatory fee will be priced at £150 annually, replacing the current £180 charge previously paid by roughly 23 million households ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
-            }
-          ]
-        },
-        {
-          "text": "Proponents argue the policy functions effectively as a tax reduction for the majority of citizens, while critics have raised concerns regarding the mandatory universal scope of the levy ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — New BBC licence fee plan for every household set out by culture secretary",
-          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — BBC scrambles to work out if it will be better off with new £150 universal licence fee",
-          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee"
-        },
-        {
-          "id": "3",
-          "label": "Al Jazeera World — BBC to be funded by all UK households under reduced TV licence fee",
-          "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — New BBC licence fee is really a tax cut – but try telling Kemi and Nige",
-          "url": "https://www.theguardian.com/politics/2026/dec/16/bbc-licence-fee-is-really-a-tax-cut-but-try-telling-the-politicians"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
-    },
-    {
-      "headline": "Met Office Confirms 2026 as Warmest Year on Record for the UK",
-      "topic": "Health & Science",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Met Office has announced that 2026 is projected to be the hottest year in the UK since official records began in 1884 ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
-            }
-          ]
-        },
-        {
-          "text": "Average mean temperatures are expected to reach approximately 10.25C, surpassing the previous record set during the preceding year ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
-            }
-          ]
-        },
-        {
-          "text": "Researchers attribute the milestone to an unusually high frequency of days exceeding 30C, particularly across southern regions ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — This year will be the UK's hottest ever, Met Office says",
-          "url": "https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — 2026 likely to have been UK’s hottest year on record, Met Office says",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 03:45 GMT"
     }
   ]
 };
