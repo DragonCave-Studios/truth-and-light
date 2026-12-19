@@ -1,6 +1,212 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "19 Dec 2026, 19:59 GMT",
+  "updated_gmt": "19 Dec 2026, 22:48 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Demands Halt to Briefings Over Lords Reform Row",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has called for unauthorized government briefings against King Charles to cease immediately amidst escalating tensions regarding proposed legislation to abolish the House of Lords. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        },
+        {
+          "text": "The friction follows Buckingham Palace's intervention regarding the constitutional reform plans, prompting calls from opposition figures for a formal leak inquiry into anonymous criticisms directed from within government circles. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Burnham says 'unauthorised briefings' against King over plans to scrap the Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 22:48 GMT"
+    },
+    {
+      "headline": "French Police Detain Hundreds During Nationwide Pre-Christmas Protests",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "French authorities deployed significant security forces and utilized tear gas to manage anti-government demonstrations across major cities, resulting in hundreds of arrests during a busy pre-Christmas shopping weekend. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france"
+            }
+          ]
+        },
+        {
+          "text": "The interior ministry reported that nationwide turnout reached approximately 73,000 individuals, reflecting lower numbers compared to previous weekends of unrest as police executed strict bag checks at major transport hubs. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Police and courts crack down on France’s pre-Christmas protests",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Police fire tear gas as anti-government protests sweep France",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 22:48 GMT"
+    },
+    {
+      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three adults died at the scene of an overnight house fire in Londonderry, according to local police reports. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "Two additional individuals were transported to a hospital to receive treatment for smoke inhalation following the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 22:48 GMT"
+    },
+    {
+      "headline": "Glasgow Carnival Cancelled Following Serious Ride Accident",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Irn-Bru Carnival in Glasgow has been cancelled for the remainder of the winter season after an incident involving an amusement ride left a 44-year-old woman with life-threatening injuries and injured others. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        },
+        {
+          "text": "Eyewitnesses at the venue described the sudden accident as resembling a severe traffic collision before emergency services secured the area. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Glasgow carnival ride accident 'was like watching a car crash'",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident left woman with life-threatening injuries",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 22:48 GMT"
+    },
     {
       "headline": "Prime Minister Defends Plans to Abolish House of Lords Amid Palace Discussions",
       "topic": "Politics & Law",
@@ -1102,237 +1308,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Former Chancellor Urges Progress on Proposed Leeds Tram Network",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 70,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "Former chancellor Rachel Reeves has called on government ministers to proceed with the delivery of the multi-billion-pound Leeds tram project ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
-            }
-          ]
-        },
-        {
-          "text": "The intervention comes as current transport officials review the infrastructure plans to determine whether the proposed system provides sufficient value for public funds ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — ‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Prime Minister Andy Burnham Unveils 10-Year Plan Including House of Lords Abolition",
-      "topic": "Politics & Law",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has released a 10-year policy blueprint for the United Kingdom, proposing structural overhauls across public services, transport, and constitutional arrangements ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
-            }
-          ]
-        },
-        {
-          "text": "A central component of the strategy is the replacement of the House of Lords with an indirectly elected senate of the nations and regions, prompting discussions with Buckingham Palace regarding the constitutional implications ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
-            }
-          ]
-        },
-        {
-          "text": "Additional measures outlined in the document include a national care service, reforms to water company ownership, and capped long-distance train fares ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/burnham-proposal-to-abolish-lords-in-10-year-plan-sets-scene-for-showdown-with-palace"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Failing water companies to become public-owned or not for profit, says Burnham",
-          "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "Two Men Convicted and Jailed for Spying on UK Journalists for Iranian Intelligence",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two individuals have received prison sentences following an investigation by MI5 into surveillance operations targeting journalists in the United Kingdom on behalf of Iran's Islamic Revolutionary Guard Corps ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-            }
-          ]
-        },
-        {
-          "text": "Mostafa Sepahvand, aged 41, and Farhad Javadi Manesh, aged 46, were convicted of assisting foreign intelligence operations aimed at staff working for London-based Persian-language media outlets ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
-          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
-          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Two Iranian men jailed for spying on UK-based journalists",
-          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
-    },
-    {
-      "headline": "Poundland Secured Through Rescue Deal and Pledges Investment",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Discount retailer Poundland has been acquired in a last-minute rescue agreement designed to protect over 10,000 jobs across its UK and Ireland store network ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        },
-        {
-          "text": "Following weeks of financial uncertainty, the new ownership group has committed substantial funding toward rebuilding the retailer's supply chain and operations ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
-          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 05:59 GMT"
     }
   ]
 };
