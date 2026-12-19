@@ -1,6 +1,300 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "19 Dec 2026, 00:57 GMT",
+  "updated_gmt": "19 Dec 2026, 11:10 GMT",
   "articles": [
+    {
+      "headline": "University of Cambridge Chancellor Steps Back Amid Misconduct Investigation",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The University of Cambridge's chancellor has stepped back from ceremonial duties following a formal university investigation into allegations of inappropriate staff-student relationships ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
+            }
+          ]
+        },
+        {
+          "text": "The official, Labour peer Lord Chris Smith, has denied all allegations of misconduct levelled against him by the institution ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Cambridge chancellor steps back from some duties after serious misconduct probe",
+          "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Cambridge embroiled in new row over allegations against chancellor",
+          "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
+    {
+      "headline": "Prime Minister Defends Proposed House of Lords Abolition",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has defended government proposals to abolish the House of Lords and replace it with an elected senate ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+            }
+          ]
+        },
+        {
+          "text": "Ministers stated the changes are necessary to modernise representation, though opposition politicians have dismissed the plans as a distraction ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
+          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
+    {
+      "headline": "Multiple Injuries Reported Following Incident on Glasgow Carnival Ride",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "Three individuals were hospitalised following an incident on a ride at the Glasgow Carnival, according to emergency services ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        },
+        {
+          "text": "Police Scotland confirmed that those injured include a nine-year-old girl and a woman who sustained life-threatening injuries ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Girl, 9, and two women injured - including one critically - on carnival ride",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
+    {
+      "headline": "Teenager Sentenced to 15 Years Detention for School Attempted Murder",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A 16-year-old boy has been sentenced to 15 years detention after being convicted of attempted murder following a stabbing at a school ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+            }
+          ]
+        },
+        {
+          "text": "Court proceedings heard that the defendant targeted a fellow pupil and exhibited extreme hostility during the trial process ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
+          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
+    {
+      "headline": "Kent Police Respond to Incidents of Disorder at Bluewater Shopping Centre",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Kent Police deployed a significant number of officers to the Bluewater shopping complex following reports of public disorder ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Authorities confirmed that three teenagers have been arrested in connection with the incidents investigated by regional response teams ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Three teens arrested after shopping centre disorder",
+          "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
+    {
+      "headline": "New Legislation Automatically Revokes Parental Rights for Domestic Homicide",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A new statute taking effect across the United Kingdom will automatically remove parental rights from parents who kill their partners ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
+            }
+          ]
+        },
+        {
+          "text": "Legal advocates note the legislative change is designed to shield children from further trauma and streamline custody decisions ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Parents who kill partners to lose rights over their children",
+          "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "19 Dec 2026, 11:10 GMT"
+    },
     {
       "headline": "Prime Minister Defends Constitutional Reform Plans Following Palace Intervention",
       "topic": "Politics & Law",
@@ -1045,335 +1339,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "18 Dec 2026, 00:10 GMT"
-    },
-    {
-      "headline": "Poundland Rescued from Administration in Last-Minute Deal",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Discount retailer Poundland has been saved from collapse through a last-minute acquisition agreement that secures over 10,000 jobs across the UK and Ireland ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        },
-        {
-          "text": "The new owner has pledged a multi-million-pound investment to rebuild the company's supply base following weeks of commercial uncertainty ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
-          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 00:10 GMT"
-    },
-    {
-      "headline": "Two Individuals Convicted of Aiding Iranian Intelligence Operations in UK",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men have been convicted for assisting Iran's Islamic Revolutionary Guard Corps by targeting journalists and individuals within the United Kingdom ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-            }
-          ]
-        },
-        {
-          "text": "Security services intervened to stop the planned intelligence operations, leading to subsequent criminal prosecutions and prison sentences ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — How MI5 stopped an Iran 'assassination' plot in London",
-          "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two Iranian spies who targeted journalists in UK jailed",
-          "url": "https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 00:10 GMT"
-    },
-    {
-      "headline": "Inquest Hears Medical Staff Viewed Tiger Attack Victim's Body Without Authorization",
-      "topic": "Health & Science",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Yorkshire",
-      "paragraphs": [
-        {
-          "text": "During a pre-inquest review into the death of a man killed inside a wildlife park tiger enclosure, it was revealed that medical professionals viewed his body without permission ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-            }
-          ]
-        },
-        {
-          "text": "The victim's parents expressed deep disappointment over the improper handling and viewing of their son's remains ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Medics viewed tiger attack victim's body without permission, inquest told",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Tiger victim's parents disappointed by medics who 'disrespected' his body",
-          "url": "https://news.sky.com/story/tiger-victims-parents-disappointed-by-medics-who-disrespected-his-body-13625101"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 00:10 GMT"
-    },
-    {
-      "headline": "Cleveland Police Receive Emergency Funding Package",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Cleveland Police is set to receive an emergency funding boost of millions of pounds to support regional operations over the coming years ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Local police leadership described the financial package as a significant development for regional law enforcement capabilities ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Police chief says £20m boost is 'defining moment'",
-          "url": "https://www.bbc.co.uk/news/articles/c91433g6gm8mo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 00:10 GMT"
-    },
-    {
-      "headline": "Prime Minister Unveils 10-Year Policy Blueprint Featuring Constitutional and Economic Reforms",
-      "topic": "Politics & Law",
-      "public_impact": 88,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has introduced a 10-year strategic plan for the United Kingdom, encompassing proposed changes to public ownership, transportation, and governance structures. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            }
-          ]
-        },
-        {
-          "text": "Central to the proposal is the replacement of the House of Lords with an indirectly elected senate of the nations and regions, a move that has prompted direct administrative scrutiny from Buckingham Palace and expressions of concern from parliamentary officials. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            }
-          ]
-        },
-        {
-          "text": "Additional measures within the comprehensive blueprint include shifting failing water companies into public or not-for-profit models, capping long-distance train fares, and introducing local public control over bus networks. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — House of Lords to be scrapped in Burnham's 10-year plan",
-          "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Failing water companies to become public-owned or not for profit, says Burnham",
-          "url": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Rescue Agreement Secured for Retailer Poundland Protecting Thousands of Jobs",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Discount retail chain Poundland has been acquired through a last-minute rescue deal designed to secure more than 10,000 jobs across its hundreds of store locations in the UK and Ireland. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        },
-        {
-          "text": "The transaction follows an extended period of financial uncertainty for the company. The incoming ownership group has committed substantial capital investment to reconstruct the retailer's supply infrastructure. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Poundland saviour pledges £50m investment to rebuild discounter",
-          "url": "https://news.sky.com/story/poundland-saviour-pledges-50m-investment-to-rebuild-discounter-13624798"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "17 Dec 2026, 20:58 GMT"
     }
   ]
 };
