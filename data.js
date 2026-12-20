@@ -1,6 +1,276 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "20 Dec 2026, 13:53 GMT",
+  "updated_gmt": "20 Dec 2026, 18:01 GMT",
   "articles": [
+    {
+      "headline": "Downing Street Seeks Source of Unauthorised Briefings Concerning the King",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Downing Street has initiated efforts to identify the source behind anonymous critical remarks directed at the monarch regarding proposals to reform the House of Lords. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The prime minister's spokesperson stated that the unauthorised statements must cease immediately as political friction intensifies around proposed legislative changes. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 18:01 GMT"
+    },
+    {
+      "headline": "Fatal Motorway Collision Occurs on M6 Involving Lorry and Van",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men have died following a collision on the M6 motorway after a lorry struck a stationary van that had broken down. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services attended the incident, and police investigations into the circumstances surrounding the crash are ongoing. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
+          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 18:01 GMT"
+    },
+    {
+      "headline": "Several Arrests Made Following Suspected Shooting Incident in Kent",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Kent Police have arrested seven individuals following a suspected shooting incident that left a teenager injured. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have appealed to the public for witnesses and any information regarding suspicious activity in the area. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 18:01 GMT"
+    },
+    {
+      "headline": "Three Fatalities Recorded Following House Fire in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three people died and two others sustained injuries in a residential property fire in Londonderry. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "The victims of the early morning incident have been publicly identified by local authorities as the community responds to the event. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 18:01 GMT"
+    },
+    {
+      "headline": "King Charles to Deliver Annual Christmas Message from Highgrove",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "King Charles is set to broadcast his annual Christmas message from his private residence at Highgrove in Gloucestershire for the first time. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+            }
+          ]
+        },
+        {
+          "text": "The traditional holiday address marks a departure from previous locations used by the monarch for the broadcast. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — King's Christmas message to come from Highgrove for first time",
+          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — King breaks with tradition to deliver Christmas speech from Highgrove",
+          "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 18:01 GMT"
+    },
     {
       "headline": "No 10 Denounces Anonymous Briefings Following House of Lords Debate",
       "topic": "Politics & Law",
@@ -1016,261 +1286,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "19 Dec 2026, 19:59 GMT"
-    },
-    {
-      "headline": "University of Cambridge Chancellor Steps Back Amid Misconduct Investigation",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The University of Cambridge's chancellor has stepped back from ceremonial duties following a formal university investigation into allegations of inappropriate staff-student relationships ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
-            }
-          ]
-        },
-        {
-          "text": "The official, Labour peer Lord Chris Smith, has denied all allegations of misconduct levelled against him by the institution ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Cambridge chancellor denies misconduct towards students after university investigation",
-          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Cambridge chancellor steps back from some duties after serious misconduct probe",
-          "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Cambridge embroiled in new row over allegations against chancellor",
-          "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "Prime Minister Defends Proposed House of Lords Abolition",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has defended government proposals to abolish the House of Lords and replace it with an elected senate ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-            }
-          ]
-        },
-        {
-          "text": "Ministers stated the changes are necessary to modernise representation, though opposition politicians have dismissed the plans as a distraction ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "Multiple Injuries Reported Following Incident on Glasgow Carnival Ride",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Three individuals were hospitalised following an incident on a ride at the Glasgow Carnival, according to emergency services ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        },
-        {
-          "text": "Police Scotland confirmed that those injured include a nine-year-old girl and a woman who sustained life-threatening injuries ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Girl, 9, and two women injured - including one critically - on carnival ride",
-          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "Teenager Sentenced to 15 Years Detention for School Attempted Murder",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A 16-year-old boy has been sentenced to 15 years detention after being convicted of attempted murder following a stabbing at a school ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-            }
-          ]
-        },
-        {
-          "text": "Court proceedings heard that the defendant targeted a fellow pupil and exhibited extreme hostility during the trial process ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
-          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "Kent Police Respond to Incidents of Disorder at Bluewater Shopping Centre",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Kent Police deployed a significant number of officers to the Bluewater shopping complex following reports of public disorder ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Authorities confirmed that three teenagers have been arrested in connection with the incidents investigated by regional response teams ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Three teens arrested after shopping centre disorder",
-          "url": "https://www.bbc.co.uk/news/articles/c9x2e2p4102yo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
     }
   ]
 };
