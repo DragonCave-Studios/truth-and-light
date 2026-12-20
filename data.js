@@ -1,6 +1,290 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "20 Dec 2026, 18:01 GMT",
+  "updated_gmt": "20 Dec 2026, 21:59 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Demands Halt to Briefings Over House of Lords Reform Plans",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Prime Minister's office has stated that unauthorised briefings regarding proposals to abolish the House of Lords must cease immediately. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The intervention follows political friction surrounding a ten-year strategy put forward by Andy Burnham, which includes replacing the second chamber with an elected body by 2030. ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+            }
+          ]
+        },
+        {
+          "text": "Some Labour peers have raised concerns regarding the proposed timetable and the current lack of detail in the reform documents. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 21:59 GMT"
+    },
+    {
+      "headline": "Fatal Motorway Collision Occurs After Lorry Strikes Broken-Down Van on M6",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men have died on the M6 following an incident where a lorry collided with a stationary van that had broken down on the motorway. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the scene, and police forces have launched an investigation to establish the circumstances surrounding the crash. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
+          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
+          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 21:59 GMT"
+    },
+    {
+      "headline": "Manchester United Sinks to Bottom of Premier League Following Arsenal Defeat",
+      "topic": "Economy & Finance",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Manchester United will occupy the bottom position of the Premier League table on Christmas Day after suffering a 3-2 defeat against Arsenal. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+            }
+          ]
+        },
+        {
+          "text": "The result extends Arsenal's lead at the top of the standings to six points, while highlighting ongoing defensive vulnerabilities for the visiting side. ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
+          "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Manchester United go bottom of Premier League table after defeat to Arsenal",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 21:59 GMT"
+    },
+    {
+      "headline": "Seven Arrested Following Suspected Shooting Incident Involving Teenager in Kent",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Kent Police have arrested seven individuals following an investigation into a suspected shooting that left a teenager injured. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+            }
+          ]
+        },
+        {
+          "text": "Law enforcement officials have issued appeals for public witnesses to come forward with any information related to suspicious activity in the area. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 21:59 GMT"
+    },
+    {
+      "headline": "Three Dead Following House Fire Incident in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three people have died and two others sustained injuries following a residential house fire in Londonderry. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "The victims have been publicly identified by authorities as local residents, prompting widespread local expressions of sorrow. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 21:59 GMT"
+    },
     {
       "headline": "Downing Street Seeks Source of Unauthorised Briefings Concerning the King",
       "topic": "Politics & Law",
@@ -1026,266 +1310,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "19 Dec 2026, 22:48 GMT"
-    },
-    {
-      "headline": "Glasgow Carnival Cancelled Following Serious Ride Accident",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "The Irn-Bru Carnival in Glasgow has been cancelled for the remainder of the winter season after an incident involving an amusement ride left a 44-year-old woman with life-threatening injuries and injured others. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        },
-        {
-          "text": "Eyewitnesses at the venue described the sudden accident as resembling a severe traffic collision before emergency services secured the area. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Glasgow carnival ride accident 'was like watching a car crash'",
-          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident left woman with life-threatening injuries",
-          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 22:48 GMT"
-    },
-    {
-      "headline": "Prime Minister Defends Plans to Abolish House of Lords Amid Palace Discussions",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has defended proposed legislation to abolish the House of Lords and replace it with an elected senate, stating that the current upper chamber is not fully representative ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-            }
-          ]
-        },
-        {
-          "text": "Cabinet ministers have welcomed recent commentary from Buckingham Palace regarding the constitutional overhaul, emphasising that the discussions are part of standard democratic debate ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Burnham defends plans to abolish House of Lords",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham welcomes king's comments on plans to abolish House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 19:59 GMT"
-    },
-    {
-      "headline": "Carnival Cancelled Following Serious Ride Accident in Glasgow",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "The Irn-Bru Carnival in Glasgow has been permanently cancelled for the remainder of the season following a severe accident on one of its attractions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services attended the incident after a 44-year-old woman sustained life-threatening injuries, alongside injuries reported to other attendees ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Glasgow carnival ride accident",
-          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Glasgow carnival will not reopen",
-          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 19:59 GMT"
-    },
-    {
-      "headline": "Fatal House Fire Investigated in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three adults died at the scene of an overnight house fire in Londonderry, according to local police reports ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "Two additional individuals were transported to a nearby hospital for treatment following exposure to smoke inhalation during the incident ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 19:59 GMT"
-    },
-    {
-      "headline": "University Investigates Cambridge Chancellor Following Misconduct Allegations",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The University of Cambridge has conducted an internal inquiry into Labour peer Lord Chris Smith regarding allegations of inappropriate staff-student relationships ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
-            }
-          ]
-        },
-        {
-          "text": "Following the investigation, the chancellor has stepped back from certain official responsibilities while continuing to deny the claims made against him ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Cambridge chancellor denies misconduct towards students",
-          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Cambridge chancellor steps back from some duties",
-          "url": "https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 19:59 GMT"
     }
   ]
 };
