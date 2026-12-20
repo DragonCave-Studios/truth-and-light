@@ -1,6 +1,259 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "20 Dec 2026, 07:17 GMT",
+  "updated_gmt": "20 Dec 2026, 13:53 GMT",
   "articles": [
+    {
+      "headline": "No 10 Denounces Anonymous Briefings Following House of Lords Debate",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Downing Street has stated that unauthorised briefings criticising the monarch over potential plans to reform the House of Lords must cease immediately. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The remarks follow discussions regarding proposals to alter the structure of parliament's second legislative chamber. Officials are currently working to identify the origin of the anonymous comments. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — No 10 tries to find source of briefing against king in House of Lords row",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 13:53 GMT"
+    },
+    {
+      "headline": "Fatal Motorway Collision Occurs After Lorry Strikes Broken-Down Van",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men died following a collision on the motorway involving a heavy goods vehicle and a stationary van. Police confirmed that the van had broken down prior to the impact. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services attended the scene, leading to temporary traffic disruptions while investigations were conducted. Further details regarding the exact sequence of events remain under review by local authorities. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
+          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 13:53 GMT"
+    },
+    {
+      "headline": "Decommissioning Costs for Sellafield Nuclear Site Rise Significantly",
+      "topic": "Economy & Finance",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "North West",
+      "paragraphs": [
+        {
+          "text": "Financial accounts indicate that the estimated cost of cleaning up the Sellafield nuclear facility has increased substantially over a twelve-month period. The projected total expenditure has risen by approximately forty billion pounds. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+            }
+          ]
+        },
+        {
+          "text": "In addition to financial adjustments, the anticipated completion date for the decommissioning work has been extended by several decades. Management of the state-owned site continues under ongoing regulatory oversight. ",
+          "cites": [
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+        },
+        {
+          "id": "b",
+          "label": "The Guardian UK — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 13:53 GMT"
+    },
+    {
+      "headline": "Health Officials Issue Guidance Amid Early Onset of Seasonal Flu",
+      "topic": "Health & Science",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Public health specialists have released warnings following an earlier-than-usual rise in seasonal influenza cases across the country. Citizens in vulnerable categories are being encouraged to receive vaccinations to mitigate severe health risks. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
+            }
+          ]
+        },
+        {
+          "text": "Medical professionals note that early transmission rates can place added pressure on health services during the winter period. Maintaining preventative measures remains a key focus for local health authorities. ",
+          "cites": [
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Health experts issue Christmas warning after early start to UK flu season",
+          "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
+        },
+        {
+          "id": "b",
+          "label": "The Guardian UK — Health experts issue Christmas warning after early start to UK flu season",
+          "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 13:53 GMT"
+    },
+    {
+      "headline": "Investigation Underway Following House Fire Fatality in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Emergency services responded to a residential fire in Londonderry where multiple fatalities and injuries were recorded. Local authorities have initiated inquiries to determine the cause of the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "Community members and local representatives have expressed condolences following the event. Forensic examinations at the site are ongoing to establish formal findings. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Victims of Derry house fire named locally",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 13:53 GMT"
+    },
     {
       "headline": "Prime Minister Demands Halt to Briefings Against King Charles Over House of Lords Proposals",
       "topic": "Politics & Law",
@@ -1018,265 +1271,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "New Legislation Automatically Revokes Parental Rights for Domestic Homicide",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A new statute taking effect across the United Kingdom will automatically remove parental rights from parents who kill their partners ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
-            }
-          ]
-        },
-        {
-          "text": "Legal advocates note the legislative change is designed to shield children from further trauma and streamline custody decisions ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Parents who kill partners to lose rights over their children",
-          "url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 11:10 GMT"
-    },
-    {
-      "headline": "Prime Minister Defends Constitutional Reform Plans Following Palace Intervention",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has reiterated his commitment to governmental restructuring, stating that the country cannot remain a museum state following public expressions of concern from Buckingham Palace regarding proposals to alter the upper chamber ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-            }
-          ]
-        },
-        {
-          "text": "Whitehall sources indicated surprise at the unusual public intervention by the sovereign regarding ongoing legislative plans, though administration officials maintained that the reform agenda remains unaffected ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Federal Court Sentences Luigi Mangione Over UnitedHealthcare Executive Killing",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Luigi Mangione has been sentenced in a Manhattan federal court to over 35 years of imprisonment following the fatal shooting of healthcare executive Brian Thompson ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
-            }
-          ]
-        },
-        {
-          "text": "During the proceedings, prosecutors had sought a life sentence, while the defendant expressed remorse directly to the victim's grieving family members ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Luigi Mangione sentenced to more than 35 years after health exec killing",
-          "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Court Suspends Power of Attorney Regarding Explorer Sir Ranulph Fiennes",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A judge has suspended the lasting power of attorney held by the wife of British explorer Sir Ranulph Fiennes following formal legal applications ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-            }
-          ]
-        },
-        {
-          "text": "The interim ruling was issued after relatives raised formal concerns regarding the welfare and physical accessibility of the 82-year-old explorer ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-          "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Teenager Sentenced to 15 Years Detention for School Murder Attempt",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A 16-year-old male has been ordered to serve a 15-year custodial sentence following an attempted murder conviction after a knife attack at a school ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-            }
-          ]
-        },
-        {
-          "text": "Court proceedings revealed that the youth harbored explicit hostility toward women and demonstrated a significant preoccupation with violent offenders prior to the incident ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
-          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
     }
   ]
 };
