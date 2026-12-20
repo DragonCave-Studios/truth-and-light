@@ -1,6 +1,169 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "19 Dec 2026, 22:48 GMT",
+  "updated_gmt": "20 Dec 2026, 01:31 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Calls for Immediate Halt to Briefings Against King Charles",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has stated that unauthorised briefings concerning King Charles must cease immediately amid an ongoing political disagreement regarding proposals to reform the House of Lords. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        },
+        {
+          "text": "The remarks follow criticism from opposition parties calling for an official inquiry into government leaks after administration sources were quoted challenging Buckingham Palace's intervention in the legislative plans. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Burnham says 'unauthorised briefings' against King over plans to scrap the Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 01:31 GMT"
+    },
+    {
+      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three adults died at the scene of an overnight residential fire in Londonderry, according to local police reports. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "Two additional individuals were transported to a hospital for medical treatment following exposure to smoke inhalation during the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 01:31 GMT"
+    },
+    {
+      "headline": "Glasgow Carnival Cancelled Following Severe Ride Accident",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Irn-Bru Carnival in Glasgow has cancelled its remaining winter schedule after an accident on one of the attractions resulted in serious injuries. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        },
+        {
+          "text": "A 44-year-old woman sustained life-threatening injuries during the incident, prompting organizers to keep the venue closed to the public while safety assessments take place. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Glasgow carnival ride accident 'was like watching a car crash'",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident left woman with life-threatening injuries",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 01:31 GMT"
+    },
     {
       "headline": "Prime Minister Demands Halt to Briefings Over Lords Reform Row",
       "topic": "Politics & Law",
@@ -98,60 +261,6 @@ const FALLBACK_DATA = {
           "id": "2",
           "label": "Al Jazeera World — Police fire tear gas as anti-government protests sweep France",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 22:48 GMT"
-    },
-    {
-      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three adults died at the scene of an overnight house fire in Londonderry, according to local police reports. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "Two additional individuals were transported to a hospital to receive treatment for smoke inhalation following the incident. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
         }
       ],
       "claim_sources": [],
@@ -1204,105 +1313,6 @@ const FALLBACK_DATA = {
           "id": "3",
           "label": "BBC England Regions — Boy detained for 15 years for school murder attempt",
           "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Official Data Points to Marginal Retail Rise Driven by Black Friday Sales",
-      "topic": "Economy & Finance",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Official figures indicate that UK retail sales volumes increased by 0.3% in November compared to the previous month, aided by promotional discounting ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
-            }
-          ]
-        },
-        {
-          "text": "Analysts noted that despite recording the strongest Black Friday sales impact in three years, the figures reflect cautious spending habits among consumers approaching the festive period ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "claim",
-              "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Huge demand for Grand Theft Auto VI drives up shop sales",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Strongest Black Friday effect for three years fails to ignite retail sales",
-          "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "3",
-          "label": "Sky News UK — Strongest Black Friday effect for three years fails to ignite retail sales",
-          "url": "https://news.sky.com/story/strongest-black-friday-effect-for-three-years-fails-to-ignite-retail-sales-13625177"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Woman in Life-Threatening Condition Following Ride Incident at Glasgow Indoor Carnival",
-      "topic": "Health & Science",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "A 44-year-old woman is reported to be in a life-threatening condition following an accident on a ride at the Irn-Bru Carnival held at the Scottish Event Campus in Glasgow ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services transported two additional individuals, including a nine-year-old girl and a 21-year-old woman, to the hospital for treatment following the Friday incident ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
         }
       ],
       "claim_sources": [],
