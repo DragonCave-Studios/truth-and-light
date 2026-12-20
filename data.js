@@ -1,6 +1,243 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "20 Dec 2026, 01:31 GMT",
+  "updated_gmt": "20 Dec 2026, 07:17 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Demands Halt to Briefings Against King Charles Over House of Lords Proposals",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Andy Burnham has called for an immediate cessation of unauthorised briefings targeting King Charles amid an escalating political dispute regarding proposed reforms to the House of Lords. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        },
+        {
+          "text": "The controversy intensified after government sources were quoted criticising Buckingham Palace for its intervention in the legislative plans. Consequently, opposition figures have pressed the administration to launch a formal leak inquiry to address the source of the anonymous remarks. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News — Burnam defends plans to abolish House of Lords",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — Burnham demands anonymous briefings against King Charles stop immediately",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian — Burnham demands anonymous briefings against King Charles stop immediately",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 07:17 GMT"
+    },
+    {
+      "headline": "Cost of Decommissioning Sellafield Nuclear Site Increases by £40bn in a Year",
+      "topic": "Economy & Finance",
+      "public_impact": 82,
+      "scope": "UK National",
+      "region": "North West",
+      "paragraphs": [
+        {
+          "text": "Financial accounts reveal that the projected expenditure required to clean up the Sellafield nuclear facility has risen by £40 billion over a twelve-month period. The total decommissioning bill for the Cumbrian site is now estimated at £190.7 billion. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+            }
+          ]
+        },
+        {
+          "text": "Alongside the financial increase, the expected completion date for the extensive environmental clean-up has been delayed by 25 years, moving from 2120 to 2145. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 07:17 GMT"
+    },
+    {
+      "headline": "Fatal House Fire in Londonderry Claims Three Lives",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three adults died at the scene following a domestic property fire overnight in Londonderry. Emergency services responded to the incident and transported two additional individuals to hospital for medical care related to smoke inhalation. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
+          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 07:17 GMT"
+    },
+    {
+      "headline": "Glasgow Carnival Ride Accident Leaves Woman with Life-Threatening Injuries",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Irn-Bru Carnival in Glasgow has been cancelled for the remainder of the winter season following a serious accident involving a fairground ride. A 44-year-old woman sustained life-threatening injuries during the incident, while other attendees also suffered harm. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+            }
+          ]
+        },
+        {
+          "text": "Event organizers confirmed that operations would not resume while investigations and safety assessments are conducted. Witnesses described the event as severely distressing. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Glasgow carnival ride accident was like watching a car crash",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident",
+          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Glasgow carnival ride accident was like watching a car crash",
+          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 07:17 GMT"
+    },
+    {
+      "headline": "King Charles to Broadcast Annual Christmas Message from Highgrove Residence",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "King Charles will deliver his traditional Christmas broadcast from his private residence at Highgrove in Gloucestershire, marking a departure from historical precedent. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+            }
+          ]
+        },
+        {
+          "text": "The monarch frequently utilizes the private Gloucestershire property during the period immediately preceding the holiday season, but has not previously recorded the holiday address from the location. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — King's Christmas message to come from Highgrove",
+          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — King breaks with tradition to deliver Christmas speech from Highgrove",
+          "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "20 Dec 2026, 07:17 GMT"
+    },
     {
       "headline": "Prime Minister Calls for Immediate Halt to Briefings Against King Charles",
       "topic": "Politics & Law",
@@ -1040,284 +1277,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Undercover Investigation Alleges Pay Violations at Midlands Warehouses",
-      "topic": "Economy & Finance",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "An investigative report has suggested that minimum-wage workers operating within Midlands distribution hubs linked to major online retailers have faced systemic payment irregularities ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
-            }
-          ]
-        },
-        {
-          "text": "Agency personnel employed by third-party logistics firms reportedly experienced withheld statutory entitlements alongside mandatory 12-hour shift schedules across six-day work weeks ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
-          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Ride Incident at Glasgow Indoor Carnival Leaves Three Hospitalised",
-      "topic": "Health & Science",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Three individuals have required hospital treatment following a technical failure or accident involving an amusement ride at the indoor festive event hosted within the Scottish Event Campus ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the scene on Friday evening, confirming that a 44-year-old female visitor sustained life-threatening injuries during the incident ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Woman very seriously injured on ride at Glasgow indoor carnival",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Woman very seriously injured on ride at Glasgow indoor carnival",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 00:57 GMT"
-    },
-    {
-      "headline": "Prime Minister Defends House of Lords Reform Proposals Following Royal Intervention",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has defended his administration's proposals to replace the House of Lords, stating that the nation cannot remain a museum state ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-            }
-          ]
-        },
-        {
-          "text": "The remarks follow a rare public intervention from Buckingham Palace, where officials expressed concern regarding how the legislative scrutiny and experience of the upper chamber will be safeguarded under the new plans ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/commentisfree/2026/dec/18/king-charles-andy-burnham-plan-pm-government"
-            }
-          ]
-        },
-        {
-          "text": "Government sources indicated that despite the royal feedback, the prime minister remains committed to pushing forward with the constitutional overhaul ",
-          "cites": [
-            {
-              "id": "4",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Britain can't be a 'museum state', says Burnham on Lords plans",
-          "url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — King Charles’s meddling in Burnham’s plan is a misstep – there’s no defending the Lords",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/king-charles-andy-burnham-plan-pm-government"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "4",
-          "label": "The Guardian UK — Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-          "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Court Suspends Power of Attorney for Wife of Explorer Sir Ranulph Fiennes",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A judge has suspended the lasting power of attorney held by the wife of British explorer Sir Ranulph Fiennes following welfare concerns raised by relatives ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-            }
-          ]
-        },
-        {
-          "text": "Justice Stephen Cobb stated that the allegations regarding the care of the 82-year-old explorer warranted interim protection and further formal investigation ",
-          "cites": [
-            {
-              "id": "4",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-          "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Wife of Sir Ranulph Fiennes has power of attorney suspended",
-          "url": "https://news.sky.com/story/wife-of-adventurer-sir-ranulph-fiennes-has-power-of-attorney-suspended-13625340"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-        },
-        {
-          "id": "4",
-          "label": "The Guardian UK — Ranulph Fiennes’s wife has lasting power of attorney suspended",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
-    },
-    {
-      "headline": "Teenager Detained for 15 Years Over School Murder Attempt",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A 16-year-old boy has been sentenced to detention for 15 years for the attempted murder of a fellow pupil at a school ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-            }
-          ]
-        },
-        {
-          "text": "The court heard during proceedings that the offender harbored a hatred of women and displayed an obsession with violent killers prior to the attack ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Boy detained for 15 years for school murder attempt",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Boy sentenced for attempted murder of girl at school",
-          "url": "https://news.sky.com/story/boy-who-stabbed-girl-in-school-sentenced-for-attempted-murder-13624972"
-        },
-        {
-          "id": "3",
-          "label": "BBC England Regions — Boy detained for 15 years for school murder attempt",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "18 Dec 2026, 21:26 GMT"
     }
   ]
 };
