@@ -1,6 +1,226 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "20 Dec 2026, 21:59 GMT",
+  "updated_gmt": "21 Dec 2026, 00:55 GMT",
   "articles": [
+    {
+      "headline": "Prime Minister Calls for Immediate Halt to Briefings Against King Over House of Lords Plans",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Prime Minister's office has stated that unauthorised briefings directed at the monarch regarding proposals to abolish the House of Lords must cease immediately. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The friction follows political debate surrounding proposed constitutional overhauls, which has drawn resistance from some parliamentary figures questioning the timeline and implementation details. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 00:55 GMT"
+    },
+    {
+      "headline": "Two Fatalities Recorded Following Motorway Collision Involving Lorry and Van",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Two men lost their lives on the M6 motorway after a heavy goods vehicle collided with a stationary van that had broken down in the roadway. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-1362033"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the incident, prompting temporary lane closures and investigative procedures by local transport authorities. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
+          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Two men die on M6 after lorry hits broken-down van",
+          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 00:55 GMT"
+    },
+    {
+      "headline": "Multiple Arrests Made Following Suspected Shooting Incident in Kent",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Seven individuals have been taken into custody by law enforcement officers following an incident in Folkestone that left a teenager injured by a suspected firearm discharge. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+            }
+          ]
+        },
+        {
+          "text": "Kent Police have initiated an appeal for witnesses and requested that anyone possessing relevant information or dashcam footage come forward to assist inquiries. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Seven arrested after teenager injured in suspected shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 00:55 GMT"
+    },
+    {
+      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "Three people died and two others sustained injuries in a residential property fire in Londonderry during the early hours of Saturday morning. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+            }
+          ]
+        },
+        {
+          "text": "Local authorities and community representatives expressed profound sorrow following the identification of the victims as emergency responders concluded initial site inspections. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
+          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 00:55 GMT"
+    },
     {
       "headline": "Prime Minister Demands Halt to Briefings Over House of Lords Reform Plans",
       "topic": "Politics & Law",
@@ -1099,217 +1319,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "20 Dec 2026, 01:31 GMT"
-    },
-    {
-      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three adults died at the scene of an overnight residential fire in Londonderry, according to local police reports. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "Two additional individuals were transported to a hospital for medical treatment following exposure to smoke inhalation during the incident. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Three dead in overnight house fire in Londonderry",
-          "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three killed and two injured after house fire in Londonderry",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 01:31 GMT"
-    },
-    {
-      "headline": "Glasgow Carnival Cancelled Following Severe Ride Accident",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "The Irn-Bru Carnival in Glasgow has cancelled its remaining winter schedule after an accident on one of the attractions resulted in serious injuries. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        },
-        {
-          "text": "A 44-year-old woman sustained life-threatening injuries during the incident, prompting organizers to keep the venue closed to the public while safety assessments take place. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Glasgow carnival ride accident 'was like watching a car crash'",
-          "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident left woman with life-threatening injuries",
-          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 01:31 GMT"
-    },
-    {
-      "headline": "Prime Minister Demands Halt to Briefings Over Lords Reform Row",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Andy Burnham has called for unauthorized government briefings against King Charles to cease immediately amidst escalating tensions regarding proposed legislation to abolish the House of Lords. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
-            }
-          ]
-        },
-        {
-          "text": "The friction follows Buckingham Palace's intervention regarding the constitutional reform plans, prompting calls from opposition figures for a formal leak inquiry into anonymous criticisms directed from within government circles. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Burnham says 'unauthorised briefings' against King over plans to scrap the Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 22:48 GMT"
-    },
-    {
-      "headline": "French Police Detain Hundreds During Nationwide Pre-Christmas Protests",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "French authorities deployed significant security forces and utilized tear gas to manage anti-government demonstrations across major cities, resulting in hundreds of arrests during a busy pre-Christmas shopping weekend. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france"
-            }
-          ]
-        },
-        {
-          "text": "The interior ministry reported that nationwide turnout reached approximately 73,000 individuals, reflecting lower numbers compared to previous weekends of unrest as police executed strict bag checks at major transport hubs. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Police and courts crack down on France’s pre-Christmas protests",
-          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Police fire tear gas as anti-government protests sweep France",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "19 Dec 2026, 22:48 GMT"
     }
   ]
 };
