@@ -1,6 +1,281 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "21 Dec 2026, 06:38 GMT",
+  "updated_gmt": "21 Dec 2026, 23:20 GMT",
   "articles": [
+    {
+      "headline": "Ex-Husband Sentenced to Life for Drugging and Raping Former Wife",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A British court has sentenced a man to a minimum 25-year prison term after he was convicted of drugging and raping his former wife, alongside related offenses involving four other men. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
+            }
+          ]
+        },
+        {
+          "text": "The victim, who waived her right to anonymity, stated publicly that she hopes the case encourages other survivors of abuse to come forward. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Ex-husband jailed for life for Joanne Young rape and abuse",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — British court sentences man to life for raping ex-wife in Pelicot-like case",
+          "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Al Jazeera World — British court sentences man to life for raping ex-wife in Pelicot-like case",
+          "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 23:20 GMT"
+    },
+    {
+      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Probe",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The University Council of Cambridge has requested that its chancellor, Lord Chris Smith, step back from all official duties following the emergence of further concerns regarding alleged misconduct. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            }
+          ]
+        },
+        {
+          "text": "The former government minister has denied allegations stemming from an investigation into an incident dating back to 2018. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
+          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
+          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
+          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 23:20 GMT"
+    },
+    {
+      "headline": "US Congress Passes Export-Control Bill Targeting Advanced Tech and China",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The US House of Representatives has unanimously passed the Export Controls Modernization Act following a similar unanimous vote in the Senate. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+            }
+          ]
+        },
+        {
+          "text": "The legislation is designed to restrict China's access to sensitive artificial intelligence manufacturing technology and provides lawmakers with increased regulatory oversight. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Al Jazeera World — US House votes to tighten AI chip exports to China amid Nvidia scandal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 23:20 GMT"
+    },
+    {
+      "headline": "Prime Minister Demands Halt to Anonymous Briefings Concerning the Monarchy",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The British government has stated that unauthorized briefings directed against the King must cease immediately following recent political disagreements. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The friction followed reports that an unnamed official criticized royal intervention regarding proposals concerning the future of the House of Lords. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
+          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
+          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 23:20 GMT"
+    },
+    {
+      "headline": "Safety Inspectors Shut Funfair Rides Prior to Glasgow Carnival Accident",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Health and Safety Executive intervened to close two rides at the Irn-Bru Carnival in Glasgow after identifying safety concerns. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+            }
+          ]
+        },
+        {
+          "text": "The enforcement action occurred shortly before a separate ride malfunctioned, resulting in injuries to multiple attendees. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
+          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "21 Dec 2026, 23:20 GMT"
+    },
     {
       "headline": "Prime Minister Demands Halt to Briefings Against the King Over House of Lords Reform Plans",
       "topic": "Politics & Law",
@@ -1072,259 +1347,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "20 Dec 2026, 18:01 GMT"
-    },
-    {
-      "headline": "No 10 Denounces Anonymous Briefings Following House of Lords Debate",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Downing Street has stated that unauthorised briefings criticising the monarch over potential plans to reform the House of Lords must cease immediately. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The remarks follow discussions regarding proposals to alter the structure of parliament's second legislative chamber. Officials are currently working to identify the origin of the anonymous comments. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — No 10 tries to find source of briefing against king in House of Lords row",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 13:53 GMT"
-    },
-    {
-      "headline": "Fatal Motorway Collision Occurs After Lorry Strikes Broken-Down Van",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men died following a collision on the motorway involving a heavy goods vehicle and a stationary van. Police confirmed that the van had broken down prior to the impact. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services attended the scene, leading to temporary traffic disruptions while investigations were conducted. Further details regarding the exact sequence of events remain under review by local authorities. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 13:53 GMT"
-    },
-    {
-      "headline": "Decommissioning Costs for Sellafield Nuclear Site Rise Significantly",
-      "topic": "Economy & Finance",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "North West",
-      "paragraphs": [
-        {
-          "text": "Financial accounts indicate that the estimated cost of cleaning up the Sellafield nuclear facility has increased substantially over a twelve-month period. The projected total expenditure has risen by approximately forty billion pounds. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
-            }
-          ]
-        },
-        {
-          "text": "In addition to financial adjustments, the anticipated completion date for the decommissioning work has been extended by several decades. Management of the state-owned site continues under ongoing regulatory oversight. ",
-          "cites": [
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
-        },
-        {
-          "id": "b",
-          "label": "The Guardian UK — Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-          "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 13:53 GMT"
-    },
-    {
-      "headline": "Health Officials Issue Guidance Amid Early Onset of Seasonal Flu",
-      "topic": "Health & Science",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Public health specialists have released warnings following an earlier-than-usual rise in seasonal influenza cases across the country. Citizens in vulnerable categories are being encouraged to receive vaccinations to mitigate severe health risks. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
-            }
-          ]
-        },
-        {
-          "text": "Medical professionals note that early transmission rates can place added pressure on health services during the winter period. Maintaining preventative measures remains a key focus for local health authorities. ",
-          "cites": [
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Health experts issue Christmas warning after early start to UK flu season",
-          "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
-        },
-        {
-          "id": "b",
-          "label": "The Guardian UK — Health experts issue Christmas warning after early start to UK flu season",
-          "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 13:53 GMT"
-    },
-    {
-      "headline": "Investigation Underway Following House Fire Fatality in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Emergency services responded to a residential fire in Londonderry where multiple fatalities and injuries were recorded. Local authorities have initiated inquiries to determine the cause of the incident. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "Community members and local representatives have expressed condolences following the event. Forensic examinations at the site are ongoing to establish formal findings. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Victims of Derry house fire named locally",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 13:53 GMT"
     }
   ]
 };
