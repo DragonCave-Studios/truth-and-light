@@ -1,6 +1,300 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "21 Dec 2026, 23:20 GMT",
+  "updated_gmt": "22 Dec 2026, 04:40 GMT",
   "articles": [
+    {
+      "headline": "Former UK Councillor Sentenced to Life for Domestic Abuse and Spousal Rape",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Philip Young, a former local councillor, has been sentenced to a minimum 25-year prison term after being convicted of drugging and raping his ex-wife, Joanne Young. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+            }
+          ]
+        },
+        {
+          "text": "Four other men involved in the abuse were also given custodial sentences following the conclusion of the trial. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Ex-husband jailed for life for Joanne Young rape and abuse",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Joanne Young called 'hero of our times' as ex-husband jailed for drugging and raping her",
+          "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
+    {
+      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Inquiry",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The University of Cambridge has requested its chancellor, Lord Chris Smith, to step back from all official duties following an investigation into allegations of professional misconduct. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            }
+          ]
+        },
+        {
+          "text": "The former cabinet minister has denied the allegations, which stem from an incident reported to have occurred during his tenure as master of Pembroke College. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
+          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
+          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Cambridge University asks chancellor Chris Smith to 'step back from all official duties'",
+          "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
+    {
+      "headline": "UN Appoints Interim Secretary-General Amid Security Council Disagreements",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United Nations Security Council appointed Catherine Pollard as interim secretary-general for a two-month period following an impasse in selecting a permanent successor. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+            }
+          ]
+        },
+        {
+          "text": "The deadlock emerged following diplomatic disagreements involving the United Kingdom's stance regarding candidates put forward during the selection process. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — UN Security Council recommends Catherine Pollard as interim chief",
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
+    {
+      "headline": "Prime Minister Demands End to Unauthorised Briefings Concerning the Crown",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Prime Minister's office has stated that anonymous briefings criticising the King over constitutional proposals must cease immediately. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        },
+        {
+          "text": "The controversy followed public discussions regarding plans concerning the potential abolition of the House of Lords. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
+          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
+    {
+      "headline": "Inspectors Close Rides Prior to Glasgow Carnival Incident",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "The Health and Safety Executive issued enforcement notices resulting in the closure of two fairground attractions at a Glasgow event following safety inspections. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The regulatory action was taken after inspectors identified specific operational concerns regarding the equipment shortly before the scheduled opening. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
+          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
+    {
+      "headline": "Ex-Police Officer's Appeal Against Conviction Dismissed in Teesside",
+      "topic": "Politics & Law",
+      "public_impact": 30,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "Teesside Crown Court dismissed an appeal brought by former police officer Stephen Gray against his conviction for sending malicious communications. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The legal proceedings centered on online social media posts that were legally determined to be offensive. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Ex-policeman loses offensive Islam post appeal",
+          "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 04:40 GMT"
+    },
     {
       "headline": "Ex-Husband Sentenced to Life for Drugging and Raping Former Wife",
       "topic": "Politics & Law",
@@ -1022,331 +1316,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "20 Dec 2026, 21:59 GMT"
-    },
-    {
-      "headline": "Three Dead Following House Fire Incident in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three people have died and two others sustained injuries following a residential house fire in Londonderry. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "The victims have been publicly identified by authorities as local residents, prompting widespread local expressions of sorrow. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 21:59 GMT"
-    },
-    {
-      "headline": "Downing Street Seeks Source of Unauthorised Briefings Concerning the King",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Downing Street has initiated efforts to identify the source behind anonymous critical remarks directed at the monarch regarding proposals to reform the House of Lords. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The prime minister's spokesperson stated that the unauthorised statements must cease immediately as political friction intensifies around proposed legislative changes. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 18:01 GMT"
-    },
-    {
-      "headline": "Fatal Motorway Collision Occurs on M6 Involving Lorry and Van",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men have died following a collision on the M6 motorway after a lorry struck a stationary van that had broken down. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services attended the incident, and police investigations into the circumstances surrounding the crash are ongoing. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 18:01 GMT"
-    },
-    {
-      "headline": "Several Arrests Made Following Suspected Shooting Incident in Kent",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Kent Police have arrested seven individuals following a suspected shooting incident that left a teenager injured. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have appealed to the public for witnesses and any information regarding suspicious activity in the area. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 18:01 GMT"
-    },
-    {
-      "headline": "Three Fatalities Recorded Following House Fire in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three people died and two others sustained injuries in a residential property fire in Londonderry. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "The victims of the early morning incident have been publicly identified by local authorities as the community responds to the event. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 18:01 GMT"
-    },
-    {
-      "headline": "King Charles to Deliver Annual Christmas Message from Highgrove",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "King Charles is set to broadcast his annual Christmas message from his private residence at Highgrove in Gloucestershire for the first time. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
-            }
-          ]
-        },
-        {
-          "text": "The traditional holiday address marks a departure from previous locations used by the monarch for the broadcast. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — King's Christmas message to come from Highgrove for first time",
-          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — King breaks with tradition to deliver Christmas speech from Highgrove",
-          "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 18:01 GMT"
     }
   ]
 };
