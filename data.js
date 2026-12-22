@@ -1,6 +1,290 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "22 Dec 2026, 12:16 GMT",
+  "updated_gmt": "22 Dec 2026, 19:43 GMT",
   "articles": [
+    {
+      "headline": "Sixth Man Jailed in Joanne Young Abuse Case as Police Hunt Seventh Suspect",
+      "topic": "Politics & Law",
+      "public_impact": 82,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A sixth individual involved in the abuse of Joanne Young has been sentenced to prison, following a legal process that has drawn widespread public attention ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870"
+            }
+          ]
+        },
+        {
+          "text": "Detectives are continuing their investigation to identify and locate an unknown seventh suspect connected to the case ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Judicial figures have called on digital platforms to provide full disclosure of communications used by offenders in such cases ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Seventh suspect sought in Joanne Young abuse case as sixth man jailed",
+          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870"
+        },
+        {
+          "id": "2",
+          "label": "BBC UK News — Police hunt seventh suspect in Joanne Young case",
+          "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Judge calls on digital platforms for full disclosure as sixth man jailed in Joanne Young case",
+          "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
+    {
+      "headline": "HMRC Denies Cover-Up Over Data Theft Affecting Millions",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "His Majesty's Revenue and Customs has formally denied allegations that it attempted to conceal a major data breach affecting millions of individuals ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-of-data-belonging-to-85-million-people-13626734"
+            }
+          ]
+        },
+        {
+          "text": "Political figures have publicly demanded that the tax authority provide transparent explanations regarding the incident and notification timelines ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — HMRC denies cover-up over theft of data belonging to 8.5 million people",
+          "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-of-data-belonging-to-85-million-people-13626734"
+        },
+        {
+          "id": "2",
+          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
+    {
+      "headline": "Man Convicted of Threatening Andrew Mountbatten-Windsor Near Sandringham",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A 39-year-old man has been found guilty in court after approaching a vehicle carrying Andrew Mountbatten-Windsor near the Sandringham Estate ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531"
+            }
+          ]
+        },
+        {
+          "text": "The magistrate noted that evidence indicated the incident was a targeted confrontation causing fear of violence ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Man found guilty of threatening Andrew Mountbatten-Windsor",
+          "url": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Man found guilty of threatening Andrew Mountbatten-Windsor",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
+    {
+      "headline": "UK Government Reports Lower Borrowing Figures Amid Fiscal Pressures",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Official data indicates that government borrowing reached £8.7bn last month, coming in lower than prior market expectations ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "At the same time, reports note that overall state borrowing costs have increased significantly compared to previous periods alongside flatlining household incomes ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
+          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
+    {
+      "headline": "Murder Investigation Launched Following Fatal Stabbing After Car Crash in Greenwich",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Metropolitan Police have opened a murder inquiry after a 17-year-old male was discovered with fatal stab wounds following a single-vehicle collision in south-east London ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Investigators are actively appealing for witnesses and information from the public as inquiries continue at the scene ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Teenager found with fatal stab wounds after crash",
+          "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
+    {
+      "headline": "Safety Checks Prompt Temporary Closure of Caves at Historic Nottingham Pub",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 20,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "The cave system connected to Ye Olde Trip to Jerusalem pub has been temporarily closed to allow for necessary safety evaluations ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Brewery operators Greene King have confirmed that the main building and remainder of the establishment remain open to visitors during the inspections ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Caves at famous pub closed for safety checks",
+          "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Caves at famous pub closed for safety checks",
+          "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 19:43 GMT"
+    },
     {
       "headline": "HMRC Reprimanded by Watchdog Over Undisclosed Data Breach Affecting Millions",
       "topic": "Politics & Law",
@@ -980,304 +1264,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "Motorway Collision Claiming Two Lives Prompts Police Investigation",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men lost their lives on the M6 motorway after a lorry collided with a van that had broken down in a live lane. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the incident, and law enforcement authorities are continuing inquiries to establish the sequence of events leading up to the crash. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "New Private Parking Code of Practice Grants Motorists Challenge Rights",
-      "topic": "Economy & Finance",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A new regulatory code of practice for private car park operators has come into effect across Great Britain, granting drivers formal rights to challenge disputed parking penalty charges. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges"
-            }
-          ]
-        },
-        {
-          "text": "Under the updated guidelines, motorists are provided with a mandated five-minute consideration period upon arrival and a ten-minute grace period to depart after a parking session expires before any fines can be issued. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Drivers in Great Britain given right to challenge ‘rip-off’ private parking fines",
-          "url": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "Seven Arrested Following Suspected Shooting Incident Involving Teenager",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Kent Police have arrested seven individuals following an incident in Folkestone that left a teenager injured in a suspected shooting. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have appealed to the public for witnesses and information relating to any suspicious activity in the area as investigations proceed. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "Glasgow Winter Carnival Closed Following Serious Fairground Ride Accident",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Organisers have announced that a winter carnival in Glasgow will not reopen following an accident on one of the attractions. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        },
-        {
-          "text": "The incident resulted in injuries to three individuals, including a woman who sustained life-threatening conditions, prompting safety reviews and the immediate cessation of operations for the season. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Glasgow carnival will not reopen after ride accident left woman with life-threatening injuries",
-          "url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "Prime Minister Calls for Immediate Halt to Briefings Against King Over House of Lords Plans",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Prime Minister's office has stated that unauthorised briefings directed at the monarch regarding proposals to abolish the House of Lords must cease immediately. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The friction follows political debate surrounding proposed constitutional overhauls, which has drawn resistance from some parliamentary figures questioning the timeline and implementation details. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 00:55 GMT"
-    },
-    {
-      "headline": "Two Fatalities Recorded Following Motorway Collision Involving Lorry and Van",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men lost their lives on the M6 motorway after a heavy goods vehicle collided with a stationary van that had broken down in the roadway. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-1362033"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the incident, prompting temporary lane closures and investigative procedures by local transport authorities. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 00:55 GMT"
     }
   ]
 };
