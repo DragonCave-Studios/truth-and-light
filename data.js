@@ -1,6 +1,307 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "22 Dec 2026, 04:40 GMT",
+  "updated_gmt": "22 Dec 2026, 12:16 GMT",
   "articles": [
+    {
+      "headline": "HMRC Reprimanded by Watchdog Over Undisclosed Data Breach Affecting Millions",
+      "topic": "Politics & Law",
+      "public_impact": 88,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The UK tax authority has faced regulatory reprimand after failing to notify 8.5 million citizens that their personal data had been compromised in a 2023 security breach ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+            }
+          ]
+        },
+        {
+          "text": "Unauthorized actors successfully exploited an unpatched server vulnerability to access names and addresses, prompting sharp political criticism over the lack of public disclosure ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
+    {
+      "headline": "State Borrowing Costs Rise Significantly Amid Updated Economic Indicators",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Official figures indicate that government borrowing costs experienced a sharp increase over the past month while broader economic growth projections were subject to downward revisions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        },
+        {
+          "text": "State borrowing reached billions of pounds for the period, outpacing comparative figures from previous cycles and reflecting ongoing pressures on public finances ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
+          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
+    {
+      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Inquiries",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The University Council of Cambridge has requested its chancellor to withdraw from official duties following the emergence of serious misconduct allegations ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            }
+          ]
+        },
+        {
+          "text": "The former government minister has denied any wrongdoing while institutional reviews into the matter continue ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
+          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
+          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
+    {
+      "headline": "Final Defendant Sentenced in High-Profile Abuse Case Involving Drugged Victim",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The final individual linked to the targeted assault of Joanne Young has received a multi-year prison sentence following legal proceedings ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
+            }
+          ]
+        },
+        {
+          "text": "The case has triggered broader national discussions regarding safety, online recruitment vulnerabilities, and institutional responses to abuse ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Sixth man jailed for sexual abuse of Joanne Young",
+          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
+          "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — PM calls for men and boys to call out abuse after Joanne Young case",
+          "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
+    {
+      "headline": "Inspectors Close Rides Prior to Incidents at Glasgow Seasonal Fair",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "Regulatory safety authorities issued enforcement orders to shut down specific attractions at a Glasgow fair following the identification of operational concerns ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
+            }
+          ]
+        },
+        {
+          "text": "The intervention by the Health and Safety Executive occurred shortly before public access was scheduled for the affected rides ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
+          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
+    {
+      "headline": "Specialists Investigate Unidentified Medical Condition Affecting Dogs in West Midlands",
+      "topic": "Health & Science",
+      "public_impact": 35,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Veterinary professionals in the West Midlands are examining a rising number of cases involving severe dry eye conditions in local dogs ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
+            }
+          ]
+        },
+        {
+          "text": "Pet owners have reported mounting expenses as researchers attempt to determine the underlying causes of the affliction ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Dogs face losing eyes amid mystery illness",
+          "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "22 Dec 2026, 12:16 GMT"
+    },
     {
       "headline": "Former UK Councillor Sentenced to Life for Domestic Abuse and Spousal Rape",
       "topic": "Politics & Law",
@@ -977,345 +1278,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "21 Dec 2026, 00:55 GMT"
-    },
-    {
-      "headline": "Multiple Arrests Made Following Suspected Shooting Incident in Kent",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Seven individuals have been taken into custody by law enforcement officers following an incident in Folkestone that left a teenager injured by a suspected firearm discharge. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-            }
-          ]
-        },
-        {
-          "text": "Kent Police have initiated an appeal for witnesses and requested that anyone possessing relevant information or dashcam footage come forward to assist inquiries. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 00:55 GMT"
-    },
-    {
-      "headline": "Fatal House Fire Claims Three Lives in Londonderry",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK Regional",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "Three people died and two others sustained injuries in a residential property fire in Londonderry during the early hours of Saturday morning. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-            }
-          ]
-        },
-        {
-          "text": "Local authorities and community representatives expressed profound sorrow following the identification of the victims as emergency responders concluded initial site inspections. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three people killed and two injured in Londonderry house fire",
-          "url": "https://news.sky.com/story/three-die-in-house-fire-in-londonderry-northern-ireland-13621949"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — 'Absolute devastation' as victims of Derry house fire named",
-          "url": "https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 00:55 GMT"
-    },
-    {
-      "headline": "Prime Minister Demands Halt to Briefings Over House of Lords Reform Plans",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Prime Minister's office has stated that unauthorised briefings regarding proposals to abolish the House of Lords must cease immediately. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The intervention follows political friction surrounding a ten-year strategy put forward by Andy Burnham, which includes replacing the second chamber with an elected body by 2030. ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-            }
-          ]
-        },
-        {
-          "text": "Some Labour peers have raised concerns regarding the proposed timetable and the current lack of detail in the reform documents. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 21:59 GMT"
-    },
-    {
-      "headline": "Fatal Motorway Collision Occurs After Lorry Strikes Broken-Down Van on M6",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Two men have died on the M6 following an incident where a lorry collided with a stationary van that had broken down on the motorway. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the scene, and police forces have launched an investigation to establish the circumstances surrounding the crash. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die on M6 after lorry hits broken-down van",
-          "url": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Two men killed after lorry hits broken-down van on motorway",
-          "url": "https://news.sky.com/story/two-men-killed-after-lorry-hits-broken-down-van-on-motorway-13626033"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 21:59 GMT"
-    },
-    {
-      "headline": "Manchester United Sinks to Bottom of Premier League Following Arsenal Defeat",
-      "topic": "Economy & Finance",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Manchester United will occupy the bottom position of the Premier League table on Christmas Day after suffering a 3-2 defeat against Arsenal. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
-            }
-          ]
-        },
-        {
-          "text": "The result extends Arsenal's lead at the top of the standings to six points, while highlighting ongoing defensive vulnerabilities for the visiting side. ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Manchester United bottom of Premier League at Christmas after Arsenal resist barrage",
-          "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Manchester United go bottom of Premier League table after defeat to Arsenal",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 21:59 GMT"
-    },
-    {
-      "headline": "Seven Arrested Following Suspected Shooting Incident Involving Teenager in Kent",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Kent Police have arrested seven individuals following an investigation into a suspected shooting that left a teenager injured. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement officials have issued appeals for public witnesses to come forward with any information related to suspicious activity in the area. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Seven arrested after teenager injured in suspected shooting",
-          "url": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "20 Dec 2026, 21:59 GMT"
     }
   ]
 };
