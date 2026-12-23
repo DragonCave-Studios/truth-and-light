@@ -1,6 +1,213 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "22 Dec 2026, 19:43 GMT",
+  "updated_gmt": "23 Dec 2026, 00:00 GMT",
   "articles": [
+    {
+      "headline": "HMRC Denies Cover-Up Over Data Theft Affecting Millions",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "His Majesty's Revenue and Customs has formally denied allegations of concealing a significant data breach that compromised the personal information of 8.5 million individuals. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-data-belonging-to-85-million-people-13626734"
+            }
+          ]
+        },
+        {
+          "text": "The denial follows public criticism and demands from political figures for transparency regarding why the incident was not immediately disclosed to the public. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — HMRC denies cover-up over theft of data belonging to 8.5 million people",
+          "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-data-belonging-to-85-million-people-13626734"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 00:00 GMT"
+    },
+    {
+      "headline": "UK Government Reports Lower Borrowing Figures Amid Rising Servicing Costs",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Official data indicates that state borrowing reached 8.7 billion pounds during November, representing a lower total than previously anticipated by analysts. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Despite the reduction in monthly borrowing amounts, separate financial reports highlight that overall government debt servicing costs have increased significantly compared to the previous year. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
+          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 00:00 GMT"
+    },
+    {
+      "headline": "Police Continue Manhunt for Seventh Suspect in Joanne Young Case",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Law enforcement agencies are actively attempting to identify and locate a seventh suspect connected to the ongoing investigation into the abuse of Joanne Young. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+            }
+          ]
+        },
+        {
+          "text": "Support organizations report a substantial surge in call volumes to helplines following the high-profile legal proceedings. ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Police hunt seventh suspect in Joanne Young case",
+          "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Seventh suspect sought in Joanne Young abuse case as sixth man jailed",
+          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Rape support hotlines 'inundated' with calls after Joanne Young case",
+          "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 00:00 GMT"
+    },
+    {
+      "headline": "Police Launch Investigation Following Fatal Stabbing in South-East London",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Detectives in south-east London have initiated a murder inquiry after a 17-year-old boy was discovered with fatal stab wounds following a vehicle collision. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to initial reports of a crash at a roundabout in Greenwich before finding the victim, and authorities have appealed for public information. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Teenager found with fatal stab wounds after crash",
+          "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 00:00 GMT"
+    },
     {
       "headline": "Sixth Man Jailed in Joanne Young Abuse Case as Police Hunt Seventh Suspect",
       "topic": "Politics & Law",
@@ -58,50 +265,6 @@ const FALLBACK_DATA = {
           "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
         }
       ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "HMRC Denies Cover-Up Over Data Theft Affecting Millions",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "His Majesty's Revenue and Customs has formally denied allegations that it attempted to conceal a major data breach affecting millions of individuals ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-of-data-belonging-to-85-million-people-13626734"
-            }
-          ]
-        },
-        {
-          "text": "Political figures have publicly demanded that the tax authority provide transparent explanations regarding the incident and notification timelines ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — HMRC denies cover-up over theft of data belonging to 8.5 million people",
-          "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-of-data-belonging-to-85-million-people-13626734"
-        },
-        {
-          "id": "2",
-          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "22 Dec 2026, 19:43 GMT"
     },
@@ -1099,171 +1262,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "21 Dec 2026, 23:20 GMT"
-    },
-    {
-      "headline": "Safety Inspectors Shut Funfair Rides Prior to Glasgow Carnival Accident",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "The Health and Safety Executive intervened to close two rides at the Irn-Bru Carnival in Glasgow after identifying safety concerns. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
-            }
-          ]
-        },
-        {
-          "text": "The enforcement action occurred shortly before a separate ride malfunctioned, resulting in injuries to multiple attendees. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
-          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 23:20 GMT"
-    },
-    {
-      "headline": "Prime Minister Demands Halt to Briefings Against the King Over House of Lords Reform Plans",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Downing Street has stated that unauthorised briefings directed against the King regarding proposed reforms to abolish the House of Lords must cease immediately. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The intervention follows political friction surrounding the government's ten-year strategy to restructure the parliamentary system by 2030, which has drawn internal resistance and scrutiny from various officials. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Labour peers push back on Burnham plan to scrap House of Lords",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
-    },
-    {
-      "headline": "Foreign Office Expects Saudi Diplomats to Obey UK Law Following Alleged Rape Reports",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The UK Foreign Office has communicated to Saudi authorities that foreign diplomats operating within the country are expected to comply fully with domestic laws. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/foreign-office-comments-on-claims-two-saudi-diplomats-fled-uk-after-rape-reports-13626353"
-            }
-          ]
-        },
-        {
-          "text": "The diplomatic communication follows reports indicating that two Saudi officials departed the UK after police initiated investigations into allegations made by two women in London. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Foreign Office responds to claims two Saudi diplomats fled UK after rape reports",
-          "url": "https://news.sky.com/story/foreign-office-comments-on-claims-two-saudi-diplomats-fled-uk-after-rape-reports-13626353"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-          "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 06:38 GMT"
     }
   ]
 };
