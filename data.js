@@ -1,6 +1,249 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "23 Dec 2026, 00:00 GMT",
+  "updated_gmt": "23 Dec 2026, 20:17 GMT",
   "articles": [
+    {
+      "headline": "SpaceX limits Starlink internet speeds in Ukraine following unauthorized drone operations",
+      "topic": "Health & Science",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "SpaceX confirmed it implemented speed restrictions on its Starlink satellite internet services in Ukraine after determining that connections provided under a US Air Force contract were utilized for military drone activities outside authorized parameters ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+            }
+          ]
+        },
+        {
+          "text": "Ukrainian officials indicated that the regulatory adjustments to the commercial communications network interfered with active military maneuvers against Russian forces ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 20:17 GMT"
+    },
+    {
+      "headline": "UK state borrowing costs increase significantly as household incomes remain flat",
+      "topic": "Economy & Finance",
+      "public_impact": 82,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Official figures show that government borrowing costs rose substantially compared to the previous year, despite an overall reduction in total state borrowing volumes ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        },
+        {
+          "text": "The financial data highlights ongoing economic pressures as household income levels show little to no growth across the wider economy ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
+          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
+          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 20:17 GMT"
+    },
+    {
+      "headline": "Large veterinary practices required to publish transparent pricing lists under new reforms",
+      "topic": "Economy & Finance",
+      "public_impact": 68,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Major veterinary groups across the United Kingdom are now mandated to publicly disclose standard price lists for common treatments and provide clearer financial breakdowns for pet care plans ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
+            }
+          ]
+        },
+        {
+          "text": "The regulatory changes aim to give pet owners more transparent cost information when making decisions regarding animal medical care ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Pet owners given more information on vet costs as reforms kick in",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Pet owners given more information on vet costs as reforms kick in",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 20:17 GMT"
+    },
+    {
+      "headline": "Charity offers reward for military medals stolen from Labour MP Al Carns",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "South West",
+      "paragraphs": [
+        {
+          "text": "A charitable reward has been established following a burglary in Dorset in which military honors, including campaign medals and watches accumulated over decades of service, were stolen from Labour MP Al Carns ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+            }
+          ]
+        },
+        {
+          "text": "The affected official has publicly appealed for the return of the sentimental memorabilia, which covers his career with the Royal Marines and other armed forces branches ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Charity offers £50k for ex-minister's stolen medals",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 20:17 GMT"
+    },
+    {
+      "headline": "Police continue search for additional suspect following sentencing in Wiltshire abuse case",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "South West",
+      "paragraphs": [
+        {
+          "text": "Law enforcement agencies have issued renewed public appeals for information as investigations continue to locate a seventh suspect linked to a criminal abuse case in Wiltshire ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/police-hunting-seventh-suspect-in-joanne-young-case-issue-direct-appeal-for-help-13626951"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+            }
+          ]
+        },
+        {
+          "text": "The ongoing police action follows court proceedings that resulted in a sixth individual receiving a custodial sentence for offences related to the investigation ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Police hunting seventh suspect in Joanne Young case issue direct appeal for help",
+          "url": "https://news.sky.com/story/police-hunting-seventh-suspect-in-joanne-young-case-issue-direct-appeal-for-help-13626951"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Sixth man jailed in Joanne Young abuse case",
+          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+        },
+        {
+          "id": "3",
+          "label": "Sky News UK — Sixth man jailed in Joanne Young abuse case",
+          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "23 Dec 2026, 20:17 GMT"
+    },
     {
       "headline": "HMRC Denies Cover-Up Over Data Theft Affecting Millions",
       "topic": "Politics & Law",
@@ -1003,265 +1246,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "Ex-Police Officer's Appeal Against Conviction Dismissed in Teesside",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "Teesside Crown Court dismissed an appeal brought by former police officer Stephen Gray against his conviction for sending malicious communications. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "The legal proceedings centered on online social media posts that were legally determined to be offensive. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Ex-policeman loses offensive Islam post appeal",
-          "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "Ex-Husband Sentenced to Life for Drugging and Raping Former Wife",
-      "topic": "Politics & Law",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A British court has sentenced a man to a minimum 25-year prison term after he was convicted of drugging and raping his former wife, alongside related offenses involving four other men. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
-            }
-          ]
-        },
-        {
-          "text": "The victim, who waived her right to anonymity, stated publicly that she hopes the case encourages other survivors of abuse to come forward. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Ex-husband jailed for life for Joanne Young rape and abuse",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — British court sentences man to life for raping ex-wife in Pelicot-like case",
-          "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Al Jazeera World — British court sentences man to life for raping ex-wife in Pelicot-like case",
-          "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 23:20 GMT"
-    },
-    {
-      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Probe",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The University Council of Cambridge has requested that its chancellor, Lord Chris Smith, step back from all official duties following the emergence of further concerns regarding alleged misconduct. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            }
-          ]
-        },
-        {
-          "text": "The former government minister has denied allegations stemming from an investigation into an incident dating back to 2018. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
-          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
-          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
-          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 23:20 GMT"
-    },
-    {
-      "headline": "US Congress Passes Export-Control Bill Targeting Advanced Tech and China",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The US House of Representatives has unanimously passed the Export Controls Modernization Act following a similar unanimous vote in the Senate. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-            }
-          ]
-        },
-        {
-          "text": "The legislation is designed to restrict China's access to sensitive artificial intelligence manufacturing technology and provides lawmakers with increased regulatory oversight. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — US House unanimously passes export-control bill in emphatic rebuke to Trump",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Al Jazeera World — US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 23:20 GMT"
-    },
-    {
-      "headline": "Prime Minister Demands Halt to Anonymous Briefings Concerning the Monarchy",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The British government has stated that unauthorized briefings directed against the King must cease immediately following recent political disagreements. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The friction followed reports that an unnamed official criticized royal intervention regarding proposals concerning the future of the House of Lords. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "21 Dec 2026, 23:20 GMT"
     }
   ]
 };
