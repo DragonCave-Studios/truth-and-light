@@ -1,6 +1,302 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "24 Dec 2026, 00:59 GMT",
+  "updated_gmt": "24 Dec 2026, 20:56 GMT",
   "articles": [
+    {
+      "headline": "Airspace restrictions implemented across more than 150 UK defence sites",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "New permanent airspace restrictions have been introduced across more than 150 UK military and defence locations to prevent unauthorized drone operations. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        },
+        {
+          "text": "The measures follow a series of high-profile security incidents involving unmanned aerial vehicles near sensitive installations in recent months. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
+    {
+      "headline": "Dutch court orders halt to Meta smart glasses sales over privacy concerns",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A Dutch court has ordered an immediate suspension of Meta smart glasses sales in the Netherlands following legal challenges regarding surveillance capabilities. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+            }
+          ]
+        },
+        {
+          "text": "Judges ruled that built-in cameras pose risks for large-scale, structural privacy breaches that inhibit public freedom. Meta stated it disagrees with the decision and intends to appeal. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
+    {
+      "headline": "Zelenskyy and European leaders advocate for extended Ukraine ceasefire",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Ukrainian President Volodymyr Zelenskyy and various European officials have called for temporary festive ceasefires with Russia to be lengthened to a two-week period. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?"
+            }
+          ]
+        },
+        {
+          "text": "The appeals arrived as initial US-brokered truces faced mutual accusations of violations from both Kyiv and Moscow shortly after taking effect. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Could temporary ceasefires lead to lasting peace in Ukraine?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
+    {
+      "headline": "Arrest made following fatal stabbing of teenager in south-east London",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with fatal stab wounds following a vehicle collision in Greenwich. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to reports of a crash on Tuesday, leading to an ongoing homicide investigation by Metropolitan Police detectives. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
+          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
+          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
+    {
+      "headline": "Arrests and investigations follow fatal police car collision in Bromley",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "The Independent Office for Police Conduct has launched an investigation after an 18-year-old man died following a collision with a Metropolitan Police vehicle in Bromley. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c61wwjl97324o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Details regarding the circumstances of the incident continue to be examined by watchdog investigators. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "BBC England Regions — Man sought after fatal hit-and-run victim named",
+          "url": "https://www.bbc.co.uk/news/articles/c61wwjl97324o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
+    {
+      "headline": "RSPCA reports multiple puppy abandonments across County Durham",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "The RSPCA has reported that ten young dogs were found abandoned in cold conditions across County Durham during the days leading up to Christmas. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Animal welfare officers have appealed for information from the public regarding the incidents to trace those responsible for leaving the animals. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Puppies dumped in cold days before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Puppies dumped in cold days before Christmas",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 20:56 GMT"
+    },
     {
       "headline": "New Drone Airspace Restrictions Implemented Across UK Defense Sites",
       "topic": "Politics & Law",
@@ -969,306 +1265,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Inquiries",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The University Council of Cambridge has requested its chancellor to withdraw from official duties following the emergence of serious misconduct allegations ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            }
-          ]
-        },
-        {
-          "text": "The former government minister has denied any wrongdoing while institutional reviews into the matter continue ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
-          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
-          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "Final Defendant Sentenced in High-Profile Abuse Case Involving Drugged Victim",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The final individual linked to the targeted assault of Joanne Young has received a multi-year prison sentence following legal proceedings ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-            }
-          ]
-        },
-        {
-          "text": "The case has triggered broader national discussions regarding safety, online recruitment vulnerabilities, and institutional responses to abuse ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Sixth man jailed for sexual abuse of Joanne Young",
-          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
-          "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — PM calls for men and boys to call out abuse after Joanne Young case",
-          "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "Inspectors Close Rides Prior to Incidents at Glasgow Seasonal Fair",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Regulatory safety authorities issued enforcement orders to shut down specific attractions at a Glasgow fair following the identification of operational concerns ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
-            }
-          ]
-        },
-        {
-          "text": "The intervention by the Health and Safety Executive occurred shortly before public access was scheduled for the affected rides ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
-          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "Specialists Investigate Unidentified Medical Condition Affecting Dogs in West Midlands",
-      "topic": "Health & Science",
-      "public_impact": 35,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Veterinary professionals in the West Midlands are examining a rising number of cases involving severe dry eye conditions in local dogs ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
-            }
-          ]
-        },
-        {
-          "text": "Pet owners have reported mounting expenses as researchers attempt to determine the underlying causes of the affliction ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Dogs face losing eyes amid mystery illness",
-          "url": "https://www.bbc.co.uk/news/articles/cq62yn3j72epo"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "Former UK Councillor Sentenced to Life for Domestic Abuse and Spousal Rape",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Philip Young, a former local councillor, has been sentenced to a minimum 25-year prison term after being convicted of drugging and raping his ex-wife, Joanne Young. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
-            }
-          ]
-        },
-        {
-          "text": "Four other men involved in the abuse were also given custodial sentences following the conclusion of the trial. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Ex-husband jailed for life for Joanne Young rape and abuse",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Joanne Young called 'hero of our times' as ex-husband jailed for drugging and raping her",
-          "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "Cambridge University Chancellor Asked to Step Back Amid Misconduct Inquiry",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The University of Cambridge has requested its chancellor, Lord Chris Smith, to step back from all official duties following an investigation into allegations of professional misconduct. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            }
-          ]
-        },
-        {
-          "text": "The former cabinet minister has denied the allegations, which stem from an incident reported to have occurred during his tenure as master of Pembroke College. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Cambridge chancellor asked to step back after misconduct allegations",
-          "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Cambridge University chancellor asked to step back amid misconduct probe",
-          "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Cambridge University asks chancellor Chris Smith to 'step back from all official duties'",
-          "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
     }
   ]
 };
