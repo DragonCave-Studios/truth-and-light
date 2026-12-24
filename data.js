@@ -1,6 +1,171 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "23 Dec 2026, 20:17 GMT",
+  "updated_gmt": "24 Dec 2026, 00:59 GMT",
   "articles": [
+    {
+      "headline": "New Drone Airspace Restrictions Implemented Across UK Defense Sites",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Authorities have introduced formal airspace restrictions across more than 150 domestic military locations following a series of recent security incidents at defense bases. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        },
+        {
+          "text": "The measures designate specific airspace above several Royal Air Force stations utilized by foreign allies as permanent no-fly zones for unmanned aerial vehicles. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 00:59 GMT"
+    },
+    {
+      "headline": "Ministerial Medals Stolen During Residential Burglary in Dorset",
+      "topic": "Politics & Law",
+      "public_impact": 20,
+      "scope": "UK Regional",
+      "region": "South West",
+      "paragraphs": [
+        {
+          "text": "Labour MP and government minister Al Carns reported that several military honors and commemorative items spanning his decades of service were taken during a break-in at a property in Dorset. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+            }
+          ]
+        },
+        {
+          "text": "The stolen memorabilia includes honors awarded during his career with the armed forces, prompting public appeals for information regarding their return. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Lord offers £50k for ex-minister's stolen medals",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Lord offers £50k for ex-minister's stolen medals",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 00:59 GMT"
+    },
+    {
+      "headline": "Deportation Appeal Refused for Mother of Convicted Murderer",
+      "topic": "Politics & Law",
+      "public_impact": 30,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Legal challenges regarding the removal of Kiran Kaur, the mother of convicted killer Vickrum Digwa, have been dismissed by authorities. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
+            }
+          ]
+        },
+        {
+          "text": "Official notifications indicate that the deportation process is scheduled to proceed early next month following the rejection of the major appeal. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Mother of Henry Nowak's killer refused major deportation appeal",
+          "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Mother of Henry Nowak murderer denied deportation appeal",
+          "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Mother of Henry Nowak murderer denied deportation appeal",
+          "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "24 Dec 2026, 00:59 GMT"
+    },
     {
       "headline": "SpaceX limits Starlink internet speeds in Ukraine following unauthorized drone operations",
       "topic": "Health & Science",
@@ -1102,148 +1267,6 @@ const FALLBACK_DATA = {
         }
       ],
       "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "UN Appoints Interim Secretary-General Amid Security Council Disagreements",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Nations Security Council appointed Catherine Pollard as interim secretary-general for a two-month period following an impasse in selecting a permanent successor. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-            }
-          ]
-        },
-        {
-          "text": "The deadlock emerged following diplomatic disagreements involving the United Kingdom's stance regarding candidates put forward during the selection process. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-          "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — UN Security Council recommends Catherine Pollard as interim chief",
-          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "Prime Minister Demands End to Unauthorised Briefings Concerning the Crown",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Prime Minister's office has stated that anonymous briefings criticising the King over constitutional proposals must cease immediately. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        },
-        {
-          "text": "The controversy followed public discussions regarding plans concerning the potential abolition of the House of Lords. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — PM vows to take action after anonymous briefings against the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — PM says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
-          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 04:40 GMT"
-    },
-    {
-      "headline": "Inspectors Close Rides Prior to Glasgow Carnival Incident",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "The Health and Safety Executive issued enforcement notices resulting in the closure of two fairground attractions at a Glasgow event following safety inspections. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "The regulatory action was taken after inspectors identified specific operational concerns regarding the equipment shortly before the scheduled opening. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two rides shut down by inspectors day before Glasgow carnival accident",
-          "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "22 Dec 2026, 04:40 GMT"
     }
