@@ -1,6 +1,270 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "25 Dec 2026, 15:18 GMT",
+  "updated_gmt": "25 Dec 2026, 20:58 GMT",
   "articles": [
+    {
+      "headline": "King Charles addresses role of artificial intelligence in Christmas broadcast",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "In his annual Christmas message, King Charles discussed the rapid expansion of technology, warning that artificial intelligence carries potential for both significant benefit and harm. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+            }
+          ]
+        },
+        {
+          "text": "Recorded at his private residence, the address emphasized that fundamental human compassion cannot be replicated by computer algorithms or microchips. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Technology must never eclipse light of humanity, King says in Christmas broadcast",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Wham! track Last Christmas secures UK festive number one",
+      "topic": "Economy & Finance",
+      "public_impact": 10,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The classic festive single Last Christmas by Wham! has achieved the UK Christmas number one position. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+            }
+          ]
+        },
+        {
+          "text": "This milestone coincides with the tenth anniversary of the death of singer George Michael. According to the Official Charts Company, the achievement marks the first time the same recording has secured the top festive spot three times. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Wham's Last Christmas makes history as the 75th Christmas number one",
+          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "UK hospital trusts miss NHS cancer treatment targets",
+      "topic": "Health & Science",
+      "public_impact": 95,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "An investigation indicates that approximately 91% of NHS hospital trusts in England failed to meet the benchmark for beginning cancer treatment within the target timeframe over the past year. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            }
+          ]
+        },
+        {
+          "text": "The NHS target stipulates that at least 85% of patients should wait no more than 62 days from initial referral to the commencement of treatment. Medical professionals note that delays negatively affect patient outcomes. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Ceasefire violations reported amid ongoing conflict in Ukraine",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Ukrainian authorities reported casualties following attacks during the holiday period, as Moscow and Kyiv exchanged accusations regarding breaches of a US-brokered ceasefire agreement. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            }
+          ]
+        },
+        {
+          "text": "The initial 48-hour pause in hostilities formed part of a scheduled series of temporary truces intended to reduce fighting during the festive period. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Police investigation launched following fatal collision in Bromley",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "The Independent Office for Police Conduct is examining the circumstances surrounding a collision in which an 18-year-old man was struck by a Metropolitan Police vehicle. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the incident, but the pedestrian succumbed to his injuries at the scene. Routine inquiries into the operation of the police vehicle are currently underway. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
+    {
+      "headline": "Severe winter storm disrupts travel and power supplies across eastern United States",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A major winter weather system brought heavy rainfall and freezing temperatures to parts of the central and eastern United States, resulting in widespread infrastructure disruptions. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+            }
+          ]
+        },
+        {
+          "text": "Utility providers reported hundreds of thousands of homes and businesses experiencing power outages, while commercial airlines faced numerous flight delays and cancellations. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Potent US Christmas storm knocks out power and disrupts travel",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 20:58 GMT"
+    },
     {
       "headline": "Pope Leo delivers Christmas message addressing global conflicts and artificial intelligence",
       "topic": "Politics & Law",
@@ -974,316 +1238,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "Arrests and investigations follow fatal police car collision in Bromley",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The Independent Office for Police Conduct has launched an investigation after an 18-year-old man died following a collision with a Metropolitan Police vehicle in Bromley. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c61wwjl97324o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Details regarding the circumstances of the incident continue to be examined by watchdog investigators. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "BBC England Regions — Man sought after fatal hit-and-run victim named",
-          "url": "https://www.bbc.co.uk/news/articles/c61wwjl97324o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "RSPCA reports multiple puppy abandonments across County Durham",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "The RSPCA has reported that ten young dogs were found abandoned in cold conditions across County Durham during the days leading up to Christmas. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Animal welfare officers have appealed for information from the public regarding the incidents to trace those responsible for leaving the animals. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Puppies dumped in cold days before Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Puppies dumped in cold days before Christmas",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wwq7583gwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "New Drone Airspace Restrictions Implemented Across UK Defense Sites",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Authorities have introduced formal airspace restrictions across more than 150 domestic military locations following a series of recent security incidents at defense bases. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        },
-        {
-          "text": "The measures designate specific airspace above several Royal Air Force stations utilized by foreign allies as permanent no-fly zones for unmanned aerial vehicles. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 00:59 GMT"
-    },
-    {
-      "headline": "Ministerial Medals Stolen During Residential Burglary in Dorset",
-      "topic": "Politics & Law",
-      "public_impact": 20,
-      "scope": "UK Regional",
-      "region": "South West",
-      "paragraphs": [
-        {
-          "text": "Labour MP and government minister Al Carns reported that several military honors and commemorative items spanning his decades of service were taken during a break-in at a property in Dorset. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-            }
-          ]
-        },
-        {
-          "text": "The stolen memorabilia includes honors awarded during his career with the armed forces, prompting public appeals for information regarding their return. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Lord offers £50k for ex-minister's stolen medals",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Lord offers £50k for ex-minister's stolen medals",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 00:59 GMT"
-    },
-    {
-      "headline": "Deportation Appeal Refused for Mother of Convicted Murderer",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Legal challenges regarding the removal of Kiran Kaur, the mother of convicted killer Vickrum Digwa, have been dismissed by authorities. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
-            }
-          ]
-        },
-        {
-          "text": "Official notifications indicate that the deportation process is scheduled to proceed early next month following the rejection of the major appeal. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Mother of Henry Nowak's killer refused major deportation appeal",
-          "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Mother of Henry Nowak murderer denied deportation appeal",
-          "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Mother of Henry Nowak murderer denied deportation appeal",
-          "url": "https://news.sky.com/story/mother-of-henry-nowak-murderer-denied-deportation-appeal-13627116"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 00:59 GMT"
-    },
-    {
-      "headline": "SpaceX limits Starlink internet speeds in Ukraine following unauthorized drone operations",
-      "topic": "Health & Science",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "SpaceX confirmed it implemented speed restrictions on its Starlink satellite internet services in Ukraine after determining that connections provided under a US Air Force contract were utilized for military drone activities outside authorized parameters ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-            }
-          ]
-        },
-        {
-          "text": "Ukrainian officials indicated that the regulatory adjustments to the commercial communications network interfered with active military maneuvers against Russian forces ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 20:17 GMT"
     }
   ]
 };
