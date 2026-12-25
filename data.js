@@ -1,6 +1,266 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "24 Dec 2026, 20:56 GMT",
+  "updated_gmt": "25 Dec 2026, 00:58 GMT",
   "articles": [
+    {
+      "headline": "New Airspace Restrictions Implemented Across UK Defense Sites",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Permanent drone restrictions have been introduced across more than 150 military locations throughout the United Kingdom. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        },
+        {
+          "text": "The measure includes designated no-fly zones over specific Royal Air Force stations utilized by United States forces. Officials stated the regulations follow multiple security incidents involving unauthorized aircraft near sensitive installations in recent months. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "claim",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Anti-drone zones declared for more than 150 UK military locations",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 00:58 GMT"
+    },
+    {
+      "headline": "European Leaders and Ukraine Press for Extended Christmas Ceasefire",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Ukrainian President Volodymyr Zelenskyy alongside several European officials have formally requested that existing holiday ceasefires with Russia be prolonged to a full two-week duration. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine"
+            }
+          ]
+        },
+        {
+          "text": "The diplomatic appeal follows the commencement of an initial 48-hour US-brokered truce. Representatives from both Kyiv and Moscow subsequently exchanged accusations regarding violations shortly after the arrangement took effect. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Could temporary ceasefires lead to lasting peace in Ukraine?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 00:58 GMT"
+    },
+    {
+      "headline": "Arrest Made Following Fatal Stabbing of Teenager in South-East London",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 19-year-old man has been arrested on suspicion of murder following an incident in Greenwich where a 17-year-old boy sustained fatal stab wounds. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbing-in-south-east-london-13627314"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services including police personnel and the London Ambulance Service responded initially to reports of a vehicle collision before discovering the victim. Authorities confirmed the suspect remains in police custody while inquiries continue. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
+          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
+          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbing-in-south-east-london-13627314"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 00:58 GMT"
+    },
+    {
+      "headline": "RNLI Issues Public Warning Over Conditions for Organised Festive Swims",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Royal National Lifeboat Institution has issued safety warnings regarding high tides and large waves affecting coastal areas during the holiday period. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Several local communities have proceeded to cancel traditional mass swimming events following updated safety guidance and predicted adverse water conditions. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Warning for festive swims as large waves and high tides forecast",
+          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Several UK festive swims cancelled over new water safety guidelines",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 00:58 GMT"
+    },
+    {
+      "headline": "Legal Ruling Enables Family Visit for Explorer Sir Ranulph Fiennes",
+      "topic": "Politics & Law",
+      "public_impact": 30,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Explorer Sir Ranulph Fiennes received a family visit from his stepson during the week following a recent court decision concerning lasting power of attorney arrangements. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+            }
+          ]
+        },
+        {
+          "text": "The visit marked the first time the relatives had seen each other in over two years, facilitated by a judge suspending the legal authority held by Sir Ranulph's wife. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Sir Ranulph Fiennes visited by stepson for first time in two years",
+          "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 00:58 GMT"
+    },
     {
       "headline": "Airspace restrictions implemented across more than 150 UK defence sites",
       "topic": "Politics & Law",
@@ -142,55 +402,6 @@ const FALLBACK_DATA = {
           "id": "2",
           "label": "Al Jazeera World — Could temporary ceasefires lead to lasting peace in Ukraine?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "Arrest made following fatal stabbing of teenager in south-east London",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with fatal stab wounds following a vehicle collision in Greenwich. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to reports of a crash on Tuesday, leading to an ongoing homicide investigation by Metropolitan Police detectives. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
-          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
-          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
         }
       ],
       "claim_sources": [],
@@ -1061,210 +1272,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "Murder Investigation Launched Following Fatal Stabbing After Car Crash in Greenwich",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Metropolitan Police have opened a murder inquiry after a 17-year-old male was discovered with fatal stab wounds following a single-vehicle collision in south-east London ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Investigators are actively appealing for witnesses and information from the public as inquiries continue at the scene ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Teenager found with fatal stab wounds after crash",
-          "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "Safety Checks Prompt Temporary Closure of Caves at Historic Nottingham Pub",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 20,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "The cave system connected to Ye Olde Trip to Jerusalem pub has been temporarily closed to allow for necessary safety evaluations ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Brewery operators Greene King have confirmed that the main building and remainder of the establishment remain open to visitors during the inspections ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Caves at famous pub closed for safety checks",
-          "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC England Regions — Caves at famous pub closed for safety checks",
-          "url": "https://www.bbc.co.uk/news/articles/cwr77rd2vdd2o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "HMRC Reprimanded by Watchdog Over Undisclosed Data Breach Affecting Millions",
-      "topic": "Politics & Law",
-      "public_impact": 88,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The UK tax authority has faced regulatory reprimand after failing to notify 8.5 million citizens that their personal data had been compromised in a 2023 security breach ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
-            }
-          ]
-        },
-        {
-          "text": "Unauthorized actors successfully exploited an unpatched server vulnerability to access names and addresses, prompting sharp political criticism over the lack of public disclosure ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — HMRC failed to tell 8.5m taxpayers that hackers stole their data",
-          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
-    },
-    {
-      "headline": "State Borrowing Costs Rise Significantly Amid Updated Economic Indicators",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Official figures indicate that government borrowing costs experienced a sharp increase over the past month while broader economic growth projections were subject to downward revisions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        },
-        {
-          "text": "State borrowing reached billions of pounds for the period, outpacing comparative figures from previous cycles and reflecting ongoing pressures on public finances ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK government borrows less than expected in November",
-          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
-          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 12:16 GMT"
     }
   ]
 };
