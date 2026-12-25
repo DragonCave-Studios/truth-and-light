@@ -1,6 +1,263 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "25 Dec 2026, 00:58 GMT",
+  "updated_gmt": "25 Dec 2026, 07:21 GMT",
   "articles": [
+    {
+      "headline": "UK Introduces Airspace Restrictions Across Over 150 Defence Sites",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United Kingdom has implemented permanent drone airspace restrictions across more than 150 military and defence locations. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        },
+        {
+          "text": "Authorities stated that the new measures follow several high-profile security incidents involving unauthorized unmanned aerial vehicles near military installations in recent months. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 07:21 GMT"
+    },
+    {
+      "headline": "RNLI Issues Public Warnings and Cancellations Amid Severe Coastal Weather",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Royal National Lifeboat Institution issued safety warnings regarding hazardous conditions, large waves, and high tides affecting organized festive swims across the United Kingdom. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
+            }
+          ]
+        },
+        {
+          "text": "Organizers cancelled several swimming events in regions including Cornwall, Cumbria, and Carmarthenshire following updated water safety guidelines and predictions of severe weather. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Warning for festive swims as large waves and high tides forecast",
+          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Several festive swims cancelled as swimmers urged to 'consider conditions'",
+          "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Several UK festive swims cancelled over new water safety guidelines",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 07:21 GMT"
+    },
+    {
+      "headline": "US President Endorses Legislation Curbing AI Chip Exports to China",
+      "topic": "Economy & Finance",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "United States President Donald Trump announced intentions to approve new congressional restrictions limiting Chinese access to advanced American artificial intelligence chips and related equipment. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+            }
+          ]
+        },
+        {
+          "text": "The legislative measures passed through Congress unanimously, drawing sharp criticism from Beijing regarding international trade practices. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 07:21 GMT"
+    },
+    {
+      "headline": "London Metropolitan Police Investigates Fatal Collision Involving Police Vehicle in Bromley",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "An independent police watchdog launched an investigation following an incident in Bromley where an 18-year-old man was struck and killed by a Metropolitan Police vehicle. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have cordoned off the area to conduct a thorough forensic review of the circumstances surrounding the collision. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 07:21 GMT"
+    },
+    {
+      "headline": "Community Meal in Birmingham Serves Hundreds Following Charitable Donation",
+      "topic": "Economy & Finance",
+      "public_impact": 35,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "More than 300 individuals received a complimentary festive meal at Birmingham's New Street Station, supported by financial contributions from public figures. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
+            }
+          ]
+        },
+        {
+          "text": "Organizers reported high local attendance as community volunteers gathered to provide food and support during the holiday period. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Sharon Osbourne donation feeds hundreds at Christmas meal",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Sharon Osbourne donation feeds hundreds at Christmas meal",
+          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 07:21 GMT"
+    },
     {
       "headline": "New Airspace Restrictions Implemented Across UK Defense Sites",
       "topic": "Transport & Infrastructure",
@@ -1014,264 +1271,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "23 Dec 2026, 00:00 GMT"
-    },
-    {
-      "headline": "Police Continue Manhunt for Seventh Suspect in Joanne Young Case",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Law enforcement agencies are actively attempting to identify and locate a seventh suspect connected to the ongoing investigation into the abuse of Joanne Young. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-            }
-          ]
-        },
-        {
-          "text": "Support organizations report a substantial surge in call volumes to helplines following the high-profile legal proceedings. ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police hunt seventh suspect in Joanne Young case",
-          "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Seventh suspect sought in Joanne Young abuse case as sixth man jailed",
-          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Rape support hotlines 'inundated' with calls after Joanne Young case",
-          "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 00:00 GMT"
-    },
-    {
-      "headline": "Police Launch Investigation Following Fatal Stabbing in South-East London",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Detectives in south-east London have initiated a murder inquiry after a 17-year-old boy was discovered with fatal stab wounds following a vehicle collision. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to initial reports of a crash at a roundabout in Greenwich before finding the victim, and authorities have appealed for public information. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Teenager found with fatal stab wounds after crash",
-          "url": "https://www.bbc.co.uk/news/articles/cmn00er4ddzzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Met hunts murderer after boy, 17, found with fatal stab wounds after car crash",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 00:00 GMT"
-    },
-    {
-      "headline": "Sixth Man Jailed in Joanne Young Abuse Case as Police Hunt Seventh Suspect",
-      "topic": "Politics & Law",
-      "public_impact": 82,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A sixth individual involved in the abuse of Joanne Young has been sentenced to prison, following a legal process that has drawn widespread public attention ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870"
-            }
-          ]
-        },
-        {
-          "text": "Detectives are continuing their investigation to identify and locate an unknown seventh suspect connected to the case ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Judicial figures have called on digital platforms to provide full disclosure of communications used by offenders in such cases ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Seventh suspect sought in Joanne Young abuse case as sixth man jailed",
-          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-abuse-case-as-sixth-man-jailed-13626870"
-        },
-        {
-          "id": "2",
-          "label": "BBC UK News — Police hunt seventh suspect in Joanne Young case",
-          "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Judge calls on digital platforms for full disclosure as sixth man jailed in Joanne Young case",
-          "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "Man Convicted of Threatening Andrew Mountbatten-Windsor Near Sandringham",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A 39-year-old man has been found guilty in court after approaching a vehicle carrying Andrew Mountbatten-Windsor near the Sandringham Estate ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531"
-            }
-          ]
-        },
-        {
-          "text": "The magistrate noted that evidence indicated the incident was a targeted confrontation causing fear of violence ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Man found guilty of threatening Andrew Mountbatten-Windsor",
-          "url": "https://news.sky.com/story/man-found-guilty-of-threatening-andrew-mountbatten-windsor-13624531"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Man found guilty of threatening Andrew Mountbatten-Windsor",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
-    },
-    {
-      "headline": "UK Government Reports Lower Borrowing Figures Amid Fiscal Pressures",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Official data indicates that government borrowing reached £8.7bn last month, coming in lower than prior market expectations ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "At the same time, reports note that overall state borrowing costs have increased significantly compared to previous periods alongside flatlining household incomes ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK government borrows less than expected in November",
-          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
-          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "22 Dec 2026, 19:43 GMT"
     }
   ]
 };
