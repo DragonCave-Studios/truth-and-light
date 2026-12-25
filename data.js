@@ -1,6 +1,316 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "25 Dec 2026, 07:21 GMT",
+  "updated_gmt": "25 Dec 2026, 15:18 GMT",
   "articles": [
+    {
+      "headline": "Pope Leo delivers Christmas message addressing global conflicts and artificial intelligence",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "During his traditional Christmas address, Pope Leo discussed international conflicts and expressed concern regarding the progression of artificial intelligence ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "The pontiff spoke to attendees in St Peter's Square, highlighting humanitarian concerns in regions affected by ongoing hostilities, including Gaza, Sudan, and Ukraine ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
+    {
+      "headline": "Ukraine and Russia report violations amid holiday ceasefires",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Authorities in both Ukraine and Russia reported multiple breaches of a brokered 48-hour ceasefire agreement intended to mark the holiday period ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+            }
+          ]
+        },
+        {
+          "text": "While international monitors observed that the broader framework of the temporary truce remained partially intact, local officials documented numerous attacks and drone activities across contested frontlines ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Russia says ceasefire holding as both sides report thousands of violations",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
+    {
+      "headline": "UK introduces permanent airspace restrictions for drones over defense installations",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United Kingdom has established permanent no-fly zones for unmanned aerial vehicles across more than 150 military and defense sites ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        },
+        {
+          "text": "Officials stated that the regulatory measure follows multiple reported security incidents involving unauthorized drones near sensitive defense facilities in recent months ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
+          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
+          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
+    {
+      "headline": "Legal ruling allows family visit for explorer Sir Ranulph Fiennes",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Explorer Sir Ranulph Fiennes received a visit from his stepson following a judicial decision regarding a lasting power of attorney arrangement ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+            }
+          ]
+        },
+        {
+          "text": "The court ruling suspended the existing power of attorney held by the adventurer's wife, enabling family members to resume contact after an extended period ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "2",
+          "label": "Sky News UK — Sir Ranulph Fiennes's stepson says visiting him for first time in two years is 'best Christmas present'",
+          "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
+    {
+      "headline": "Police investigation launched following fatal stabbing in south-east London",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Metropolitan Police officers and emergency medical services responded to an incident in south-east London involving a teenage victim who had sustained fatal stab wounds ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+            }
+          ]
+        },
+        {
+          "text": "A suspect has been taken into custody as detectives continue their inquiries into the circumstances surrounding the event ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
+          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
+          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
+    {
+      "headline": "Police watchdog investigates fatal collision involving police vehicle in Bromley",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "The Independent Office for Police Conduct has opened an inquiry after an 18-year-old man died following a collision with a Metropolitan Police vehicle ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        },
+        {
+          "text": "Investigators are reviewing the operational details of the response vehicle to determine the sequence of events leading to the fatal accident ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "25 Dec 2026, 15:18 GMT"
+    },
     {
       "headline": "UK Introduces Airspace Restrictions Across Over 150 Defence Sites",
       "topic": "Politics & Law",
@@ -974,303 +1284,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "23 Dec 2026, 20:17 GMT"
-    },
-    {
-      "headline": "UK state borrowing costs increase significantly as household incomes remain flat",
-      "topic": "Economy & Finance",
-      "public_impact": 82,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Official figures show that government borrowing costs rose substantially compared to the previous year, despite an overall reduction in total state borrowing volumes ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        },
-        {
-          "text": "The financial data highlights ongoing economic pressures as household income levels show little to no growth across the wider economy ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
-          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
-          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 20:17 GMT"
-    },
-    {
-      "headline": "Large veterinary practices required to publish transparent pricing lists under new reforms",
-      "topic": "Economy & Finance",
-      "public_impact": 68,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Major veterinary groups across the United Kingdom are now mandated to publicly disclose standard price lists for common treatments and provide clearer financial breakdowns for pet care plans ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
-            }
-          ]
-        },
-        {
-          "text": "The regulatory changes aim to give pet owners more transparent cost information when making decisions regarding animal medical care ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Pet owners given more information on vet costs as reforms kick in",
-          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Pet owners given more information on vet costs as reforms kick in",
-          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 20:17 GMT"
-    },
-    {
-      "headline": "Charity offers reward for military medals stolen from Labour MP Al Carns",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "South West",
-      "paragraphs": [
-        {
-          "text": "A charitable reward has been established following a burglary in Dorset in which military honors, including campaign medals and watches accumulated over decades of service, were stolen from Labour MP Al Carns ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-            }
-          ]
-        },
-        {
-          "text": "The affected official has publicly appealed for the return of the sentimental memorabilia, which covers his career with the Royal Marines and other armed forces branches ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Charity offers £50k for ex-minister's stolen medals",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Labour MP Al Carns says thieves stole all his army medals in Dorset burglary",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 20:17 GMT"
-    },
-    {
-      "headline": "Police continue search for additional suspect following sentencing in Wiltshire abuse case",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "South West",
-      "paragraphs": [
-        {
-          "text": "Law enforcement agencies have issued renewed public appeals for information as investigations continue to locate a seventh suspect linked to a criminal abuse case in Wiltshire ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/police-hunting-seventh-suspect-in-joanne-young-case-issue-direct-appeal-for-help-13626951"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-            }
-          ]
-        },
-        {
-          "text": "The ongoing police action follows court proceedings that resulted in a sixth individual receiving a custodial sentence for offences related to the investigation ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Police hunting seventh suspect in Joanne Young case issue direct appeal for help",
-          "url": "https://news.sky.com/story/police-hunting-seventh-suspect-in-joanne-young-case-issue-direct-appeal-for-help-13626951"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Sixth man jailed in Joanne Young abuse case",
-          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-        },
-        {
-          "id": "3",
-          "label": "Sky News UK — Sixth man jailed in Joanne Young abuse case",
-          "url": "https://news.sky.com/story/seventh-suspect-sought-in-joanne-young-case-as-sixth-man-jailed-13626870"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 20:17 GMT"
-    },
-    {
-      "headline": "HMRC Denies Cover-Up Over Data Theft Affecting Millions",
-      "topic": "Politics & Law",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "His Majesty's Revenue and Customs has formally denied allegations of concealing a significant data breach that compromised the personal information of 8.5 million individuals. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-data-belonging-to-85-million-people-13626734"
-            }
-          ]
-        },
-        {
-          "text": "The denial follows public criticism and demands from political figures for transparency regarding why the incident was not immediately disclosed to the public. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — HMRC denies cover-up over theft of data belonging to 8.5 million people",
-          "url": "https://news.sky.com/story/hmrc-denies-cover-up-over-theft-data-belonging-to-85-million-people-13626734"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — HMRC denies 'covering up' hack stealing 8.5 million people's data",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 00:00 GMT"
-    },
-    {
-      "headline": "UK Government Reports Lower Borrowing Figures Amid Rising Servicing Costs",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Official data indicates that state borrowing reached 8.7 billion pounds during November, representing a lower total than previously anticipated by analysts. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Despite the reduction in monthly borrowing amounts, separate financial reports highlight that overall government debt servicing costs have increased significantly compared to the previous year. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK government borrows less than expected in November",
-          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Government borrowing costs rocket by 161% as household incomes flatline",
-          "url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "23 Dec 2026, 00:00 GMT"
     }
   ]
 };
