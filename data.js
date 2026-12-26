@@ -1,6 +1,168 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "26 Dec 2026, 00:53 GMT",
+  "updated_gmt": "26 Dec 2026, 18:30 GMT",
   "articles": [
+    {
+      "headline": "Police expand investigation into convicted murderer Simon Levy over transport incidents",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Detectives investigating convicted murderer Simon Levy have launched further inquiries into multiple alleged incidents on public transport networks. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        },
+        {
+          "text": "Levy is currently serving a whole-life sentence following his conviction for multiple murders and sexual offenses committed while on bail. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Double killer Simon Levy a suspect in nine other incidents on public transport, police say",
+          "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 18:30 GMT"
+    },
+    {
+      "headline": "Flood warnings issued across parts of the UK following unseasonably mild Christmas weather",
+      "topic": "Health & Science",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Several flood warnings have been implemented by environmental authorities following heavy rainfall and strong winds on Boxing Day. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+            }
+          ]
+        },
+        {
+          "text": "The unsettled conditions arrived immediately after one of the warmest Christmas Days on record for the country. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Flood warnings and heavy rain follow mild Christmas Day temperatures",
+          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 18:30 GMT"
+    },
+    {
+      "headline": "Fatal house fire reported in Lincolnshire on Christmas Day",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Emergency services confirmed that two men died following a residential property fire on Christmas Day in Lincolnshire. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
+            }
+          ]
+        },
+        {
+          "text": "Police and fire investigation teams have initiated inquiries into the cause of the incident at the address on King Street. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Two men die in house fire on Christmas Day",
+          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+        },
+        {
+          "id": "2",
+          "label": "BBC UK News — Two men die in house fire on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 18:30 GMT"
+    },
     {
       "headline": "King Charles III issues Christmas broadcast warning regarding artificial intelligence",
       "topic": "Politics & Law",
@@ -1056,173 +1218,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "25 Dec 2026, 07:21 GMT"
-    },
-    {
-      "headline": "New Airspace Restrictions Implemented Across UK Defense Sites",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Permanent drone restrictions have been introduced across more than 150 military locations throughout the United Kingdom. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        },
-        {
-          "text": "The measure includes designated no-fly zones over specific Royal Air Force stations utilized by United States forces. Officials stated the regulations follow multiple security incidents involving unauthorized aircraft near sensitive installations in recent months. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "claim",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Anti-drone zones declared for more than 150 UK military locations",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 00:58 GMT"
-    },
-    {
-      "headline": "European Leaders and Ukraine Press for Extended Christmas Ceasefire",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Ukrainian President Volodymyr Zelenskyy alongside several European officials have formally requested that existing holiday ceasefires with Russia be prolonged to a full two-week duration. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine"
-            }
-          ]
-        },
-        {
-          "text": "The diplomatic appeal follows the commencement of an initial 48-hour US-brokered truce. Representatives from both Kyiv and Moscow subsequently exchanged accusations regarding violations shortly after the arrangement took effect. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Could temporary ceasefires lead to lasting peace in Ukraine?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 00:58 GMT"
-    },
-    {
-      "headline": "Arrest Made Following Fatal Stabbing of Teenager in South-East London",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 19-year-old man has been arrested on suspicion of murder following an incident in Greenwich where a 17-year-old boy sustained fatal stab wounds. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbing-in-south-east-london-13627314"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services including police personnel and the London Ambulance Service responded initially to reports of a vehicle collision before discovering the victim. Authorities confirmed the suspect remains in police custody while inquiries continue. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
-          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
-          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbing-in-south-east-london-13627314"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 00:58 GMT"
     }
   ]
 };
