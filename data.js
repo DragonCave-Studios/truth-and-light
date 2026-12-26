@@ -1,6 +1,270 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "25 Dec 2026, 20:58 GMT",
+  "updated_gmt": "26 Dec 2026, 00:53 GMT",
   "articles": [
+    {
+      "headline": "King Charles III issues Christmas broadcast warning regarding artificial intelligence",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "King Charles III delivered his annual Christmas address, recorded from his private residence, focusing caution on the rapid advancement of artificial intelligence. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+            }
+          ]
+        },
+        {
+          "text": "The monarch warned that emerging technology carries the potential for both substantial benefits and significant harm, urging society to ensure that technological progress does not overshadow human values. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Technology must never eclipse light of humanity, King says in Christmas broadcast",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
+    {
+      "headline": "Wham! secures historic UK Christmas number one with Last Christmas",
+      "topic": "Economy & Finance",
+      "public_impact": 20,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The festive single Last Christmas by Wham! has claimed the official UK Christmas number one spot. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+            }
+          ]
+        },
+        {
+          "text": "This achievement coincides with the tenth anniversary of singer George Michael's death, marking a notable milestone for the track in the music charts. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Wham's Last Christmas makes history as the 75th Christmas number one",
+          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
+    {
+      "headline": "Investigation reveals widespread failure to meet NHS cancer treatment targets in England",
+      "topic": "Health & Science",
+      "public_impact": 95,
+      "scope": "UK National",
+      "region": "England",
+      "paragraphs": [
+        {
+          "text": "A recent analysis indicates that nearly all hospital trusts across England failed to achieve benchmark waiting time targets for cancer treatment over the past year. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            }
+          ]
+        },
+        {
+          "text": "Medical experts expressed serious concern after data showed that over 100,000 patients experienced delays beyond the recommended sixty-two day window between initial referral and the commencement of treatment. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
+    {
+      "headline": "NATO reinforces eastern flank defenses following airspace violation over Finland",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Military alliance officials stated that security measures along the eastern border will be strengthened following an incident involving a suspected Russian cruise missile entering Finnish airspace. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+            }
+          ]
+        },
+        {
+          "text": "The projectile was intercepted successfully by the Finnish air force, prompting renewed calls from leadership regarding regional security coordination. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
+    {
+      "headline": "Police launch investigation following fatal stabbing in south-east London",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Law enforcement authorities initiated a murder inquiry after a seventeen-year-old youth was discovered with fatal stab wounds in south-east London. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+            }
+          ]
+        },
+        {
+          "text": "Officers subsequently detained a nineteen-year-old man on suspicion of murder as inquiries into the circumstances of the attack continue. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
+          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
+    {
+      "headline": "Police watchdog investigates fatal collision involving police vehicle in Bromley",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "The independent police conduct watchdog has opened an investigation into a traffic collision in Bromley where an eighteen-year-old pedestrian was struck and killed by a Metropolitan Police car. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the scene following the incident, and regulatory reviews into the operational details of the response vehicle are underway. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man, 18, dies after being hit by police car",
+          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 00:53 GMT"
+    },
     {
       "headline": "King Charles addresses role of artificial intelligence in Christmas broadcast",
       "topic": "Politics & Law",
@@ -537,45 +801,6 @@ const FALLBACK_DATA = {
       "published_gmt": "25 Dec 2026, 15:18 GMT"
     },
     {
-      "headline": "Police watchdog investigates fatal collision involving police vehicle in Bromley",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The Independent Office for Police Conduct has opened an inquiry after an 18-year-old man died following a collision with a Metropolitan Police vehicle ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        },
-        {
-          "text": "Investigators are reviewing the operational details of the response vehicle to determine the sequence of events leading to the fatal accident ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
       "headline": "UK Introduces Airspace Restrictions Across Over 150 Defence Sites",
       "topic": "Politics & Law",
       "public_impact": 50,
@@ -998,246 +1223,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "25 Dec 2026, 00:58 GMT"
-    },
-    {
-      "headline": "RNLI Issues Public Warning Over Conditions for Organised Festive Swims",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Royal National Lifeboat Institution has issued safety warnings regarding high tides and large waves affecting coastal areas during the holiday period. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Several local communities have proceeded to cancel traditional mass swimming events following updated safety guidance and predicted adverse water conditions. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Warning for festive swims as large waves and high tides forecast",
-          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Several UK festive swims cancelled over new water safety guidelines",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 00:58 GMT"
-    },
-    {
-      "headline": "Legal Ruling Enables Family Visit for Explorer Sir Ranulph Fiennes",
-      "topic": "Politics & Law",
-      "public_impact": 30,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Explorer Sir Ranulph Fiennes received a family visit from his stepson during the week following a recent court decision concerning lasting power of attorney arrangements. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-            }
-          ]
-        },
-        {
-          "text": "The visit marked the first time the relatives had seen each other in over two years, facilitated by a judge suspending the legal authority held by Sir Ranulph's wife. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Sir Ranulph Fiennes visited by stepson for first time in two years",
-          "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 00:58 GMT"
-    },
-    {
-      "headline": "Airspace restrictions implemented across more than 150 UK defence sites",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "New permanent airspace restrictions have been introduced across more than 150 UK military and defence locations to prevent unauthorized drone operations. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        },
-        {
-          "text": "The measures follow a series of high-profile security incidents involving unmanned aerial vehicles near sensitive installations in recent months. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "Dutch court orders halt to Meta smart glasses sales over privacy concerns",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A Dutch court has ordered an immediate suspension of Meta smart glasses sales in the Netherlands following legal challenges regarding surveillance capabilities. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
-            }
-          ]
-        },
-        {
-          "text": "Judges ruled that built-in cameras pose risks for large-scale, structural privacy breaches that inhibit public freedom. Meta stated it disagrees with the decision and intends to appeal. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
-    },
-    {
-      "headline": "Zelenskyy and European leaders advocate for extended Ukraine ceasefire",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Ukrainian President Volodymyr Zelenskyy and various European officials have called for temporary festive ceasefires with Russia to be lengthened to a two-week period. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?"
-            }
-          ]
-        },
-        {
-          "text": "The appeals arrived as initial US-brokered truces faced mutual accusations of violations from both Kyiv and Moscow shortly after taking effect. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Could temporary ceasefires lead to lasting peace in Ukraine?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "24 Dec 2026, 20:56 GMT"
     }
   ]
 };
