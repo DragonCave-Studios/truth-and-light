@@ -1,6 +1,170 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "26 Dec 2026, 18:30 GMT",
+  "updated_gmt": "26 Dec 2026, 22:31 GMT",
   "articles": [
+    {
+      "headline": "Police Investigate Additional Allegations Against Convicted Murderer Simon Levy",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Detectives are examining nine new reports of sexual assault and indecent exposure allegedly committed by Simon Levy, who is currently serving a whole-life sentence for murder ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        },
+        {
+          "text": "The latest inquiries involve incidents reported to have taken place across London's public transport network. Authorities are appealing for further information from potential witnesses or victims. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Police investigating double murderer Simon Levy over new sexual assault reports",
+          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 22:31 GMT"
+    },
+    {
+      "headline": "Flood Warnings Issued Across Parts of the UK Following Heavy Boxing Day Rain",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Several flood warnings have been implemented by environmental agencies across the United Kingdom after mild temperatures on Christmas Day transitioned into heavy rainfall and strong winds on Boxing Day ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+            }
+          ]
+        },
+        {
+          "text": "Forecasters and emergency responders warned coastal communities and areas near estuaries to take precautions as blustery conditions elevated risks of localized flooding and hazardous sea states. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Flood warnings and heavy rain follow mild Christmas Day temperatures",
+          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Festive swims cancelled as swimmers urged to 'consider conditions'",
+          "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 22:31 GMT"
+    },
+    {
+      "headline": "Fatal House Fire on Christmas Day Prompts Investigation in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Emergency services were called to a residential property on King Street in Gainsborough on Christmas Day following reports of a severe fire ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            }
+          ]
+        },
+        {
+          "text": "Police and fire authorities confirmed that two men died in the incident. Joint investigations are currently underway to determine the cause of the blaze. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men die in house fire on Christmas Day",
+          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "26 Dec 2026, 22:31 GMT"
+    },
     {
       "headline": "Police expand investigation into convicted murderer Simon Levy over transport incidents",
       "topic": "Politics & Law",
@@ -1072,150 +1236,6 @@ const FALLBACK_DATA = {
         }
       ],
       "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 07:21 GMT"
-    },
-    {
-      "headline": "US President Endorses Legislation Curbing AI Chip Exports to China",
-      "topic": "Economy & Finance",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "United States President Donald Trump announced intentions to approve new congressional restrictions limiting Chinese access to advanced American artificial intelligence chips and related equipment. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-            }
-          ]
-        },
-        {
-          "text": "The legislative measures passed through Congress unanimously, drawing sharp criticism from Beijing regarding international trade practices. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Trump says he will approve crackdown on Chinese access to advanced AI chips",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 07:21 GMT"
-    },
-    {
-      "headline": "London Metropolitan Police Investigates Fatal Collision Involving Police Vehicle in Bromley",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "An independent police watchdog launched an investigation following an incident in Bromley where an 18-year-old man was struck and killed by a Metropolitan Police vehicle. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have cordoned off the area to conduct a thorough forensic review of the circumstances surrounding the collision. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 07:21 GMT"
-    },
-    {
-      "headline": "Community Meal in Birmingham Serves Hundreds Following Charitable Donation",
-      "topic": "Economy & Finance",
-      "public_impact": 35,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "More than 300 individuals received a complimentary festive meal at Birmingham's New Street Station, supported by financial contributions from public figures. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
-            }
-          ]
-        },
-        {
-          "text": "Organizers reported high local attendance as community volunteers gathered to provide food and support during the holiday period. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Sharon Osbourne donation feeds hundreds at Christmas meal",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Sharon Osbourne donation feeds hundreds at Christmas meal",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo"
-        }
-      ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "25 Dec 2026, 07:21 GMT"
     }
