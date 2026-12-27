@@ -1,6 +1,173 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "26 Dec 2026, 22:31 GMT",
+  "updated_gmt": "27 Dec 2026, 02:04 GMT",
   "articles": [
+    {
+      "headline": "Police investigate new allegations against convicted murderer Simon Levy",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Law enforcement agencies are conducting inquiries into multiple new accusations directed at Simon Levy, who is currently serving a whole-life custodial sentence. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        },
+        {
+          "text": "The additional reports pertain to alleged offenses involving public transit networks within the capital. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Police investigating double murderer Simon Levy over new sexual assault reports",
+          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 02:04 GMT"
+    },
+    {
+      "headline": "Severe weather and flood warnings follow mild festive period across the UK",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Following unseasonably high temperatures over Christmas, heavy precipitation and strong gale-force winds swept across regions of the United Kingdom on Boxing Day. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+            }
+          ]
+        },
+        {
+          "text": "The Environment Agency responded by issuing multiple flood warnings for vulnerable coastal and low-lying areas. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Heavy rain and strong winds sweep in on Boxing Day",
+          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Flood warnings and colder weather after wet and windy Boxing Day",
+          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 02:04 GMT"
+    },
+    {
+      "headline": "Fatal residential fire claims two lives in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Two men lost their lives in a house fire on King Street in Gainsborough during the Christmas holiday. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services confirmed that joint investigations by police and fire authorities are currently ongoing to determine the cause of the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two men die in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two men die in house fire on Christmas Day",
+          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 02:04 GMT"
+    },
     {
       "headline": "Police Investigate Additional Allegations Against Convicted Murderer Simon Levy",
       "topic": "Politics & Law",
@@ -1071,173 +1238,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
-      "headline": "Police investigation launched following fatal stabbing in south-east London",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Metropolitan Police officers and emergency medical services responded to an incident in south-east London involving a teenage victim who had sustained fatal stab wounds ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-            }
-          ]
-        },
-        {
-          "text": "A suspect has been taken into custody as detectives continue their inquiries into the circumstances surrounding the event ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man arrested after teenager found with fatal stab wounds after car accident",
-          "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
-          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
-      "headline": "UK Introduces Airspace Restrictions Across Over 150 Defence Sites",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Kingdom has implemented permanent drone airspace restrictions across more than 150 military and defence locations. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        },
-        {
-          "text": "Authorities stated that the new measures follow several high-profile security incidents involving unauthorized unmanned aerial vehicles near military installations in recent months. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 07:21 GMT"
-    },
-    {
-      "headline": "RNLI Issues Public Warnings and Cancellations Amid Severe Coastal Weather",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Royal National Lifeboat Institution issued safety warnings regarding hazardous conditions, large waves, and high tides affecting organized festive swims across the United Kingdom. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
-            }
-          ]
-        },
-        {
-          "text": "Organizers cancelled several swimming events in regions including Cornwall, Cumbria, and Carmarthenshire following updated water safety guidelines and predictions of severe weather. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Warning for festive swims as large waves and high tides forecast",
-          "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Several festive swims cancelled as swimmers urged to 'consider conditions'",
-          "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Several UK festive swims cancelled over new water safety guidelines",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 07:21 GMT"
     }
   ]
 };
