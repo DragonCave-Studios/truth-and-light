@@ -1,6 +1,281 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "27 Dec 2026, 02:04 GMT",
+  "updated_gmt": "27 Dec 2026, 16:43 GMT",
   "articles": [
+    {
+      "headline": "Severe Disruption Affects Rail Travel Across Northern England and Scotland",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Rail authorities have issued widespread travel warnings advising passengers to avoid journeys across northern England and routes connecting into Scotland due to significant operational disruption ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
+            }
+          ]
+        },
+        {
+          "text": "The East Coast Main Line spanning between Doncaster, York, Darlington, Newcastle, and Edinburgh is reported to be heavily impacted alongside specific regional routes across the north-west ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Rail passengers urged to avoid travel across northern England and Scotland",
+          "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 16:43 GMT"
+    },
+    {
+      "headline": "Vodafone Confirms Customer Data Compromised in Recent Cyber Attack",
+      "topic": "Economy & Finance",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Telecommunications firm Vodafone has disclosed that it was targeted in a cyber attack occurring prior to the Christmas holiday period ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+            }
+          ]
+        },
+        {
+          "text": "The company stated that the security breach affected limited segments of its infrastructure, potentially compromising restricted personal information relating to a subset of its customer base ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Vodafone hit by cyber attack",
+          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Vodafone says 'limited information about some customers' accessed in cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Vodafone hit by cyber attack",
+          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 16:43 GMT"
+    },
+    {
+      "headline": "Boxing Day Retail Footfall Declines Across UK Destinations",
+      "topic": "Economy & Finance",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Retail metrics compiled by MRI Software indicate that overall footfall across United Kingdom shopping destinations experienced a notable decrease on Boxing Day compared to the previous year ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+            }
+          ]
+        },
+        {
+          "text": "Analysts attributed the downturn to tightened household budgets alongside adverse weather conditions that deterred consumers from visiting high streets and shopping centers ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Boxing Day sales footfall down 11% year on year",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 16:43 GMT"
+    },
+    {
+      "headline": "Two Thames Valley Police Motorcyclists Seriously Injured in M40 Collision",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Thames Valley Police confirmed that two of its motorcycle officers sustained serious injuries following a road traffic collision on the M40 motorway ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        },
+        {
+          "text": "The injured officers were subsequently transported to hospital for treatment following the incident near Oxford ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 16:43 GMT"
+    },
+    {
+      "headline": "Man Charged with Murder Following Incident in Greenwich, South-East London",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 19-year-old man has been formally charged with the murder of a 17-year-old teenager who was discovered with stab wounds in south-east London ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
+            }
+          ]
+        },
+        {
+          "text": "The accused individual is scheduled to make an appearance at Bromley Magistrates' Court to face the charges ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man charged with murder of teen stabbed in Eltham",
+          "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 16:43 GMT"
+    },
     {
       "headline": "Police investigate new allegations against convicted murderer Simon Levy",
       "topic": "Politics & Law",
@@ -982,262 +1257,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Severe winter storm disrupts travel and power supplies across eastern United States",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A major winter weather system brought heavy rainfall and freezing temperatures to parts of the central and eastern United States, resulting in widespread infrastructure disruptions. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
-            }
-          ]
-        },
-        {
-          "text": "Utility providers reported hundreds of thousands of homes and businesses experiencing power outages, while commercial airlines faced numerous flight delays and cancellations. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Potent US Christmas storm knocks out power and disrupts travel",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Pope Leo delivers Christmas message addressing global conflicts and artificial intelligence",
-      "topic": "Politics & Law",
-      "public_impact": 70,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "During his traditional Christmas address, Pope Leo discussed international conflicts and expressed concern regarding the progression of artificial intelligence ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "text": "The pontiff spoke to attendees in St Peter's Square, highlighting humanitarian concerns in regions affected by ongoing hostilities, including Gaza, Sudan, and Ukraine ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
-      "headline": "Ukraine and Russia report violations amid holiday ceasefires",
-      "topic": "Politics & Law",
-      "public_impact": 85,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Authorities in both Ukraine and Russia reported multiple breaches of a brokered 48-hour ceasefire agreement intended to mark the holiday period ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
-            }
-          ]
-        },
-        {
-          "text": "While international monitors observed that the broader framework of the temporary truce remained partially intact, local officials documented numerous attacks and drone activities across contested frontlines ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Russia says ceasefire holding as both sides report thousands of violations",
-          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
-      "headline": "UK introduces permanent airspace restrictions for drones over defense installations",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Kingdom has established permanent no-fly zones for unmanned aerial vehicles across more than 150 military and defense sites ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        },
-        {
-          "text": "Officials stated that the regulatory measure follows multiple reported security incidents involving unauthorized drones near sensitive defense facilities in recent months ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Drone restrictions introduced at over 150 UK defence sites",
-          "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — 'Anti-drone zones' declared for more than 150 UK defence sites",
-          "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
-    },
-    {
-      "headline": "Legal ruling allows family visit for explorer Sir Ranulph Fiennes",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Explorer Sir Ranulph Fiennes received a visit from his stepson following a judicial decision regarding a lasting power of attorney arrangement ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-            }
-          ]
-        },
-        {
-          "text": "The court ruling suspended the existing power of attorney held by the adventurer's wife, enabling family members to resume contact after an extended period ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "2",
-          "label": "Sky News UK — Sir Ranulph Fiennes's stepson says visiting him for first time in two years is 'best Christmas present'",
-          "url": "https://news.sky.com/story/sir-ranulph-fiennes-visited-by-stepson-for-first-time-in-two-years-13627333"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 15:18 GMT"
     }
   ]
 };
