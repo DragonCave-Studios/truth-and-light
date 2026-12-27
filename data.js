@@ -1,6 +1,281 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "27 Dec 2026, 16:43 GMT",
+  "updated_gmt": "27 Dec 2026, 21:10 GMT",
   "articles": [
+    {
+      "headline": "Severe disruption affects rail networks across northern England and Scotland",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Rail passengers across northern England and parts of Scotland have been advised to avoid travel due to widespread network disruption and extremely high congestion on popular routes. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
+            }
+          ]
+        },
+        {
+          "text": "Transport authorities issued warnings regarding significant delays and crowded services following recent weather conditions. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Rail passengers urged to avoid travel across northern England and Scotland",
+          "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 21:10 GMT"
+    },
+    {
+      "headline": "UK government dismisses basis for border poll amid Irish reunification planning",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "UK officials have reiterated that there is no basis to suggest a majority in Northern Ireland wishes to leave the United Kingdom. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+            }
+          ]
+        },
+        {
+          "text": "The statement follows remarks from senior Irish government figures indicating that preparations and planning for potential constitutional change would continue. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — ‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 21:10 GMT"
+    },
+    {
+      "headline": "Caribbean bloc offers mediation between United States and Cuba",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Caribbean Community regional bloc has offered to mediate diplomatic talks between the United States and Cuba amid rising regional tensions. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+            }
+          ]
+        },
+        {
+          "text": "The organization stated its readiness to engage with both administrations to help prevent any potential confrontation. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Caribbean countries offer to mediate talks between Cuba and the US",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — CARICOM offers to mediate between Cuba and the US amid rising tensions",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Caribbean countries offer to mediate talks between Cuba and the US",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 21:10 GMT"
+    },
+    {
+      "headline": "Arrests made following fatal house fire in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Lincolnshire Police have arrested three individuals in connection with a house fire in Gainsborough that resulted in the deaths of two men. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "The incident occurred on Christmas Day, prompting an ongoing police investigation into the circumstances of the blaze. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 21:10 GMT"
+    },
+    {
+      "headline": "Two police motorcycle officers seriously injured in M40 collision",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Two Thames Valley Police motorcycle officers sustained serious injuries in a collision on the M40 motorway. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        },
+        {
+          "text": "Both officers remain hospitalized receiving treatment for their injuries following the incident near Oxford. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "27 Dec 2026, 21:10 GMT"
+    },
     {
       "headline": "Severe Disruption Affects Rail Travel Across Northern England and Scotland",
       "topic": "Transport & Infrastructure",
@@ -1032,231 +1307,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "King Charles addresses role of artificial intelligence in Christmas broadcast",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "In his annual Christmas message, King Charles discussed the rapid expansion of technology, warning that artificial intelligence carries potential for both significant benefit and harm. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-            }
-          ]
-        },
-        {
-          "text": "Recorded at his private residence, the address emphasized that fundamental human compassion cannot be replicated by computer algorithms or microchips. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Technology must never eclipse light of humanity, King says in Christmas broadcast",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Wham! track Last Christmas secures UK festive number one",
-      "topic": "Economy & Finance",
-      "public_impact": 10,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The classic festive single Last Christmas by Wham! has achieved the UK Christmas number one position. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-            }
-          ]
-        },
-        {
-          "text": "This milestone coincides with the tenth anniversary of the death of singer George Michael. According to the Official Charts Company, the achievement marks the first time the same recording has secured the top festive spot three times. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Wham's Last Christmas makes history as the 75th Christmas number one",
-          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "UK hospital trusts miss NHS cancer treatment targets",
-      "topic": "Health & Science",
-      "public_impact": 95,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "An investigation indicates that approximately 91% of NHS hospital trusts in England failed to meet the benchmark for beginning cancer treatment within the target timeframe over the past year. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-            }
-          ]
-        },
-        {
-          "text": "The NHS target stipulates that at least 85% of patients should wait no more than 62 days from initial referral to the commencement of treatment. Medical professionals note that delays negatively affect patient outcomes. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Ceasefire violations reported amid ongoing conflict in Ukraine",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Ukrainian authorities reported casualties following attacks during the holiday period, as Moscow and Kyiv exchanged accusations regarding breaches of a US-brokered ceasefire agreement. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-            }
-          ]
-        },
-        {
-          "text": "The initial 48-hour pause in hostilities formed part of a scheduled series of temporary truces intended to reduce fighting during the festive period. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
-    },
-    {
-      "headline": "Police investigation launched following fatal collision in Bromley",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The Independent Office for Police Conduct is examining the circumstances surrounding a collision in which an 18-year-old man was struck by a Metropolitan Police vehicle. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the incident, but the pedestrian succumbed to his injuries at the scene. Routine inquiries into the operation of the police vehicle are currently underway. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "25 Dec 2026, 20:58 GMT"
     }
   ]
 };
