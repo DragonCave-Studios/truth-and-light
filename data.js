@@ -1,6 +1,226 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "27 Dec 2026, 21:10 GMT",
+  "updated_gmt": "28 Dec 2026, 01:46 GMT",
   "articles": [
+    {
+      "headline": "Radomir Saičić Claims Victory in Serbia's Presidential Election",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia's presidential election following a boycott by major opposition groups ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+            }
+          ]
+        },
+        {
+          "text": "Preliminary figures released by the student-backed movement indicate that Saičić secured a substantial majority of the vote, avoiding the requirement for a second-round runoff ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — Serbia’s student-backed Saicic declares victory in presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian — Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 01:46 GMT"
+    },
+    {
+      "headline": "UK Government and Irish Officials Clash Over Northern Ireland Border Status",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "Northern Ireland",
+      "paragraphs": [
+        {
+          "text": "UK officials have stated there is no foundational evidence to suggest a majority in Northern Ireland wishes to depart from the United Kingdom ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+            }
+          ]
+        },
+        {
+          "text": "Meanwhile, Irish deputy leader Simon Harris announced that the Irish government intends to accelerate administrative preparations for potential future reunification ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — ‘No basis’ to suggest majority in Northern Ireland wish to leave union",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 01:46 GMT"
+    },
+    {
+      "headline": "Multiple Arrests Following Fatal Christmas Day House Fire in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Lincolnshire Police have confirmed three arrests following a residential fire in Gainsborough on Christmas Day which resulted in the deaths of two men ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have taken a man and two women into custody while the joint investigation into the circumstances of the incident continues ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 01:46 GMT"
+    },
+    {
+      "headline": "Two Police Motorcyclists Hospitalized Following M40 Collision",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Thames Valley Police reported that two of its motorcycle officers sustained serious injuries in a collision on the M40 motorway near Oxford ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        },
+        {
+          "text": "Both officers remain hospitalized in serious conditions while inquiries into the cause of the double motorcycle crash proceed ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 01:46 GMT"
+    },
     {
       "headline": "Severe disruption affects rail networks across northern England and Scotland",
       "topic": "Transport & Infrastructure",
@@ -1149,162 +1369,6 @@ const FALLBACK_DATA = {
         }
       ],
       "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "Investigation reveals widespread failure to meet NHS cancer treatment targets in England",
-      "topic": "Health & Science",
-      "public_impact": 95,
-      "scope": "UK National",
-      "region": "England",
-      "paragraphs": [
-        {
-          "text": "A recent analysis indicates that nearly all hospital trusts across England failed to achieve benchmark waiting time targets for cancer treatment over the past year. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-            }
-          ]
-        },
-        {
-          "text": "Medical experts expressed serious concern after data showed that over 100,000 patients experienced delays beyond the recommended sixty-two day window between initial referral and the commencement of treatment. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — 100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
-          "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "NATO reinforces eastern flank defenses following airspace violation over Finland",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Military alliance officials stated that security measures along the eastern border will be strengthened following an incident involving a suspected Russian cruise missile entering Finnish airspace. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-            }
-          ]
-        },
-        {
-          "text": "The projectile was intercepted successfully by the Finnish air force, prompting renewed calls from leadership regarding regional security coordination. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "Police launch investigation following fatal stabbing in south-east London",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Law enforcement authorities initiated a murder inquiry after a seventeen-year-old youth was discovered with fatal stab wounds in south-east London. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-            }
-          ]
-        },
-        {
-          "text": "Officers subsequently detained a nineteen-year-old man on suspicion of murder as inquiries into the circumstances of the attack continue. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Murder arrest after boy, 17, found stabbed",
-          "url": "https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "Police watchdog investigates fatal collision involving police vehicle in Bromley",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 70,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "The independent police conduct watchdog has opened an investigation into a traffic collision in Bromley where an eighteen-year-old pedestrian was struck and killed by a Metropolitan Police car. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the scene following the incident, and regulatory reviews into the operational details of the response vehicle are underway. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man, 18, dies after being hit by police car",
-          "url": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo"
-        }
-      ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "26 Dec 2026, 00:53 GMT"
     }
