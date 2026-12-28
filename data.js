@@ -1,6 +1,248 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "28 Dec 2026, 01:46 GMT",
+  "updated_gmt": "28 Dec 2026, 08:57 GMT",
   "articles": [
+    {
+      "headline": "United States Conducts Military Strikes Against Facilities in Cuba",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "United States military forces have executed precision strikes targeting a military facility and naval shipyard in the Cuban capital of Havana ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+            }
+          ]
+        },
+        {
+          "text": "US leadership stated that the operation successfully neutralized offensive capabilities in the region and warned against any prospective retaliation ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+            }
+          ]
+        },
+        {
+          "text": "Legislative figures and international commentators voiced concern regarding the escalation and the absence of formal authorization ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — Trump says US launched 'precision strike' against Cuba",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera — Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian — Congressional warnings on Cuba strikes",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 08:57 GMT"
+    },
+    {
+      "headline": "Trades Union Congress Warns Government Over Public Sector Pay",
+      "topic": "Economy & Finance",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The Trades Union Congress has cautioned that the government cannot resolve prevailing economic difficulties by imposing real-terms pay reductions on working citizens ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+            }
+          ]
+        },
+        {
+          "text": "Union representatives emphasized that ongoing wage stagnation following the financial crisis has left average annual compensation lagging behind historical growth trajectories ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Public sector workers can't afford pay cuts",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — TUC warns against real-terms pay cuts",
+          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 08:57 GMT"
+    },
+    {
+      "headline": "Three Arrests Made Following Fatal Christmas Day House Fire in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Police in Lincolnshire have arrested three individuals, comprising one man and two women, in connection with an incident in Gainsborough ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "The arrests follow a residential fire on Christmas Day that resulted in the fatalities of two men ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "Law enforcement investigations remain active as officers examine the circumstances surrounding the blaze ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 08:57 GMT"
+    },
+    {
+      "headline": "Two Police Motorcyclists Hospitalized Following M40 Collision",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Two Thames Valley Police motorcycle officers sustained serious injuries in a collision on the M40 motorway near Oxford ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services attended the scene, and both officers were transferred to a hospital for treatment of severe injuries ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Two police motorcyclists seriously injured in M40 crash",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
+          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 08:57 GMT"
+    },
     {
       "headline": "Radomir Saičić Claims Victory in Serbia's Presidential Election",
       "topic": "Politics & Law",
@@ -161,61 +403,6 @@ const FALLBACK_DATA = {
           "id": "a",
           "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
           "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 01:46 GMT"
-    },
-    {
-      "headline": "Two Police Motorcyclists Hospitalized Following M40 Collision",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Thames Valley Police reported that two of its motorcycle officers sustained serious injuries in a collision on the M40 motorway near Oxford ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        },
-        {
-          "text": "Both officers remain hospitalized in serious conditions while inquiries into the cause of the double motorcycle crash proceed ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
         }
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
@@ -1209,168 +1396,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "26 Dec 2026, 18:30 GMT"
-    },
-    {
-      "headline": "Fatal house fire reported in Lincolnshire on Christmas Day",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Emergency services confirmed that two men died following a residential property fire on Christmas Day in Lincolnshire. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
-            }
-          ]
-        },
-        {
-          "text": "Police and fire investigation teams have initiated inquiries into the cause of the incident at the address on King Street. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Two men die in house fire on Christmas Day",
-          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-        },
-        {
-          "id": "2",
-          "label": "BBC UK News — Two men die in house fire on Christmas Day",
-          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 18:30 GMT"
-    },
-    {
-      "headline": "King Charles III issues Christmas broadcast warning regarding artificial intelligence",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "King Charles III delivered his annual Christmas address, recorded from his private residence, focusing caution on the rapid advancement of artificial intelligence. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-            }
-          ]
-        },
-        {
-          "text": "The monarch warned that emerging technology carries the potential for both substantial benefits and significant harm, urging society to ensure that technological progress does not overshadow human values. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Technology must never eclipse light of humanity, King says in Christmas broadcast",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
-    },
-    {
-      "headline": "Wham! secures historic UK Christmas number one with Last Christmas",
-      "topic": "Economy & Finance",
-      "public_impact": 20,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The festive single Last Christmas by Wham! has claimed the official UK Christmas number one spot. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-            }
-          ]
-        },
-        {
-          "text": "This achievement coincides with the tenth anniversary of singer George Michael's death, marking a notable milestone for the track in the music charts. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Wham's Last Christmas makes history as the 75th Christmas number one",
-          "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 00:53 GMT"
     }
   ]
 };
