@@ -1,6 +1,261 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "28 Dec 2026, 08:57 GMT",
+  "updated_gmt": "28 Dec 2026, 19:41 GMT",
   "articles": [
+    {
+      "headline": "US military strikes naval shipyard in Havana prompting international condemnation",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United States military launched airstrikes targeting a naval shipyard in Havana, marking a significant escalation in relations between Washington and Cuba. US President Donald Trump stated that the action was necessary to destroy offensive drone and missile programs, though the justification has been met with skepticism and international criticism ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+            }
+          ]
+        },
+        {
+          "text": "In response to the military action, Cuba severed diplomatic ties with the United States and condemned the operation as a treacherous and unjustified assault. Governments across Latin America, including Brazil, also denounced the strikes as a violation of international law, while major international airlines moved to reroute flights and avoid Cuban airspace ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+            },
+            {
+              "id": "4",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severed-diplomatic-ties-with-us"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK 'concerned' after US military strike on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — US 'may go all the way' says Trump as world leaders condemn strikes on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+        },
+        {
+          "id": "4",
+          "label": "Al Jazeera World — ‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severed-diplomatic-ties-with-us"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 19:41 GMT"
+    },
+    {
+      "headline": "High street retailer Poundstretcher prepares to enter administration",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "British discount chain Poundstretcher is reportedly preparing to appoint administrators, placing thousands of high street retail jobs at risk. Directors of the company are expected to file a notice of intention after efforts to secure a viable financial rescue package failed ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Poundstretcher nears administration, putting thousands of jobs at risk",
+          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 19:41 GMT"
+    },
+    {
+      "headline": "Met Office warns of returning colder weather and wintry hazards across the UK",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Following an unusually mild period through much of December, temperatures across the United Kingdom are forecast to drop significantly. Meteorological agencies have advised that colder air currents will bring wintry conditions, including potential snow and ice hazards in various regions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+            }
+          ]
+        },
+        {
+          "text": "Authorities have also issued flood warnings across parts of the country following heavy rainfall and wind. Transport networks are monitoring conditions closely as travelers prepare for New Year celebrations ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Colder air to return to UK this week with chances for snow",
+          "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — UK weather: What's the forecast leading up to New Year's Eve?",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+        },
+        {
+          "id": "3",
+          "label": "Sky News UK — Flood warnings and colder weather after wet and windy Boxing Day",
+          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 19:41 GMT"
+    },
+    {
+      "headline": "Three arrested following fatal Christmas Day house fire in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Lincolnshire Police have arrested three individuals following a residential house fire in Gainsborough on Christmas Day. The incident resulted in the deaths of two men, prompting a full joint investigation by emergency services ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "Detectives confirmed that a man and two women were taken into custody as inquiries continue into the circumstances surrounding the blaze. Local officials have expressed condolences to the families affected by the tragedy ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
+          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 19:41 GMT"
+    },
+    {
+      "headline": "Man appears in court charged with murder following Hartlepool incident",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "A man has appeared before magistrates charged with the murder of a 41-year-old woman in Hartlepool on Christmas Day. Philip Quinn was remanded in custody following the initial court hearing ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
+            }
+          ]
+        },
+        {
+          "text": "Police inquiries into the incident remain ongoing as detectives gather evidence and appeal for information from witnesses in the local area ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man in court accused of Christmas Day murder",
+          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Man in court charged with murder of partner's friend on Christmas Day",
+          "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "28 Dec 2026, 19:41 GMT"
+    },
     {
       "headline": "United States Conducts Military Strikes Against Facilities in Cuba",
       "topic": "Politics & Law",
@@ -1124,278 +1379,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "27 Dec 2026, 02:04 GMT"
-    },
-    {
-      "headline": "Police Investigate Additional Allegations Against Convicted Murderer Simon Levy",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Detectives are examining nine new reports of sexual assault and indecent exposure allegedly committed by Simon Levy, who is currently serving a whole-life sentence for murder ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        },
-        {
-          "text": "The latest inquiries involve incidents reported to have taken place across London's public transport network. Authorities are appealing for further information from potential witnesses or victims. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police investigating double murderer Simon Levy over new sexual assault reports",
-          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 22:31 GMT"
-    },
-    {
-      "headline": "Flood Warnings Issued Across Parts of the UK Following Heavy Boxing Day Rain",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Several flood warnings have been implemented by environmental agencies across the United Kingdom after mild temperatures on Christmas Day transitioned into heavy rainfall and strong winds on Boxing Day ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-            }
-          ]
-        },
-        {
-          "text": "Forecasters and emergency responders warned coastal communities and areas near estuaries to take precautions as blustery conditions elevated risks of localized flooding and hazardous sea states. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Flood warnings and heavy rain follow mild Christmas Day temperatures",
-          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Festive swims cancelled as swimmers urged to 'consider conditions'",
-          "url": "https://news.sky.com/story/several-festive-swims-cancelled-as-swimmers-urged-to-consider-the-weather-conditions-13627340"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 22:31 GMT"
-    },
-    {
-      "headline": "Fatal House Fire on Christmas Day Prompts Investigation in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Emergency services were called to a residential property on King Street in Gainsborough on Christmas Day following reports of a severe fire ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            }
-          ]
-        },
-        {
-          "text": "Police and fire authorities confirmed that two men died in the incident. Joint investigations are currently underway to determine the cause of the blaze. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men die in house fire on Christmas Day",
-          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 22:31 GMT"
-    },
-    {
-      "headline": "Police expand investigation into convicted murderer Simon Levy over transport incidents",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Detectives investigating convicted murderer Simon Levy have launched further inquiries into multiple alleged incidents on public transport networks. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        },
-        {
-          "text": "Levy is currently serving a whole-life sentence following his conviction for multiple murders and sexual offenses committed while on bail. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Double killer Simon Levy a suspect in nine other incidents on public transport, police say",
-          "url": "https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 18:30 GMT"
-    },
-    {
-      "headline": "Flood warnings issued across parts of the UK following unseasonably mild Christmas weather",
-      "topic": "Health & Science",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Several flood warnings have been implemented by environmental authorities following heavy rainfall and strong winds on Boxing Day. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-            }
-          ]
-        },
-        {
-          "text": "The unsettled conditions arrived immediately after one of the warmest Christmas Days on record for the country. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Flood warnings and heavy rain follow mild Christmas Day temperatures",
-          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "26 Dec 2026, 18:30 GMT"
     }
   ]
 };
