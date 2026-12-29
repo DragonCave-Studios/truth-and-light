@@ -1,6 +1,286 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "28 Dec 2026, 19:41 GMT",
+  "updated_gmt": "29 Dec 2026, 02:40 GMT",
   "articles": [
+    {
+      "headline": "United States Launches Military Strikes Against Cuba Amid Global Condemnation",
+      "topic": "Politics & Law",
+      "public_impact": 88,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United States military carried out a series of airstrikes targeting a naval shipyard and military facilities in Havana, marking a major escalation in regional tensions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+            }
+          ]
+        },
+        {
+          "text": "US President Donald Trump defended the action by citing an offensive drone and missile program that he argued posed a maritime and aerial threat to American security ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+            }
+          ]
+        },
+        {
+          "text": "In response, Cuban officials and international leaders strongly denounced the operation as a violation of international law, prompting Havana to sever diplomatic ties and vow resistance ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+            },
+            {
+              "id": "4",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — From blockade to bombing",
+          "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — Why has the US attacked Cuba?",
+          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
+        },
+        {
+          "id": "3",
+          "label": "Al Jazeera — US strikes Cuba live",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+        },
+        {
+          "id": "4",
+          "label": "The Guardian — Brazil and Latin America denounce attack",
+          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian — Trump justification analysis",
+          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 02:40 GMT"
+    },
+    {
+      "headline": "Thousands of High Street Jobs Threatened as Poundstretcher Nears Administration",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The British discount retail chain Poundstretcher is reportedly preparing to appoint administrators, putting more than 3,000 jobs at risk across its high street stores ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+            }
+          ]
+        },
+        {
+          "text": "Directors are expected to file a formal notice of intention following the failure of efforts to secure a viable rescue offer for the company ",
+          "cites": [
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News — Thousands of high street jobs at risk",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — Poundstretcher nears administration",
+          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "b",
+          "label": "The Guardian — Poundstretcher administration filing",
+          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 02:40 GMT"
+    },
+    {
+      "headline": "Imprisoned British Couple in Iran Issue Plea for International Assistance",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A British couple detained in Iran since January 2025 has signed a public letter appealing to international bodies and governments for intervention and support ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help"
+            }
+          ]
+        },
+        {
+          "text": "The pair were previously sentenced to ten-year prison terms, prompting ongoing diplomatic concerns regarding their detention conditions ",
+          "cites": [
+            {
+              "id": "c",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC News — British couple in Iran sign letter",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera — British couple imprisoned in Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "c",
+          "label": "BBC News — Sentencing details",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 02:40 GMT"
+    },
+    {
+      "headline": "Three Arrested Following Fatal Christmas Day House Fire in Lincolnshire",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Three individuals have been arrested by police following a residential fire in Lincolnshire on Christmas Day that resulted in the deaths of two men ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the scene, and detectives have launched a formal investigation to determine the circumstances surrounding the blaze ",
+          "cites": [
+            {
+              "id": "d",
+              "type": "claim",
+              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News — Three arrested after Christmas Day house fire",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "d",
+          "label": "Sky News — Fire investigation details",
+          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 02:40 GMT"
+    },
+    {
+      "headline": "Murder Investigation Underway Following Christmas Day Incident in Hartlepool",
+      "topic": "Politics & Law",
+      "public_impact": 55,
+      "scope": "UK Regional",
+      "region": "North East",
+      "paragraphs": [
+        {
+          "text": "A man has appeared in court charged with the murder of a 41-year-old woman on Christmas Day in Hartlepool ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
+            }
+          ]
+        },
+        {
+          "text": "Local police and regional media confirmed that the suspect appeared before magistrates as inquiries into the incident continue ",
+          "cites": [
+            {
+              "id": "e",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC News — Man in court accused of Christmas Day murder",
+          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "e",
+          "label": "BBC England Regions — Court appearance",
+          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 02:40 GMT"
+    },
     {
       "headline": "US military strikes naval shipyard in Havana prompting international condemnation",
       "topic": "Politics & Law",
@@ -152,55 +432,6 @@ const FALLBACK_DATA = {
           "id": "3",
           "label": "Sky News UK — Flood warnings and colder weather after wet and windy Boxing Day",
           "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 19:41 GMT"
-    },
-    {
-      "headline": "Three arrested following fatal Christmas Day house fire in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Lincolnshire Police have arrested three individuals following a residential house fire in Gainsborough on Christmas Day. The incident resulted in the deaths of two men, prompting a full joint investigation by emergency services ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "Detectives confirmed that a man and two women were taken into custody as inquiries continue into the circumstances surrounding the blaze. Local officials have expressed condolences to the families affected by the tragedy ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
         }
       ],
       "claim_sources": [],
@@ -1157,228 +1388,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "27 Dec 2026, 16:43 GMT"
-    },
-    {
-      "headline": "Man Charged with Murder Following Incident in Greenwich, South-East London",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 19-year-old man has been formally charged with the murder of a 17-year-old teenager who was discovered with stab wounds in south-east London ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
-            }
-          ]
-        },
-        {
-          "text": "The accused individual is scheduled to make an appearance at Bromley Magistrates' Court to face the charges ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man charged with murder of teen stabbed in Eltham",
-          "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Man charged with murder of Archie Cruxton, 17, in Greenwich, south-east London",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 16:43 GMT"
-    },
-    {
-      "headline": "Police investigate new allegations against convicted murderer Simon Levy",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Law enforcement agencies are conducting inquiries into multiple new accusations directed at Simon Levy, who is currently serving a whole-life custodial sentence. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        },
-        {
-          "text": "The additional reports pertain to alleged offenses involving public transit networks within the capital. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Police investigating double murderer Simon Levy over new sexual assault reports",
-          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Police investigate nine new allegations against rapist and murderer Simon Levy",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 02:04 GMT"
-    },
-    {
-      "headline": "Severe weather and flood warnings follow mild festive period across the UK",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Following unseasonably high temperatures over Christmas, heavy precipitation and strong gale-force winds swept across regions of the United Kingdom on Boxing Day. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-            }
-          ]
-        },
-        {
-          "text": "The Environment Agency responded by issuing multiple flood warnings for vulnerable coastal and low-lying areas. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Heavy rain and strong winds sweep in on Boxing Day",
-          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Flood warnings and colder weather after wet and windy Boxing Day",
-          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Flood warnings announced after one of UK’s warmest Christmas Days on record",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 02:04 GMT"
-    },
-    {
-      "headline": "Fatal residential fire claims two lives in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Two men lost their lives in a house fire on King Street in Gainsborough during the Christmas holiday. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services confirmed that joint investigations by police and fire authorities are currently ongoing to determine the cause of the incident. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two men die in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two men die in house fire on Christmas Day",
-          "url": "https://news.sky.com/story/two-men-die-in-house-fire-on-christmas-day-in-lincolnshire-13627479"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 02:04 GMT"
     }
   ]
 };
