@@ -1,6 +1,226 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "29 Dec 2026, 02:40 GMT",
+  "updated_gmt": "29 Dec 2026, 18:23 GMT",
   "articles": [
+    {
+      "headline": "UK Government Stances and International Reactions Following US Airstrikes on Cuba",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister Burnham stated that the UK administration has not been presented with sufficient evidence to justify recent US military actions targeting Cuba ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "While international bodies and several foreign governments have issued explicit condemnations of the strikes, UK leadership has maintained a cautious diplomatic posture regarding the legality of the intervention ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — UK PM 'can't support' but avoids condemning US attack on Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Divided and evasive: US allies' response to Cuba attack fails credibility test again",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 18:23 GMT"
+    },
+    {
+      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
+      "topic": "Economy & Finance",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Poundstretcher has secured a brief period of protection from creditors while ongoing discussions are held to identify a prospective buyer for the business ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        },
+        {
+          "text": "Industry observers note that thousands of high street retail positions remain vulnerable should rescue efforts fail to materialize within the allotted timeframe ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 18:23 GMT"
+    },
+    {
+      "headline": "Metropolitan Police Investigate Sexual Assaults in Canary Wharf",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Law enforcement authorities are actively seeking to identify four potential victims following incidents reported in Canary Wharf on December 1 ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "A male suspect has been arrested in connection with the investigation and is currently released on police bail while inquiries continue ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Appeal for women sexually assaulted in Canary Wharf",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "BBC England Regions — Appeal for women sexually assaulted in Canary Wharf",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Appeal for women sexually assaulted in Canary Wharf",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 18:23 GMT"
+    },
+    {
+      "headline": "Courts Sentence Co-op Ram-Raid Gang Responsible for Multi-Store Thefts",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "A criminal gang involved in a series of coordinated ram-raids targeting retail stores has received custodial sentences following a court hearing ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Proceedings established that the network managed to steal upwards of £50,000 in cash and merchandise during attacks conducted between January and March ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Co-op ram-raid gang sentenced for shop attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "BBC England Regions — Co-op ram-raid gang sentenced for shop attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Co-op ram-raid gang sentenced for shop attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 18:23 GMT"
+    },
     {
       "headline": "United States Launches Military Strikes Against Cuba Amid Global Condemnation",
       "topic": "Politics & Law",
@@ -1168,226 +1388,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "27 Dec 2026, 21:10 GMT"
-    },
-    {
-      "headline": "Severe Disruption Affects Rail Travel Across Northern England and Scotland",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Rail authorities have issued widespread travel warnings advising passengers to avoid journeys across northern England and routes connecting into Scotland due to significant operational disruption ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
-            }
-          ]
-        },
-        {
-          "text": "The East Coast Main Line spanning between Doncaster, York, Darlington, Newcastle, and Edinburgh is reported to be heavily impacted alongside specific regional routes across the north-west ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Rail passengers urged to avoid travel across northern England and Scotland",
-          "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 16:43 GMT"
-    },
-    {
-      "headline": "Vodafone Confirms Customer Data Compromised in Recent Cyber Attack",
-      "topic": "Economy & Finance",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Telecommunications firm Vodafone has disclosed that it was targeted in a cyber attack occurring prior to the Christmas holiday period ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
-            }
-          ]
-        },
-        {
-          "text": "The company stated that the security breach affected limited segments of its infrastructure, potentially compromising restricted personal information relating to a subset of its customer base ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Vodafone hit by cyber attack",
-          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Vodafone says 'limited information about some customers' accessed in cyber-attack",
-          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Vodafone hit by cyber attack",
-          "url": "https://news.sky.com/story/vodafone-hit-by-cyber-attack-as-thousands-of-customers-told-of-information-breach-13627846"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 16:43 GMT"
-    },
-    {
-      "headline": "Boxing Day Retail Footfall Declines Across UK Destinations",
-      "topic": "Economy & Finance",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Retail metrics compiled by MRI Software indicate that overall footfall across United Kingdom shopping destinations experienced a notable decrease on Boxing Day compared to the previous year ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
-            }
-          ]
-        },
-        {
-          "text": "Analysts attributed the downturn to tightened household budgets alongside adverse weather conditions that deterred consumers from visiting high streets and shopping centers ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Boxing Day sales footfall down 11% year on year",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Boxing Day shopper numbers down almost 10% in UK compared with 2025",
-          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 16:43 GMT"
-    },
-    {
-      "headline": "Two Thames Valley Police Motorcyclists Seriously Injured in M40 Collision",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Thames Valley Police confirmed that two of its motorcycle officers sustained serious injuries following a road traffic collision on the M40 motorway ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        },
-        {
-          "text": "The injured officers were subsequently transported to hospital for treatment following the incident near Oxford ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 16:43 GMT"
     }
   ]
 };
