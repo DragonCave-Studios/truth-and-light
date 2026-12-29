@@ -1,6 +1,291 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "29 Dec 2026, 18:23 GMT",
+  "updated_gmt": "29 Dec 2026, 23:59 GMT",
   "articles": [
+    {
+      "headline": "UN Security Council Condemns US Strikes on Cuba as International Criticism Mounts",
+      "topic": "Politics & Law",
+      "public_impact": 82,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United Nations Security Council held an emergency session following military airstrikes ordered by the United States against targets in Havana, with international allies and member states denouncing the action as a violation of international law ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+            }
+          ]
+        },
+        {
+          "text": "US representatives defended the military operation by comparing the security situation to regional threats, while Washington's critics argued that the administration failed to provide sufficient evidence of an imminent threat before launching the offensive ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
+            },
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Al Jazeera World — US envoy likens Cuba to Houthis at emergency UN meeting",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
+        },
+        {
+          "id": "b",
+          "label": "The Guardian UK — 'Very basic and pretty old': images of alleged Cuban drones leave experts sceptical over threat to US",
+          "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 23:59 GMT"
+    },
+    {
+      "headline": "UK Government Cites Diplomatic Risks in Response to US Military Actions",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Prime Minister leadership statements indicate that the UK administration has not reviewed supporting evidence that would substantiate the necessity of the recent American military strikes in the Caribbean ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Political analysts suggest that Downing Street has deliberately avoided issuing a direct condemnation to prevent potential economic retaliation or security complications involving the White House ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+          "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 23:59 GMT"
+    },
+    {
+      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
+      "topic": "Economy & Finance",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "High street discount chain Poundstretcher has secured temporary protection from creditors while ongoing discussions are held to identify a prospective buyer for the business ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        },
+        {
+          "text": "Industry observers report that thousands of retail positions remain vulnerable should rescue negotiations fail to yield a solvent corporate takeover within the designated grace period ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 23:59 GMT"
+    },
+    {
+      "headline": "Metropolitan Police Arrest Man Following Murder Investigation in South London",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 43-year-old male has been taken into custody by law enforcement officers following the discovery of a woman's body inside a residential property in Dulwich Village ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
+            }
+          ]
+        },
+        {
+          "text": "Local community members and associates identified the victim as the chair of a regional tennis club, prompting an ongoing forensic inquiry into the circumstances of her death ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/woman-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+            },
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Man arrested after woman found dead in Dulwich",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+          "url": "https://news.sky.com/story/man-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+          "url": "https://news.sky.com/story/man-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+        },
+        {
+          "id": "b",
+          "label": "The Guardian UK — Man arrested on suspicion of murder of London tennis club chair",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 23:59 GMT"
+    },
+    {
+      "headline": "Meteorological Office Issues Weather Warnings for Snow and Ice Across UK Regions",
+      "topic": "Health & Science",
+      "public_impact": 60,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Weather forecasters have issued yellow warnings for ice and accumulating snowfall as a drop in temperatures affects parts of Scotland and northern regions of England heading toward the New Year period ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+            }
+          ]
+        },
+        {
+          "text": "Transportation authorities advise motorists to exercise caution due to anticipated travel disruption caused by freezing conditions and winter precipitation on local road networks ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Snow and ice warnings for parts of UK as colder weather set to arrive",
+          "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Temperatures to drop as New Year approaches - with yellow snow warnings for some",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Temperatures to drop as New Year approaches - with yellow snow warnings for some",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "29 Dec 2026, 23:59 GMT"
+    },
     {
       "headline": "UK Government Stances and International Reactions Following US Airstrikes on Cuba",
       "topic": "Politics & Law",
@@ -51,61 +336,6 @@ const FALLBACK_DATA = {
           "id": "a",
           "label": "The Guardian UK — Divided and evasive: US allies' response to Cuba attack fails credibility test again",
           "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 18:23 GMT"
-    },
-    {
-      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
-      "topic": "Economy & Finance",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Poundstretcher has secured a brief period of protection from creditors while ongoing discussions are held to identify a prospective buyer for the business ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        },
-        {
-          "text": "Industry observers note that thousands of high street retail positions remain vulnerable should rescue efforts fail to materialize within the allotted timeframe ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
-          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
         }
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
@@ -1164,226 +1394,6 @@ const FALLBACK_DATA = {
           "id": "a",
           "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
           "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 21:10 GMT"
-    },
-    {
-      "headline": "UK government dismisses basis for border poll amid Irish reunification planning",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "UK officials have reiterated that there is no basis to suggest a majority in Northern Ireland wishes to leave the United Kingdom. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
-            }
-          ]
-        },
-        {
-          "text": "The statement follows remarks from senior Irish government figures indicating that preparations and planning for potential constitutional change would continue. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — ‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 21:10 GMT"
-    },
-    {
-      "headline": "Caribbean bloc offers mediation between United States and Cuba",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Caribbean Community regional bloc has offered to mediate diplomatic talks between the United States and Cuba amid rising regional tensions. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
-            }
-          ]
-        },
-        {
-          "text": "The organization stated its readiness to engage with both administrations to help prevent any potential confrontation. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Caribbean countries offer to mediate talks between Cuba and the US",
-          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — CARICOM offers to mediate between Cuba and the US amid rising tensions",
-          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Caribbean countries offer to mediate talks between Cuba and the US",
-          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 21:10 GMT"
-    },
-    {
-      "headline": "Arrests made following fatal house fire in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Lincolnshire Police have arrested three individuals in connection with a house fire in Gainsborough that resulted in the deaths of two men. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "The incident occurred on Christmas Day, prompting an ongoing police investigation into the circumstances of the blaze. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 21:10 GMT"
-    },
-    {
-      "headline": "Two police motorcycle officers seriously injured in M40 collision",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Two Thames Valley Police motorcycle officers sustained serious injuries in a collision on the M40 motorway. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        },
-        {
-          "text": "Both officers remain hospitalized receiving treatment for their injuries following the incident near Oxford. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Two police motorcyclists seriously injured in M40 crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
         }
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
