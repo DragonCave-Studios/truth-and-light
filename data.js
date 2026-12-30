@@ -1,6 +1,285 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "29 Dec 2026, 23:59 GMT",
+  "updated_gmt": "30 Dec 2026, 05:02 GMT",
   "articles": [
+    {
+      "headline": "International Condemnation Follows United States Airstrikes on Cuba",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United Security Council held an emergency session following military strikes conducted by the United States against Havana, with international representatives criticizing the action as a violation of international law ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            }
+          ]
+        },
+        {
+          "text": "Prime Minister Burnham stated that the UK government has not been provided with sufficient evidence to justify the military intervention ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "White House officials maintain that discussions are ongoing regarding the situation, while analysts express skepticism over the threat level presented by regional drone capabilities ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
+            },
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — US isolated as UN security council members condemn attack on Cuba",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — 'Very basic and pretty old': images of alleged Cuban drones leave experts sceptical over threat to US",
+          "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "b",
+          "label": "Al Jazeera World — Trump says Rubio holding daily talks with Cuba after US strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "30 Dec 2026, 05:02 GMT"
+    },
+    {
+      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
+      "topic": "Economy & Finance",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Discount chain Poundstretcher has entered a brief period of protection from creditors while ongoing discussions for a potential buyout take place ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        },
+        {
+          "text": "Industry observers note that thousands of high street retail positions remain vulnerable should the restructuring efforts fail to secure a buyer ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
+          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "30 Dec 2026, 05:02 GMT"
+    },
+    {
+      "headline": "Met Office Issues Snow and Ice Warnings Across Portions of the UK",
+      "topic": "Health & Science",
+      "public_impact": 55,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Colder weather patterns are arriving across the United Kingdom, bringing yellow warnings for ice and snow spanning parts of Scotland and northern regions of England leading into the New Year ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+            }
+          ]
+        },
+        {
+          "text": "Meteorologists indicate that low temperatures and localized heavy snow showers may cause travel disruptions for commuters and holiday travelers over the coming days ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Snow and ice warnings for parts of UK as colder weather set to arrive",
+          "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Temperatures to drop as New Year approaches - with snow warnings for some",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Temperatures to drop as New Year approaches - with snow warnings for some",
+          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "30 Dec 2026, 05:02 GMT"
+    },
+    {
+      "headline": "Police Investigate Murder Following Incident in South London Residence",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Metropolitan Police officers arrested a 43-year-old man on suspicion of murder after a woman in her sixties was discovered dead inside a residential property in Dulwich ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
+            }
+          ]
+        },
+        {
+          "text": "Local community members and representatives from the local tennis club, where the victim served as chair, have offered tributes following the incident ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/woman-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Man arrested after woman found dead in Dulwich",
+          "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+          "url": "https://news.sky.com/story/man-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
+          "url": "https://news.sky.com/story/woman-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "30 Dec 2026, 05:02 GMT"
+    },
+    {
+      "headline": "Nottingham Residents Express Frustration Over Past Council Bankruptcy Claims",
+      "topic": "Economy & Finance",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Local residents in Nottingham have voiced widespread frustration following revelations that financial projections underpinning past council budget cuts were incorrect ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
+            }
+          ]
+        },
+        {
+          "text": "Campaign groups formed after the initial 2023 notice argue that community services and local jobs lost during the austerity measures cannot be easily restored ",
+          "cites": [
+            {
+              "id": "b",
+              "type": "claim",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
+        },
+        {
+          "id": "b",
+          "label": "The Guardian UK — ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "30 Dec 2026, 05:02 GMT"
+    },
     {
       "headline": "UN Security Council Condemns US Strikes on Cuba as International Criticism Mounts",
       "topic": "Politics & Law",
@@ -106,61 +385,6 @@ const FALLBACK_DATA = {
           "id": "a",
           "label": "The Guardian UK — Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
           "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 23:59 GMT"
-    },
-    {
-      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "High street discount chain Poundstretcher has secured temporary protection from creditors while ongoing discussions are held to identify a prospective buyer for the business ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        },
-        {
-          "text": "Industry observers report that thousands of retail positions remain vulnerable should rescue negotiations fail to yield a solvent corporate takeover within the designated grace period ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
-          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
         }
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
@@ -1178,226 +1402,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "28 Dec 2026, 08:57 GMT"
-    },
-    {
-      "headline": "Radomir Saičić Claims Victory in Serbia's Presidential Election",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia's presidential election following a boycott by major opposition groups ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
-            }
-          ]
-        },
-        {
-          "text": "Preliminary figures released by the student-backed movement indicate that Saičić secured a substantial majority of the vote, avoiding the requirement for a second-round runoff ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian — Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — Serbia’s student-backed Saicic declares victory in presidential election",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian — Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 01:46 GMT"
-    },
-    {
-      "headline": "UK Government and Irish Officials Clash Over Northern Ireland Border Status",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "Northern Ireland",
-      "paragraphs": [
-        {
-          "text": "UK officials have stated there is no foundational evidence to suggest a majority in Northern Ireland wishes to depart from the United Kingdom ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
-            }
-          ]
-        },
-        {
-          "text": "Meanwhile, Irish deputy leader Simon Harris announced that the Irish government intends to accelerate administrative preparations for potential future reunification ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — ‘No basis’ to suggest majority in Northern Ireland wish to leave union",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — 'No basis' for border poll, reiterate UK officials",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 01:46 GMT"
-    },
-    {
-      "headline": "Multiple Arrests Following Fatal Christmas Day House Fire in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Lincolnshire Police have confirmed three arrests following a residential fire in Gainsborough on Christmas Day which resulted in the deaths of two men ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have taken a man and two women into custody while the joint investigation into the circumstances of the incident continues ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 01:46 GMT"
-    },
-    {
-      "headline": "Severe disruption affects rail networks across northern England and Scotland",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Rail passengers across northern England and parts of Scotland have been advised to avoid travel due to widespread network disruption and extremely high congestion on popular routes. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
-            }
-          ]
-        },
-        {
-          "text": "Transport authorities issued warnings regarding significant delays and crowded services following recent weather conditions. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Rail passengers urged to avoid travel across northern England and Scotland",
-          "url": "https://news.sky.com/story/rail-passengers-urged-to-avoid-travel-across-northern-england-and-scotland-13627770"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "27 Dec 2026, 21:10 GMT"
     }
   ]
 };
