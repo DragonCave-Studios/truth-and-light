@@ -1,6 +1,246 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "31 Dec 2026, 01:24 GMT",
+  "updated_gmt": "31 Dec 2026, 08:44 GMT",
   "articles": [
+    {
+      "headline": "Severe Weather and Cold Health Alerts Imposed Across the UK",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Weather warnings and cold health alerts have been issued across England and other parts of the UK as Storm Eric approaches with high winds and freezing temperatures. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
+            }
+          ]
+        },
+        {
+          "text": "Forecasters warn that the storm is expected to bring snow and wind speeds exceeding 80mph in certain regions on New Year's Day, prompting travel disruption concerns. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Weather warnings in force as Storm Eric heads to the UK",
+          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 08:44 GMT"
+    },
+    {
+      "headline": "New Year Honours Recognise Figures in Entertainment, Sports, and Campaigning",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The New Year Honours list has been announced, featuring recognitions for prominent cultural and sporting figures. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+            }
+          ]
+        },
+        {
+          "text": "Wallace and Gromit creator Nick Park received a knighthood, while individuals such as racing driver Lando Norris and television judge Shirley Ballas were also named on the list alongside various social media and community campaigners. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Knighthood for Wallace And Gromit creator - as Lando Norris and Shirley Ballas recognised",
+          "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 08:44 GMT"
+    },
+    {
+      "headline": "Millions of Workers to Gain Enhanced Unfair Dismissal Protections",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Nearly six million workers across Great Britain are set to receive strengthened employment rights regarding unfair dismissal. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+            }
+          ]
+        },
+        {
+          "text": "Under the implementation of the Employment Rights Act, qualifying employees will be able to claim unfair dismissal after six months of service rather than waiting the previous two-year requirement. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Millions of workers to gain stronger unfair dismissal rights from Friday",
+          "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 08:44 GMT"
+    },
+    {
+      "headline": "Police Issue Warnings Over Viral Social Media Trends on High Streets",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Police forces across multiple towns and cities have announced plans to deploy patrols in response to organized viral youth gatherings known as 'mog battles'. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
+            }
+          ]
+        },
+        {
+          "text": "The trend involves large numbers of young people congregating in urban centers to participate in appearance-based competitions promoted via social media platforms and AI-generated flyers. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Police to patrol town centres where 'mog off' social media trend planned",
+          "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+          "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 08:44 GMT"
+    },
+    {
+      "headline": "Wildcats Breed Successfully in the English Countryside After a Century",
+      "topic": "Health & Science",
+      "public_impact": 30,
+      "scope": "UK Regional",
+      "region": "South West",
+      "paragraphs": [
+        {
+          "text": "Conservation efforts have reached a milestone as wildcats have bred in the English countryside for the first time in over a century. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+            }
+          ]
+        },
+        {
+          "text": "Following a release of native animals by landowners near Bruton in Somerset, trail cameras captured evidence of kittens born in local woodlands. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian UK — Wildcats breed in English countryside for first time in more than a century",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 08:44 GMT"
+    },
     {
       "headline": "New Year Honours Recognise Wallace and Gromit Creator and Sporting Figures",
       "topic": "Politics & Law",
@@ -1118,254 +1358,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "29 Dec 2026, 02:40 GMT"
-    },
-    {
-      "headline": "Imprisoned British Couple in Iran Issue Plea for International Assistance",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A British couple detained in Iran since January 2025 has signed a public letter appealing to international bodies and governments for intervention and support ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help"
-            }
-          ]
-        },
-        {
-          "text": "The pair were previously sentenced to ten-year prison terms, prompting ongoing diplomatic concerns regarding their detention conditions ",
-          "cites": [
-            {
-              "id": "c",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC News — British couple in Iran sign letter",
-          "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera — British couple imprisoned in Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "c",
-          "label": "BBC News — Sentencing details",
-          "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 02:40 GMT"
-    },
-    {
-      "headline": "Three Arrested Following Fatal Christmas Day House Fire in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Three individuals have been arrested by police following a residential fire in Lincolnshire on Christmas Day that resulted in the deaths of two men ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the scene, and detectives have launched a formal investigation to determine the circumstances surrounding the blaze ",
-          "cites": [
-            {
-              "id": "d",
-              "type": "claim",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News — Three arrested after Christmas Day house fire",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "d",
-          "label": "Sky News — Fire investigation details",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 02:40 GMT"
-    },
-    {
-      "headline": "Murder Investigation Underway Following Christmas Day Incident in Hartlepool",
-      "topic": "Politics & Law",
-      "public_impact": 55,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "A man has appeared in court charged with the murder of a 41-year-old woman on Christmas Day in Hartlepool ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
-            }
-          ]
-        },
-        {
-          "text": "Local police and regional media confirmed that the suspect appeared before magistrates as inquiries into the incident continue ",
-          "cites": [
-            {
-              "id": "e",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC News — Man in court accused of Christmas Day murder",
-          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "e",
-          "label": "BBC England Regions — Court appearance",
-          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 02:40 GMT"
-    },
-    {
-      "headline": "US military strikes naval shipyard in Havana prompting international condemnation",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United States military launched airstrikes targeting a naval shipyard in Havana, marking a significant escalation in relations between Washington and Cuba. US President Donald Trump stated that the action was necessary to destroy offensive drone and missile programs, though the justification has been met with skepticism and international criticism ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-            }
-          ]
-        },
-        {
-          "text": "In response to the military action, Cuba severed diplomatic ties with the United States and condemned the operation as a treacherous and unjustified assault. Governments across Latin America, including Brazil, also denounced the strikes as a violation of international law, while major international airlines moved to reroute flights and avoid Cuban airspace ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
-            },
-            {
-              "id": "4",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severed-diplomatic-ties-with-us"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK 'concerned' after US military strike on Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — US 'may go all the way' says Trump as world leaders condemn strikes on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
-        },
-        {
-          "id": "4",
-          "label": "Al Jazeera World — ‘Treacherous attack’: Cuba severs diplomatic ties with US",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severed-diplomatic-ties-with-us"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 19:41 GMT"
-    },
-    {
-      "headline": "High street retailer Poundstretcher prepares to enter administration",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "British discount chain Poundstretcher is reportedly preparing to appoint administrators, placing thousands of high street retail jobs at risk. Directors of the company are expected to file a notice of intention after efforts to secure a viable financial rescue package failed ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Poundstretcher nears administration, putting thousands of jobs at risk",
-          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 19:41 GMT"
     }
   ]
 };
