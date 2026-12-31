@@ -1,6 +1,315 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "30 Dec 2026, 05:02 GMT",
+  "updated_gmt": "31 Dec 2026, 01:24 GMT",
   "articles": [
+    {
+      "headline": "New Year Honours Recognise Wallace and Gromit Creator and Sporting Figures",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The annual New Year Honours list has been announced, featuring recognitions across the arts, sport, and public advocacy sector. Among the recipients, Wallace and Gromit creator Nick Park has received a knighthood, describing the recognition as entirely unexpected ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
+            }
+          ]
+        },
+        {
+          "text": "Further honourees on the list include Paralympian Sarah Storey, Formula One driver Lando Norris, and television judge Shirley Ballas. The selection spans 1,171 recipients overall, with a particular focus on changemakers and community campaigners throughout the country ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Knighthood for Wallace And Gromit creator - as Lando Norris and Shirley Ballas recognised",
+          "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
+    {
+      "headline": "Fifteen Hospitalised Following Eighth-Floor Tower Block Fire in London",
+      "topic": "Health & Science",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "Emergency services responded to a serious residential fire located on the eighth floor of a London tower block. Firefighters equipped with escape hoods successfully guided 40 individuals away from the affected areas to safety ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
+            }
+          ]
+        },
+        {
+          "text": "A total of 15 people were subsequently transported to hospital for medical treatment following the incident. Paramedics additionally treated multiple patients on site for smoke inhalation and minor burns ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Fifteen taken to hospital after tower block fire",
+          "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Fifteen in hospital after London tower block fire",
+          "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
+    {
+      "headline": "Man Appears in Court Charged With Murder of Mother in Dulwich",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A 43-year-old man has appeared in court following the death of his mother in south London. The victim was identified as 69-year-old Melanie Carew, a local resident and chair of a community tennis club, who was discovered dead at a residential property in Dulwich Village ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
+            }
+          ]
+        },
+        {
+          "text": "Local community members and associates have shared tributes following the event, noting her longstanding contributions to local sporting activities. Police inquiries into the circumstances of the incident remain ongoing ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Man charged with murder of his mother in south-east London",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Son of tennis club chair charged with her murder",
+          "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Son charged with murder of mother after body found in south London home",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
+    {
+      "headline": "Millions of Workers to Receive Expanded Unfair Dismissal Protections",
+      "topic": "Politics & Law",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Nearly six million workers across Great Britain are set to gain enhanced statutory protections regarding unfair dismissal. The legislative change modifies eligibility requirements for employees seeking recourse ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+            }
+          ]
+        },
+        {
+          "text": "Under the updated provisions implemented via the Employment Rights Act, qualifying staff will become eligible to bring claims after six months of continuous service, replacing the previous two-year qualifying threshold ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Millions of workers to gain stronger unfair dismissal rights from Friday",
+          "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
+    {
+      "headline": "Investigation Highlights Heavy NHS Reliance on Private Ambulance Providers",
+      "topic": "Health & Science",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "An analysis of emergency response data indicates that overstretched NHS ambulance services have increasingly utilised private commercial operators to handle 999 calls over recent years ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+            }
+          ]
+        },
+        {
+          "text": "Records show that private crews responded to over two million emergency incidents across a five-year window, with annual figures rising significantly. Union representatives and health sector commentators have expressed concern over the extent of the dependency ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — NHS using private ambulance firms to respond to millions of 999 calls",
+          "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
+    {
+      "headline": "Ferry Disruptions Leave Scottish Island Facing Retail Shortages",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Scotland",
+      "paragraphs": [
+        {
+          "text": "Residents on the island of Barra have experienced persistent shortages of basic provisions including milk, bread, and fresh produce following severe weather conditions ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The shortages were compounded by prolonged ferry cancellations that left local supermarket shelves largely empty for over a week heading into the new year period ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [],
+      "claim_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Barra faces empty supermarket shelves into the new year as ferries cancelled",
+          "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 01:24 GMT"
+    },
     {
       "headline": "International Condemnation Follows United States Airstrikes on Cuba",
       "topic": "Politics & Law",
@@ -1057,351 +1366,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "28 Dec 2026, 19:41 GMT"
-    },
-    {
-      "headline": "Met Office warns of returning colder weather and wintry hazards across the UK",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Following an unusually mild period through much of December, temperatures across the United Kingdom are forecast to drop significantly. Meteorological agencies have advised that colder air currents will bring wintry conditions, including potential snow and ice hazards in various regions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-            }
-          ]
-        },
-        {
-          "text": "Authorities have also issued flood warnings across parts of the country following heavy rainfall and wind. Transport networks are monitoring conditions closely as travelers prepare for New Year celebrations ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Colder air to return to UK this week with chances for snow",
-          "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — UK weather: What's the forecast leading up to New Year's Eve?",
-          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-        },
-        {
-          "id": "3",
-          "label": "Sky News UK — Flood warnings and colder weather after wet and windy Boxing Day",
-          "url": "https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 19:41 GMT"
-    },
-    {
-      "headline": "Man appears in court charged with murder following Hartlepool incident",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "North East",
-      "paragraphs": [
-        {
-          "text": "A man has appeared before magistrates charged with the murder of a 41-year-old woman in Hartlepool on Christmas Day. Philip Quinn was remanded in custody following the initial court hearing ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
-            }
-          ]
-        },
-        {
-          "text": "Police inquiries into the incident remain ongoing as detectives gather evidence and appeal for information from witnesses in the local area ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man in court accused of Christmas Day murder",
-          "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Man in court charged with murder of partner's friend on Christmas Day",
-          "url": "https://news.sky.com/story/man-charged-with-murder-of-woman-on-christmas-day-13627800"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 19:41 GMT"
-    },
-    {
-      "headline": "United States Conducts Military Strikes Against Facilities in Cuba",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "United States military forces have executed precision strikes targeting a military facility and naval shipyard in the Cuban capital of Havana ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-            }
-          ]
-        },
-        {
-          "text": "US leadership stated that the operation successfully neutralized offensive capabilities in the region and warned against any prospective retaliation ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-            }
-          ]
-        },
-        {
-          "text": "Legislative figures and international commentators voiced concern regarding the escalation and the absence of formal authorization ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian — Trump says US launched 'precision strike' against Cuba",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera — Trump says US launched strike against Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian — Congressional warnings on Cuba strikes",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 08:57 GMT"
-    },
-    {
-      "headline": "Trades Union Congress Warns Government Over Public Sector Pay",
-      "topic": "Economy & Finance",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The Trades Union Congress has cautioned that the government cannot resolve prevailing economic difficulties by imposing real-terms pay reductions on working citizens ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
-            }
-          ]
-        },
-        {
-          "text": "Union representatives emphasized that ongoing wage stagnation following the financial crisis has left average annual compensation lagging behind historical growth trajectories ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Public sector workers can't afford pay cuts",
-          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — TUC warns against real-terms pay cuts",
-          "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 08:57 GMT"
-    },
-    {
-      "headline": "Three Arrests Made Following Fatal Christmas Day House Fire in Lincolnshire",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Police in Lincolnshire have arrested three individuals, comprising one man and two women, in connection with an incident in Gainsborough ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "The arrests follow a residential fire on Christmas Day that resulted in the fatalities of two men ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-            }
-          ]
-        },
-        {
-          "text": "Law enforcement investigations remain active as officers examine the circumstances surrounding the blaze ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Tributes to men killed in Christmas Day house fire",
-          "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Three arrested after Christmas Day house fire killed two men",
-          "url": "https://news.sky.com/story/three-arrested-after-christmas-day-house-fire-killed-two-men-13627853"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 08:57 GMT"
-    },
-    {
-      "headline": "Two Police Motorcyclists Hospitalized Following M40 Collision",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "South East",
-      "paragraphs": [
-        {
-          "text": "Two Thames Valley Police motorcycle officers sustained serious injuries in a collision on the M40 motorway near Oxford ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services attended the scene, and both officers were transferred to a hospital for treatment of severe injuries ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Two police motorcyclists seriously injured in M40 crash",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Two police officers seriously injured in double motorcycle crash",
-          "url": "https://news.sky.com/story/two-police-officers-seriously-injured-in-double-motorcycle-crash-13627857"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "28 Dec 2026, 08:57 GMT"
     }
   ]
 };
