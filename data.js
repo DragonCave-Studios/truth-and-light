@@ -1,6 +1,297 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "31 Dec 2026, 08:44 GMT",
+  "updated_gmt": "31 Dec 2026, 22:23 GMT",
   "articles": [
+    {
+      "headline": "Death of Mary Bell, convicted of child manslaughter in 1968",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Mary Bell, who was convicted of the manslaughter of two young boys in Newcastle upon Tyne in December 1968, has died. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/child-killer-mary-bell-dies-13628851"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+            }
+          ]
+        },
+        {
+          "text": "Bell was eleven years old at the time of the killings of Martin Brown and Brian Howe. Following her release from custody, she lived under anonymity provisions granted by the courts. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Child killer Mary Bell has died",
+          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Child killer Mary Bell dies",
+          "url": "https://news.sky.com/story/child-killer-mary-bell-dies-13628851"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Mary Bell, who killed two boys in 1968 when she was 11, dies",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 22:23 GMT"
+    },
+    {
+      "headline": "Severe weather alerts issued as Storm Eric approaches",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Meteorological authorities have issued warnings for snow, ice, and high winds across portions of the United Kingdom as Storm Eric arrives. Temperatures are anticipated to decline significantly, reaching lows of minus eight degrees Celsius in certain areas. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+            }
+          ]
+        },
+        {
+          "text": "Transport disruptions are expected as the system brings gale-force winds exceeding eighty miles per hour alongside wintry precipitation. Authorities advise the public to monitor local forecasts before traveling. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Storm Eric to bring snow and strong winds",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Warnings for snow, ice and wind as temperatures to drop",
+          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 22:23 GMT"
+    },
+    {
+      "headline": "Household energy bills projected to rise as winter support payments end",
+      "topic": "Economy & Finance",
+      "public_impact": 85,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Millions of households across Great Britain face increased energy costs following a hike in the price cap, which coincides with the expiration of government support payments. Energy consultancy forecasts indicate that bills will remain elevated after the adjustment. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+            }
+          ]
+        },
+        {
+          "text": "Consumer advocates have urged utility customers to submit meter readings promptly to avoid estimated billing discrepancies ahead of the new tariff rates. Government officials have stated intentions to review market structures to address high consumer costs. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/five-minute-task-to-do-before-2027-to-save-money-on-energy-bills-13628840"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Household energy bills forecast to fall in spring",
+          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Millions of households face intolerable rise in energy bills",
+          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Five-minute task to save on energy bills",
+          "url": "https://news.sky.com/story/five-minute-task-to-do-before-2027-to-save-money-on-energy-bills-13628840"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 22:23 GMT"
+    },
+    {
+      "headline": "US state inquiry alleges Jeffrey Epstein trafficked British woman to New Mexico",
+      "topic": "Politics & Law",
+      "public_impact": 45,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A legislative commission in New Mexico has released findings alleging that Jeffrey Epstein trafficked a woman from Britain to his ranch in the state. The inquiry constitutes the first state-level legislative investigation concerning the late financier's operations. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
+            }
+          ]
+        },
+        {
+          "text": "The investigative report includes testimony referencing former associates and historical visits to the estate. Law enforcement bodies faced criticism within the document regarding past handling of related allegations. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — UK woman trafficked to Epstein ranch",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Epstein trafficked woman from Britain to New Mexico",
+          "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Epstein allegedly trafficked woman from UK",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 22:23 GMT"
+    },
+    {
+      "headline": "Fatal collision between car and bus results in teenage fatality and multiple injuries",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "A seventeen-year-old driver has died following a collision involving a car and a bus. Emergency services responded to the scene, where multiple other individuals sustained serious injuries. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
+            }
+          ]
+        },
+        {
+          "text": "A total of eight people were transported to hospital for medical treatment following the incident. Police investigations into the circumstances of the crash remain ongoing. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Teen dead and eight hurt after car crashes with bus",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Teenage driver dead and eight people in hospital after crash",
+          "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "31 Dec 2026, 22:23 GMT"
+    },
     {
       "headline": "Severe Weather and Cold Health Alerts Imposed Across the UK",
       "topic": "Transport & Infrastructure",
@@ -1058,306 +1349,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "29 Dec 2026, 23:59 GMT"
-    },
-    {
-      "headline": "UK Government Stances and International Reactions Following US Airstrikes on Cuba",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister Burnham stated that the UK administration has not been presented with sufficient evidence to justify recent US military actions targeting Cuba ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "text": "While international bodies and several foreign governments have issued explicit condemnations of the strikes, UK leadership has maintained a cautious diplomatic posture regarding the legality of the intervention ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — UK PM 'can't support' but avoids condemning US attack on Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Divided and evasive: US allies' response to Cuba attack fails credibility test again",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 18:23 GMT"
-    },
-    {
-      "headline": "Metropolitan Police Investigate Sexual Assaults in Canary Wharf",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Law enforcement authorities are actively seeking to identify four potential victims following incidents reported in Canary Wharf on December 1 ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "A male suspect has been arrested in connection with the investigation and is currently released on police bail while inquiries continue ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Appeal for women sexually assaulted in Canary Wharf",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "BBC England Regions — Appeal for women sexually assaulted in Canary Wharf",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Appeal for women sexually assaulted in Canary Wharf",
-          "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 18:23 GMT"
-    },
-    {
-      "headline": "Courts Sentence Co-op Ram-Raid Gang Responsible for Multi-Store Thefts",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "A criminal gang involved in a series of coordinated ram-raids targeting retail stores has received custodial sentences following a court hearing ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Proceedings established that the network managed to steal upwards of £50,000 in cash and merchandise during attacks conducted between January and March ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Co-op ram-raid gang sentenced for shop attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "BBC England Regions — Co-op ram-raid gang sentenced for shop attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — Co-op ram-raid gang sentenced for shop attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 18:23 GMT"
-    },
-    {
-      "headline": "United States Launches Military Strikes Against Cuba Amid Global Condemnation",
-      "topic": "Politics & Law",
-      "public_impact": 88,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United States military carried out a series of airstrikes targeting a naval shipyard and military facilities in Havana, marking a major escalation in regional tensions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
-            }
-          ]
-        },
-        {
-          "text": "US President Donald Trump defended the action by citing an offensive drone and missile program that he argued posed a maritime and aerial threat to American security ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
-            }
-          ]
-        },
-        {
-          "text": "In response, Cuban officials and international leaders strongly denounced the operation as a violation of international law, prompting Havana to sever diplomatic ties and vow resistance ",
-          "cites": [
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
-            },
-            {
-              "id": "4",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian — From blockade to bombing",
-          "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — Why has the US attacked Cuba?",
-          "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
-        },
-        {
-          "id": "3",
-          "label": "Al Jazeera — US strikes Cuba live",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
-        },
-        {
-          "id": "4",
-          "label": "The Guardian — Brazil and Latin America denounce attack",
-          "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian — Trump justification analysis",
-          "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 02:40 GMT"
-    },
-    {
-      "headline": "Thousands of High Street Jobs Threatened as Poundstretcher Nears Administration",
-      "topic": "Economy & Finance",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The British discount retail chain Poundstretcher is reportedly preparing to appoint administrators, putting more than 3,000 jobs at risk across its high street stores ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-            }
-          ]
-        },
-        {
-          "text": "Directors are expected to file a formal notice of intention following the failure of efforts to secure a viable rescue offer for the company ",
-          "cites": [
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News — Thousands of high street jobs at risk",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — Poundstretcher nears administration",
-          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "b",
-          "label": "The Guardian — Poundstretcher administration filing",
-          "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 02:40 GMT"
     }
   ]
 };
