@@ -1,6 +1,271 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "01 Jan 2027, 03:22 GMT",
+  "updated_gmt": "01 Jan 2027, 11:56 GMT",
   "articles": [
+    {
+      "headline": "UK Enforces Generational Ban on Tobacco Sales",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A new legislative measure has taken effect across the United Kingdom, prohibiting the legal sale of tobacco products to anyone born on or after January 1, 2009. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+            },
+            {
+              "id": "4",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+            }
+          ]
+        },
+        {
+          "text": "The policy is intended by government officials to progressively eliminate tobacco availability for younger demographics over time. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Lifelong smoking ban for under-18s starts in UK",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Millions of Britons banned from ever buying tobacco from today",
+          "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+          "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+        },
+        {
+          "id": "4",
+          "label": "Al Jazeera World — Groundbreaking law to create 'smoke-free' generation in the UK comes into force",
+          "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 11:56 GMT"
+    },
+    {
+      "headline": "Energy Price Cap Increases Across the United Kingdom",
+      "topic": "Economy & Finance",
+      "public_impact": 90,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Household energy bills have increased for millions of consumers as the official price cap rose by 26 percent. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "The adjustment coincides with colder seasonal temperatures and ongoing winter weather conditions affecting parts of the country. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Energy price cap jumps 26% - and may not fall for some time yet",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 11:56 GMT"
+    },
+    {
+      "headline": "Storm Eric Brings Snow and Ice Warnings to Regions",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Storm Eric has brought wintry weather conditions, including snow and ice, to portions of England and Wales. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        },
+        {
+          "text": "Meteorological authorities issued yellow weather warnings across multiple regions as transport networks faced potential disruptions. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Storm Eric brings snow and strong wind warnings for parts of UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Storm Eric ushers in UK new year with snow, ice and wind warnings",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 11:56 GMT"
+    },
+    {
+      "headline": "Police Investigate Triple Stabbing Incident in Slough",
+      "topic": "Politics & Law",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Law enforcement officials arrested two individuals following a fatal triple stabbing incident in Slough. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+            }
+          ]
+        },
+        {
+          "text": "Police reported that one man died from his injuries, while another man remains hospitalized in serious condition and a woman sustained arm injuries. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two arrested after man dies in Slough triple stabbing",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 11:56 GMT"
+    },
+    {
+      "headline": "Court Hearing Scheduled for Prison Officer Attack Charge at HMP Full Sutton",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Michael Adebolajo appeared in court to face charges of attacking a prison officer at HMP Full Sutton near York. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057"
+            }
+          ]
+        },
+        {
+          "text": "The legal proceedings are underway at a maximum security facility following the alleged incident involving prison staff. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Lee Rigby killer accused of prison officer attack",
+          "url": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Lee Rigby killer in court over alleged attack on prison officer",
+          "url": "https://news.sky.com/story/lee-rigby-killer-michael-adebolajo-in-court-over-alleged-attack-on-prison-officer-13629057"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 11:56 GMT"
+    },
     {
       "headline": "Energy Price Cap Rises Across Great Britain",
       "topic": "Economy & Finance",
@@ -1056,280 +1321,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "Ferry Disruptions Leave Scottish Island Facing Retail Shortages",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Scotland",
-      "paragraphs": [
-        {
-          "text": "Residents on the island of Barra have experienced persistent shortages of basic provisions including milk, bread, and fresh produce following severe weather conditions ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "The shortages were compounded by prolonged ferry cancellations that left local supermarket shelves largely empty for over a week heading into the new year period ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Barra faces empty supermarket shelves into the new year as ferries cancelled",
-          "url": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "International Condemnation Follows United States Airstrikes on Cuba",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Security Council held an emergency session following military strikes conducted by the United States against Havana, with international representatives criticizing the action as a violation of international law ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-            }
-          ]
-        },
-        {
-          "text": "Prime Minister Burnham stated that the UK government has not been provided with sufficient evidence to justify the military intervention ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "White House officials maintain that discussions are ongoing regarding the situation, while analysts express skepticism over the threat level presented by regional drone capabilities ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
-            },
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian — US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian — 'Very basic and pretty old': images of alleged Cuban drones leave experts sceptical over threat to US",
-          "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "b",
-          "label": "Al Jazeera World — Trump says Rubio holding daily talks with Cuba after US strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "30 Dec 2026, 05:02 GMT"
-    },
-    {
-      "headline": "Discount Retailer Poundstretcher Faces Imminent Administration Risk",
-      "topic": "Economy & Finance",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Discount chain Poundstretcher has entered a brief period of protection from creditors while ongoing discussions for a potential buyout take place ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        },
-        {
-          "text": "Industry observers note that thousands of high street retail positions remain vulnerable should the restructuring efforts fail to secure a buyer ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Discount retailer Poundstretcher on brink of administration",
-          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Thousands of high street jobs at risk as Poundstretcher nears collapse",
-          "url": "https://news.sky.com/story/thousands-of-high-street-jobs-at-risk-as-poundstretcher-nears-collapse-13628056"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "30 Dec 2026, 05:02 GMT"
-    },
-    {
-      "headline": "Met Office Issues Snow and Ice Warnings Across Portions of the UK",
-      "topic": "Health & Science",
-      "public_impact": 55,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Colder weather patterns are arriving across the United Kingdom, bringing yellow warnings for ice and snow spanning parts of Scotland and northern regions of England leading into the New Year ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-            }
-          ]
-        },
-        {
-          "text": "Meteorologists indicate that low temperatures and localized heavy snow showers may cause travel disruptions for commuters and holiday travelers over the coming days ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Snow and ice warnings for parts of UK as colder weather set to arrive",
-          "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Temperatures to drop as New Year approaches - with snow warnings for some",
-          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Temperatures to drop as New Year approaches - with snow warnings for some",
-          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "30 Dec 2026, 05:02 GMT"
-    },
-    {
-      "headline": "Police Investigate Murder Following Incident in South London Residence",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Metropolitan Police officers arrested a 43-year-old man on suspicion of murder after a woman in her sixties was discovered dead inside a residential property in Dulwich ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
-            }
-          ]
-        },
-        {
-          "text": "Local community members and representatives from the local tennis club, where the victim served as chair, have offered tributes following the incident ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/woman-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Man arrested after woman found dead in Dulwich",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-          "url": "https://news.sky.com/story/man-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-          "url": "https://news.sky.com/story/woman-found-dead-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "30 Dec 2026, 05:02 GMT"
     }
   ]
 };
