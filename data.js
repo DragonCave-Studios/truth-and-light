@@ -1,6 +1,262 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "01 Jan 2027, 11:56 GMT",
+  "updated_gmt": "01 Jan 2027, 19:16 GMT",
   "articles": [
+    {
+      "headline": "Energy Price Cap Rises Significantly Across the UK",
+      "topic": "Economy & Finance",
+      "public_impact": 88,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Household gas and electricity costs have increased following a 26 percent jump in the energy price cap, coinciding with colder winter weather conditions. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "Approximately 20 million homes are designated to receive a £100 payment to offset the heightened expenses. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Analysts suggest that utility rates may remain elevated for an extended period. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Energy price cap jumps 26% - and may not fall for some time yet",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Sky News UK — Energy price cap jumps 26% - and may not fall for some time yet",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 19:16 GMT"
+    },
+    {
+      "headline": "New Legislation Introduces Lifelong Smoking Ban for Younger Generations",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "A phased smoking prohibition has taken effect, legally barring individuals turning 18 from purchasing cigarettes or tobacco products. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The statutory measure forms part of broader governmental strategies to establish a smoke-free demographic over time. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Lifelong smoking ban for under-18s starts in UK",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 19:16 GMT"
+    },
+    {
+      "headline": "Storm Eric Causes Severe Travel Disruption and Weather Warnings",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 82,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Adverse weather brought by Storm Eric has resulted in ice and wind warnings across multiple regions, impacting transport networks. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "Heavy snowfall in southern Wales and central England left several motorists stranded on roadways. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        },
+        {
+          "text": "Public events, including a scheduled New Year's Day horse racing fixture at Cheltenham, were cancelled due to the hazardous conditions. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian UK — Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Energy price cap jumps 26% - and may not fall for some time yet",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 19:16 GMT"
+    },
+    {
+      "headline": "Police Launch Murder Investigation Following Fatality in Leeds",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Law enforcement agencies have initiated a murder investigation after a 20-year-old man was found fatally injured near Roundhay Park in Leeds during the early hours of New Year's Day. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        },
+        {
+          "text": "Police confirmed that five arrests have been made in connection with the incident as inquiries continue. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Five arrests after man fatally injured near park",
+          "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Murder investigation after man dies in Leeds",
+          "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 19:16 GMT"
+    },
+    {
+      "headline": "Two Arrested Following Fatal Stabbing Incident in Slough",
+      "topic": "Politics & Law",
+      "public_impact": 68,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Two individuals have been arrested following a triple stabbing in Slough that resulted in one man's death. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services transferred another male victim to hospital in a serious condition, while a woman sustained arm injuries during the altercation. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two arrested after man dies in Slough triple stabbing",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 19:16 GMT"
+    },
     {
       "headline": "UK Enforces Generational Ban on Tobacco Sales",
       "topic": "Politics & Law",
@@ -1051,276 +1307,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "31 Dec 2026, 08:44 GMT"
-    },
-    {
-      "headline": "New Year Honours Recognise Wallace and Gromit Creator and Sporting Figures",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The annual New Year Honours list has been announced, featuring recognitions across the arts, sport, and public advocacy sector. Among the recipients, Wallace and Gromit creator Nick Park has received a knighthood, describing the recognition as entirely unexpected ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
-            }
-          ]
-        },
-        {
-          "text": "Further honourees on the list include Paralympian Sarah Storey, Formula One driver Lando Norris, and television judge Shirley Ballas. The selection spans 1,171 recipients overall, with a particular focus on changemakers and community campaigners throughout the country ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
-          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Knighthood for Wallace And Gromit creator - as Lando Norris and Shirley Ballas recognised",
-          "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "Fifteen Hospitalised Following Eighth-Floor Tower Block Fire in London",
-      "topic": "Health & Science",
-      "public_impact": 70,
-      "scope": "UK National",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "Emergency services responded to a serious residential fire located on the eighth floor of a London tower block. Firefighters equipped with escape hoods successfully guided 40 individuals away from the affected areas to safety ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
-            }
-          ]
-        },
-        {
-          "text": "A total of 15 people were subsequently transported to hospital for medical treatment following the incident. Paramedics additionally treated multiple patients on site for smoke inhalation and minor burns ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Fifteen taken to hospital after tower block fire",
-          "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Fifteen in hospital after London tower block fire",
-          "url": "https://news.sky.com/story/fifteen-people-taken-to-hospital-after-second-fire-at-london-tower-block-13628680"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "Man Appears in Court Charged With Murder of Mother in Dulwich",
-      "topic": "Politics & Law",
-      "public_impact": 60,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 43-year-old man has appeared in court following the death of his mother in south London. The victim was identified as 69-year-old Melanie Carew, a local resident and chair of a community tennis club, who was discovered dead at a residential property in Dulwich Village ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
-            }
-          ]
-        },
-        {
-          "text": "Local community members and associates have shared tributes following the event, noting her longstanding contributions to local sporting activities. Police inquiries into the circumstances of the incident remain ongoing ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Man charged with murder of his mother in south-east London",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Son of tennis club chair charged with her murder",
-          "url": "https://news.sky.com/story/man-charged-with-murder-of-tennis-club-chair-13628594"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Son charged with murder of mother after body found in south London home",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/30/man-charged-murder-of-mother-body-found-south-london-home"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "Millions of Workers to Receive Expanded Unfair Dismissal Protections",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Nearly six million workers across Great Britain are set to gain enhanced statutory protections regarding unfair dismissal. The legislative change modifies eligibility requirements for employees seeking recourse ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-            }
-          ]
-        },
-        {
-          "text": "Under the updated provisions implemented via the Employment Rights Act, qualifying staff will become eligible to bring claims after six months of continuous service, replacing the previous two-year qualifying threshold ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — Millions of workers to gain stronger unfair dismissal rights from Friday",
-          "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
-    },
-    {
-      "headline": "Investigation Highlights Heavy NHS Reliance on Private Ambulance Providers",
-      "topic": "Health & Science",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "An analysis of emergency response data indicates that overstretched NHS ambulance services have increasingly utilised private commercial operators to handle 999 calls over recent years ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
-            }
-          ]
-        },
-        {
-          "text": "Records show that private crews responded to over two million emergency incidents across a five-year window, with annual figures rising significantly. Union representatives and health sector commentators have expressed concern over the extent of the dependency ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — NHS using private ambulance firms to respond to millions of 999 calls",
-          "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 01:24 GMT"
     }
   ]
 };
