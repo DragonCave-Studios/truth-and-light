@@ -1,6 +1,261 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "31 Dec 2026, 22:23 GMT",
+  "updated_gmt": "01 Jan 2027, 03:22 GMT",
   "articles": [
+    {
+      "headline": "Energy Price Cap Rises Across Great Britain",
+      "topic": "Economy & Finance",
+      "public_impact": 90,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Household energy bills for millions of consumers have increased following the implementation of a new energy price cap. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "The adjustment represents a substantial upward shift in standard gas and electricity costs, though authorities have issued one-off financial relief payments to assist vulnerable households. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Energy bills rise for millions as new price cap kicks in",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Energy price cap jumps 26%",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+        },
+        {
+          "id": "3",
+          "label": "The Guardian UK — Millions of households in Great Britain face rise in energy bills",
+          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 03:22 GMT"
+    },
+    {
+      "headline": "Lifelong Tobacco Sales Prohibition Takes Effect in the UK",
+      "topic": "Politics & Law",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Legislation aimed at creating a smoke-free generation has come into force, prohibiting the legal sale of tobacco products to individuals born on or after a specified date. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
+            }
+          ]
+        },
+        {
+          "text": "Under the new rules, anyone turning eighteen years of age from the implementation date forward will permanently be barred from purchasing conventional cigarettes legally. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Lifelong smoking ban for under-18s starts in UK",
+          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Millions of Britons banned from ever buying tobacco from today",
+          "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 03:22 GMT"
+    },
+    {
+      "headline": "Severe Weather Warnings Issued as Storm Conditions Approach",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 80,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Meteorological authorities have placed various regions under warnings for snow, ice, and high-velocity winds as inclement weather systems arrive. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+            }
+          ]
+        },
+        {
+          "text": "Transport networks and local infrastructure face potential disruptions due to low temperatures and strong gusts across parts of the country. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Storm warnings issued for parts of UK",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Warnings for snow, ice and wind as temperatures drop",
+          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 03:22 GMT"
+    },
+    {
+      "headline": "Death Reported of Notorious Historical Figure Mary Bell",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Mary Bell, convicted in 1968 for the manslaughter of two young children in Newcastle upon Tyne, has died at the age of sixty-nine. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+            }
+          ]
+        },
+        {
+          "text": "Her case remains a significant point of reference in British legal history regarding juvenile offenders and subsequent protective anonymity measures. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Child killer Mary Bell has died",
+          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian UK — Mary Bell dies",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 03:22 GMT"
+    },
+    {
+      "headline": "Fatal Vehicle Collision Involves Car and Bus in Dudley",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "A seventeen-year-old motorist has died and multiple individuals have sustained serious injuries following a collision between a car and a bus. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services responded to the scene to transport several injured passengers and another teenager to hospital for urgent medical care. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Teen dead and eight hurt after car crashes with bus",
+          "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Teenage driver dead and eight people in hospital after car and bus crash",
+          "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "01 Jan 2027, 03:22 GMT"
+    },
     {
       "headline": "Death of Mary Bell, convicted of child manslaughter in 1968",
       "topic": "Politics & Law",
@@ -1075,280 +1330,6 @@ const FALLBACK_DATA = {
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "30 Dec 2026, 05:02 GMT"
-    },
-    {
-      "headline": "Nottingham Residents Express Frustration Over Past Council Bankruptcy Claims",
-      "topic": "Economy & Finance",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "Local residents in Nottingham have voiced widespread frustration following revelations that financial projections underpinning past council budget cuts were incorrect ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
-            }
-          ]
-        },
-        {
-          "text": "Campaign groups formed after the initial 2023 notice argue that community services and local jobs lost during the austerity measures cannot be easily restored ",
-          "cites": [
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
-        },
-        {
-          "id": "b",
-          "label": "The Guardian UK — ‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "30 Dec 2026, 05:02 GMT"
-    },
-    {
-      "headline": "UN Security Council Condemns US Strikes on Cuba as International Criticism Mounts",
-      "topic": "Politics & Law",
-      "public_impact": 82,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The United Nations Security Council held an emergency session following military airstrikes ordered by the United States against targets in Havana, with international allies and member states denouncing the action as a violation of international law ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-            }
-          ]
-        },
-        {
-          "text": "US representatives defended the military operation by comparing the security situation to regional threats, while Washington's critics argued that the administration failed to provide sufficient evidence of an imminent threat before launching the offensive ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
-            },
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "The Guardian UK — US isolated as UN security council members condemn attack on Cuba",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-        },
-        {
-          "id": "2",
-          "label": "Al Jazeera World — UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Al Jazeera World — US envoy likens Cuba to Houthis at emergency UN meeting",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
-        },
-        {
-          "id": "b",
-          "label": "The Guardian UK — 'Very basic and pretty old': images of alleged Cuban drones leave experts sceptical over threat to US",
-          "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 23:59 GMT"
-    },
-    {
-      "headline": "UK Government Cites Diplomatic Risks in Response to US Military Actions",
-      "topic": "Politics & Law",
-      "public_impact": 65,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Prime Minister leadership statements indicate that the UK administration has not reviewed supporting evidence that would substantiate the necessity of the recent American military strikes in the Caribbean ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        },
-        {
-          "text": "Political analysts suggest that Downing Street has deliberately avoided issuing a direct condemnation to prevent potential economic retaliation or security complications involving the White House ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 23:59 GMT"
-    },
-    {
-      "headline": "Metropolitan Police Arrest Man Following Murder Investigation in South London",
-      "topic": "Politics & Law",
-      "public_impact": 50,
-      "scope": "UK Regional",
-      "region": "London",
-      "paragraphs": [
-        {
-          "text": "A 43-year-old male has been taken into custody by law enforcement officers following the discovery of a woman's body inside a residential property in Dulwich Village ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/man-arrested-over-murder-of-woman-in-south-londons-dulwich-13628269"
-            }
-          ]
-        },
-        {
-          "text": "Local community members and associates identified the victim as the chair of a regional tennis club, prompting an ongoing forensic inquiry into the circumstances of her death ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/woman-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-            },
-            {
-              "id": "b",
-              "type": "claim",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Man arrested after woman found dead in Dulwich",
-          "url": "https://www.bbc.co.uk/news/articles/c6ewwkd04rq4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-          "url": "https://news.sky.com/story/man-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Woman found dead at home was 'lovely' and 'cheerful' tennis club chair",
-          "url": "https://news.sky.com/story/man-found-at-home-was-lovely-and-cheerful-tennis-club-chair-13628269"
-        },
-        {
-          "id": "b",
-          "label": "The Guardian UK — Man arrested on suspicion of murder of London tennis club chair",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/29/man-arrested-on-suspicion-of-of-london-tennis-club-chair"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 23:59 GMT"
-    },
-    {
-      "headline": "Meteorological Office Issues Weather Warnings for Snow and Ice Across UK Regions",
-      "topic": "Health & Science",
-      "public_impact": 60,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Weather forecasters have issued yellow warnings for ice and accumulating snowfall as a drop in temperatures affects parts of Scotland and northern regions of England heading toward the New Year period ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-            }
-          ]
-        },
-        {
-          "text": "Transportation authorities advise motorists to exercise caution due to anticipated travel disruption caused by freezing conditions and winter precipitation on local road networks ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Snow and ice warnings for parts of UK as colder weather set to arrive",
-          "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Temperatures to drop as New Year approaches - with yellow snow warnings for some",
-          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Temperatures to drop as New Year approaches - with yellow snow warnings for some",
-          "url": "https://news.sky.com/story/uk-weather-whats-the-forecast-leading-up-to-new-years-eve-13628041"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "29 Dec 2026, 23:59 GMT"
     }
   ]
 };
