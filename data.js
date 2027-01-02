@@ -1,6 +1,324 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "01 Jan 2027, 19:16 GMT",
+  "updated_gmt": "02 Jan 2027, 00:58 GMT",
   "articles": [
+    {
+      "headline": "US and Israeli Airstrikes Target Iran Amid Regional Escalation",
+      "topic": "Politics & Law",
+      "public_impact": 88,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "The United States and Israel launched joint military airstrikes targeting Iran, prompting retaliatory missile responses and explosions across multiple cities including Tehran, Tel Aviv, and Jerusalem. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+            }
+          ]
+        },
+        {
+          "text": "US President Donald Trump stated that the military action followed increasingly aggressive conduct by Iranian authorities, while domestic and international figures debated the future trajectory of the conflict. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — Middle East crisis live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — US and Israel launch joint attack on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "The Guardian — Middle East crisis live",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
+    {
+      "headline": "UK Energy Price Cap Increases by 26 Percent",
+      "topic": "Economy & Finance",
+      "public_impact": 92,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Household energy bills for millions of consumers have increased following a 26% rise in the official energy price cap, coinciding with the arrival of cold winter weather and Storm Eric. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "Financial analysts suggest that prices may remain elevated for a prolonged period, though the government has indicated that approximately 20 million households will receive financial support through targeted payments. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Energy bills rise for millions",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Energy price cap jumps 26%",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC UK News — Energy bills rise for millions",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
+    {
+      "headline": "Storm Eric Disrups Travel Across Parts of the United Kingdom",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Adverse weather conditions brought by Storm Eric have resulted in snow, ice, and wind warnings across large areas of England and Wales. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        },
+        {
+          "text": "The severe weather led to stranded motorists on regional roads and the cancellation of the New Year's Day horse racing fixture at Cheltenham despite high ticket sales. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Storm Eric brings snow and ice",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "The Guardian — Icy weather warnings in place across UK",
+          "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
+    {
+      "headline": "English Channel Migrant Crossings Fall to Lowest Level in Six Years",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Home Office figures indicate that the number of migrants arriving in the UK via small boat crossings across the English Channel dropped to its lowest annual total in six years over the course of 2026. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026"
+            }
+          ]
+        },
+        {
+          "text": "Data analysts attribute the reduction to changing tactics by smuggling networks alongside enforcement measures, though overall arrival figures remain a central focus of national policy debates. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-13629070"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Number of migrants arriving in UK lowest in six years",
+          "url": "https://news.sky.com/story/number-of-migrants-arriving-in-uk-after-crossing-english-channel-lowest-in-six-years-13629070"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera World — UK migrant crossings fall",
+          "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-13629070"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "Al Jazeera World — UK migrant crossings fall",
+          "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-13629070"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
+    {
+      "headline": "Police Launch Murder Investigation After Fatal Incident in Leeds",
+      "topic": "Politics & Law",
+      "public_impact": 70,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "West Yorkshire Police have initiated a murder investigation following the death of a young man near Roundhay Park in Leeds in the early hours of New Year's Day. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        },
+        {
+          "text": "Authorities confirmed that five individuals have been arrested in connection with the fatality as inquiries continue into the circumstances surrounding the incident. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Five arrests after man fatally injured near park",
+          "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — Murder investigation after man dies in Leeds",
+          "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
+    {
+      "headline": "Two Arrested Following Fatal Triple Stabbing in Slough",
+      "topic": "Politics & Law",
+      "public_impact": 68,
+      "scope": "UK Regional",
+      "region": "South East",
+      "paragraphs": [
+        {
+          "text": "Police have arrested two people after a triple stabbing in Slough resulted in the death of one man and left another hospitalized in serious condition. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "A woman also sustained arm injuries during the altercation, according to local law enforcement officers leading the ongoing inquiry. ",
+          "cites": [
+            {
+              "id": "a",
+              "type": "claim",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Two arrested after man dies in Slough triple stabbing",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [
+        {
+          "id": "a",
+          "label": "BBC England Regions — Two arrested after man dies in Slough triple stabbing",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 00:58 GMT"
+    },
     {
       "headline": "Energy Price Cap Rises Significantly Across the UK",
       "topic": "Economy & Finance",
@@ -1013,300 +1331,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "31 Dec 2026, 22:23 GMT"
-    },
-    {
-      "headline": "Fatal collision between car and bus results in teenage fatality and multiple injuries",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "A seventeen-year-old driver has died following a collision involving a car and a bus. Emergency services responded to the scene, where multiple other individuals sustained serious injuries. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
-            }
-          ]
-        },
-        {
-          "text": "A total of eight people were transported to hospital for medical treatment following the incident. Police investigations into the circumstances of the crash remain ongoing. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Teen dead and eight hurt after car crashes with bus",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Teenage driver dead and eight people in hospital after crash",
-          "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 22:23 GMT"
-    },
-    {
-      "headline": "Severe Weather and Cold Health Alerts Imposed Across the UK",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Weather warnings and cold health alerts have been issued across England and other parts of the UK as Storm Eric approaches with high winds and freezing temperatures. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
-            }
-          ]
-        },
-        {
-          "text": "Forecasters warn that the storm is expected to bring snow and wind speeds exceeding 80mph in certain regions on New Year's Day, prompting travel disruption concerns. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Weather warnings in force as Storm Eric heads to the UK",
-          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 08:44 GMT"
-    },
-    {
-      "headline": "New Year Honours Recognise Figures in Entertainment, Sports, and Campaigning",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "The New Year Honours list has been announced, featuring recognitions for prominent cultural and sporting figures. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-            }
-          ]
-        },
-        {
-          "text": "Wallace and Gromit creator Nick Park received a knighthood, while individuals such as racing driver Lando Norris and television judge Shirley Ballas were also named on the list alongside various social media and community campaigners. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Knighthood for Wallace And Gromit creator - as Lando Norris and Shirley Ballas recognised",
-          "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 08:44 GMT"
-    },
-    {
-      "headline": "Millions of Workers to Gain Enhanced Unfair Dismissal Protections",
-      "topic": "Politics & Law",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Nearly six million workers across Great Britain are set to receive strengthened employment rights regarding unfair dismissal. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-            }
-          ]
-        },
-        {
-          "text": "Under the implementation of the Employment Rights Act, qualifying employees will be able to claim unfair dismissal after six months of service rather than waiting the previous two-year requirement. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Millions of workers to gain stronger unfair dismissal rights from Friday",
-          "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 08:44 GMT"
-    },
-    {
-      "headline": "Police Issue Warnings Over Viral Social Media Trends on High Streets",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Police forces across multiple towns and cities have announced plans to deploy patrols in response to organized viral youth gatherings known as 'mog battles'. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
-            }
-          ]
-        },
-        {
-          "text": "The trend involves large numbers of young people congregating in urban centers to participate in appearance-based competitions promoted via social media platforms and AI-generated flyers. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "Sky News UK — Police to patrol town centres where 'mog off' social media trend planned",
-          "url": "https://news.sky.com/story/suffolk-police-to-patrol-town-centres-where-mog-off-social-media-trend-planned-13628644"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
-          "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 08:44 GMT"
-    },
-    {
-      "headline": "Wildcats Breed Successfully in the English Countryside After a Century",
-      "topic": "Health & Science",
-      "public_impact": 30,
-      "scope": "UK Regional",
-      "region": "South West",
-      "paragraphs": [
-        {
-          "text": "Conservation efforts have reached a milestone as wildcats have bred in the English countryside for the first time in over a century. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
-            }
-          ]
-        },
-        {
-          "text": "Following a release of native animals by landowners near Bruton in Somerset, trail cameras captured evidence of kittens born in local woodlands. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "The Guardian UK — Wildcats breed in English countryside for first time in more than a century",
-          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 08:44 GMT"
     }
   ]
 };
