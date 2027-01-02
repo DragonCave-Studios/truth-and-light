@@ -1,5 +1,5 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "02 Jan 2027, 00:58 GMT",
+  "updated_gmt": "02 Jan 2027, 07:27 GMT",
   "articles": [
     {
       "headline": "US and Israeli Airstrikes Target Iran Amid Regional Escalation",
@@ -9,27 +9,27 @@ const FALLBACK_DATA = {
       "region": "All",
       "paragraphs": [
         {
-          "text": "The United States and Israel launched joint military airstrikes targeting Iran, prompting retaliatory missile responses and explosions across multiple cities including Tehran, Tel Aviv, and Jerusalem. ",
+          "text": "The United States and Israel launched a new series of military strikes targeting Iran, prompting retaliatory missile fire and raising tensions across the Middle East ",
           "cites": [
             {
               "id": "1",
               "type": "fact",
-              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+              "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
             },
             {
               "id": "2",
               "type": "fact",
-              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
             }
           ]
         },
         {
-          "text": "US President Donald Trump stated that the military action followed increasingly aggressive conduct by Iranian authorities, while domestic and international figures debated the future trajectory of the conflict. ",
+          "text": " while political figures in Washington pledged legislative efforts to constrain further military action ",
           "cites": [
             {
-              "id": "a",
+              "id": "b",
               "type": "claim",
-              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+              "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
             }
           ]
         }
@@ -37,24 +37,230 @@ const FALLBACK_DATA = {
       "verified_sources": [
         {
           "id": "1",
-          "label": "The Guardian — Middle East crisis live",
-          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+          "label": "The Guardian — US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
         },
         {
           "id": "2",
-          "label": "Al Jazeera World — US and Israel launch joint attack on Iran",
-          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+          "label": "Al Jazeera — US and Israel attack Iran again: What we know so far",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
         }
       ],
       "claim_sources": [
         {
           "id": "a",
-          "label": "The Guardian — Middle East crisis live",
-          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+          "label": "Al Jazeera — US-Israel strikes target Iran’s supreme leader and other officials",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports"
+        },
+        {
+          "id": "b",
+          "label": "Al Jazeera — Democrats pledge congressional push against new US-Israeli attacks on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran"
         }
       ],
       "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "02 Jan 2027, 00:58 GMT"
+      "published_gmt": "02 Jan 2027, 07:27 GMT"
+    },
+    {
+      "headline": "UK Energy Price Cap Rises Amid Cold Weather and Storm Conditions",
+      "topic": "Economy & Finance",
+      "public_impact": 92,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Domestic gas and electricity costs for millions of households across the United Kingdom increased following a 26% rise in the energy price cap ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        },
+        {
+          "text": "The tariff adjustment coincided with freezing temperatures and severe weather warnings brought by Storm Eric, prompting concerns over household expenditure during the winter months ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Energy bills rise for millions as price cap jumps by 26%",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News — Energy price cap jumps 26% - and may not fall for some time yet",
+          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 07:27 GMT"
+    },
+    {
+      "headline": "Storm Eric Brings Sub-Zero Temperatures and Met Office Warnings",
+      "topic": "Health & Science",
+      "public_impact": 75,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Wintry weather conditions associated with Storm Eric caused temperatures to drop significantly across parts of northern England and Scotland ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+            }
+          ]
+        },
+        {
+          "text": "The Met Office issued weather warnings for ice as overnight lows reached between -5C and -10C in rural locations ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Storm Eric brings snow and ice for parts of the UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News — Weather warnings for ice - and temperatures could fall to -10C",
+          "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 07:27 GMT"
+    },
+    {
+      "headline": "Murder Investigation Launched Following Fatal Incident in Leeds",
+      "topic": "Politics & Law",
+      "public_impact": 65,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "Police in West Yorkshire initiated a murder investigation after a young man was found fatally injured near Roundhay Park in Leeds during the early hours of New Year's Day ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        },
+        {
+          "text": "Law enforcement authorities confirmed that five individuals have been arrested in connection with the ongoing inquiry ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC England Regions — Five arrests after man fatally injured near park",
+          "url": "https://www.bbc.co.uk/news/articles/c6744qeq2v5lo"
+        },
+        {
+          "id": "2",
+          "label": "Sky News — Murder investigation after man dies in Leeds",
+          "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 07:27 GMT"
+    },
+    {
+      "headline": "Arrests Made Following Fatal New Year's Day Vehicle Collision",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 60,
+      "scope": "UK Regional",
+      "region": "Midlands",
+      "paragraphs": [
+        {
+          "text": "Police arrested five people following a road traffic collision involving a vehicle carrying multiple passengers during the early hours of New Year's Day ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"
+            }
+          ]
+        },
+        {
+          "text": "Emergency services attended the scene of the crash, which resulted in the death of a teenage passenger ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Teen dies after car carrying seven people crashes",
+          "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 07:27 GMT"
     },
     {
       "headline": "UK Energy Price Cap Increases by 26 Percent",
@@ -1094,243 +1300,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "01 Jan 2027, 03:22 GMT"
-    },
-    {
-      "headline": "Death of Mary Bell, convicted of child manslaughter in 1968",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Mary Bell, who was convicted of the manslaughter of two young boys in Newcastle upon Tyne in December 1968, has died. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/child-killer-mary-bell-dies-13628851"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-            }
-          ]
-        },
-        {
-          "text": "Bell was eleven years old at the time of the killings of Martin Brown and Brian Howe. Following her release from custody, she lived under anonymity provisions granted by the courts. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Child killer Mary Bell has died",
-          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Child killer Mary Bell dies",
-          "url": "https://news.sky.com/story/child-killer-mary-bell-dies-13628851"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Mary Bell, who killed two boys in 1968 when she was 11, dies",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 22:23 GMT"
-    },
-    {
-      "headline": "Severe weather alerts issued as Storm Eric approaches",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Meteorological authorities have issued warnings for snow, ice, and high winds across portions of the United Kingdom as Storm Eric arrives. Temperatures are anticipated to decline significantly, reaching lows of minus eight degrees Celsius in certain areas. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-            }
-          ]
-        },
-        {
-          "text": "Transport disruptions are expected as the system brings gale-force winds exceeding eighty miles per hour alongside wintry precipitation. Authorities advise the public to monitor local forecasts before traveling. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Storm Eric to bring snow and strong winds",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Warnings for snow, ice and wind as temperatures to drop",
-          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 22:23 GMT"
-    },
-    {
-      "headline": "Household energy bills projected to rise as winter support payments end",
-      "topic": "Economy & Finance",
-      "public_impact": 85,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Millions of households across Great Britain face increased energy costs following a hike in the price cap, which coincides with the expiration of government support payments. Energy consultancy forecasts indicate that bills will remain elevated after the adjustment. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
-            }
-          ]
-        },
-        {
-          "text": "Consumer advocates have urged utility customers to submit meter readings promptly to avoid estimated billing discrepancies ahead of the new tariff rates. Government officials have stated intentions to review market structures to address high consumer costs. ",
-          "cites": [
-            {
-              "id": "a",
-              "type": "claim",
-              "url": "https://news.sky.com/story/five-minute-task-to-do-before-2027-to-save-money-on-energy-bills-13628840"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Household energy bills forecast to fall in spring",
-          "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Millions of households face intolerable rise in energy bills",
-          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
-        }
-      ],
-      "claim_sources": [
-        {
-          "id": "a",
-          "label": "Sky News UK — Five-minute task to save on energy bills",
-          "url": "https://news.sky.com/story/five-minute-task-to-do-before-2027-to-save-money-on-energy-bills-13628840"
-        }
-      ],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 22:23 GMT"
-    },
-    {
-      "headline": "US state inquiry alleges Jeffrey Epstein trafficked British woman to New Mexico",
-      "topic": "Politics & Law",
-      "public_impact": 45,
-      "scope": "Global",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "A legislative commission in New Mexico has released findings alleging that Jeffrey Epstein trafficked a woman from Britain to his ranch in the state. The inquiry constitutes the first state-level legislative investigation concerning the late financier's operations. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
-            }
-          ]
-        },
-        {
-          "text": "The investigative report includes testimony referencing former associates and historical visits to the estate. Law enforcement bodies faced criticism within the document regarding past handling of related allegations. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — UK woman trafficked to Epstein ranch",
-          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Epstein trafficked woman from Britain to New Mexico",
-          "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Epstein allegedly trafficked woman from UK",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "31 Dec 2026, 22:23 GMT"
     }
   ]
 };
