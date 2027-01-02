@@ -1,6 +1,241 @@
 const FALLBACK_DATA = {
-  "updated_gmt": "02 Jan 2027, 07:27 GMT",
+  "updated_gmt": "02 Jan 2027, 14:55 GMT",
   "articles": [
+    {
+      "headline": "US and Israeli Airstrikes on Iran Trigger Regional Retaliation and Travel Disruption",
+      "topic": "Politics & Law",
+      "public_impact": 85,
+      "scope": "Global",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "United States and Israeli forces launched a series of military airstrikes targeting multiple locations across Iran, prompting immediate retaliatory missile and drone attacks from Tehran. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+            }
+          ]
+        },
+        {
+          "text": "The military escalation led to regional security incidents, including reported drone strikes targeting diplomatic compounds in Iraq and air defenses activating across neighboring states. ",
+          "cites": [
+            {
+              "id": "3",
+              "type": "fact",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks"
+            }
+          ]
+        },
+        {
+          "text": "Airlines cancelled numerous services connecting to and within the Middle East, leading to widespread disruptions for international passengers as transport warnings remained in place. ",
+          "cites": [
+            {
+              "id": "4",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "5",
+              "type": "fact",
+              "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "The Guardian — US-Israeli airstrikes provoke missile attacks by Iran on multiple targets",
+          "url": "https://www.theguardian.com/world/2027/jan/02/us-israel-airstrikes-missile-attacks-iran-donald-trump"
+        },
+        {
+          "id": "2",
+          "label": "Al Jazeera — US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks"
+        },
+        {
+          "id": "3",
+          "label": "Al Jazeera — Iraq’s US embassy targeted in Iranian drone attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks"
+        },
+        {
+          "id": "4",
+          "label": "BBC UK News — UK flights to Middle East disrupted as travel warnings issued",
+          "url": "https://www.bbc.co.uk/news/articles/cw77715y23r2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "5",
+          "label": "The Guardian — Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
+          "url": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 14:55 GMT"
+    },
+    {
+      "headline": "Cold Weather Warnings Issued Across the UK as Snow and Ice Cause Disruption",
+      "topic": "Transport & Infrastructure",
+      "public_impact": 70,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Meteorological authorities issued new yellow weather warnings for ice, sleet, and snow across various parts of the United Kingdom as low temperatures persisted. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+            }
+          ]
+        },
+        {
+          "text": "Forecasters warned that accumulated snowfall could reach up to 15 centimeters in specific regions, increasing the risk of hazardous travel conditions and local transport delays. ",
+          "cites": [
+            {
+              "id": "2",
+              "type": "fact",
+              "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — New snow and ice warnings issued as cold weather continues to grip UK",
+          "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "2",
+          "label": "Sky News UK — New weather warnings for ice and sleet as forecasters predict up to 15cm of snow",
+          "url": "https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 14:55 GMT"
+    },
+    {
+      "headline": "Police Arrest Seven Following Theft of Beagles from Research Site",
+      "topic": "Politics & Law",
+      "public_impact": 40,
+      "scope": "UK National",
+      "region": "All",
+      "paragraphs": [
+        {
+          "text": "Law enforcement officers detained seven individuals following the theft of 52 dogs from a commercial facility that breeds beagles for scientific research purposes. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "BBC UK News — Arrests after 52 dogs stolen from research site",
+          "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 14:55 GMT"
+    },
+    {
+      "headline": "Murder Investigation Launched After Man's Death in Leeds",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "Yorkshire",
+      "paragraphs": [
+        {
+          "text": "West Yorkshire Police initiated a murder investigation following the death of a man in Leeds. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        },
+        {
+          "text": "Detectives confirmed that five people have been arrested in connection with the incident as inquiries continue. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Murder investigation after man dies in Leeds",
+          "url": "https://news.sky.com/story/murder-investigation-after-man-dies-in-leeds-as-five-arrested-13629196"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 14:55 GMT"
+    },
+    {
+      "headline": "Murder Inquiry Opened Following Fatal Stabbing in London",
+      "topic": "Politics & Law",
+      "public_impact": 50,
+      "scope": "UK Regional",
+      "region": "London",
+      "paragraphs": [
+        {
+          "text": "A teenager appeared in court charged with the murder of a 17-year-old boy who was discovered with fatal stab wounds near a roundabout in London. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
+            }
+          ]
+        },
+        {
+          "text": "Metropolitan Police officers have continued gathering evidence and made further arrests as part of the ongoing homicide investigation. ",
+          "cites": [
+            {
+              "id": "1",
+              "type": "fact",
+              "url": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
+            }
+          ]
+        }
+      ],
+      "verified_sources": [
+        {
+          "id": "1",
+          "label": "Sky News UK — Teenager in court charged with murder of boy, 17, found stabbed",
+          "url": "https://news.sky.com/story/second-murder-arrest-after-boy-17-found-stabbed-in-london-13629079"
+        }
+      ],
+      "claim_sources": [],
+      "changelog": "Initial automated synthesis published. No corrections logged.",
+      "published_gmt": "02 Jan 2027, 14:55 GMT"
+    },
     {
       "headline": "US and Israeli Airstrikes Target Iran Amid Regional Escalation",
       "topic": "Politics & Law",
@@ -1045,261 +1280,6 @@ const FALLBACK_DATA = {
       "claim_sources": [],
       "changelog": "Initial automated synthesis published. No corrections logged.",
       "published_gmt": "01 Jan 2027, 11:56 GMT"
-    },
-    {
-      "headline": "Energy Price Cap Rises Across Great Britain",
-      "topic": "Economy & Finance",
-      "public_impact": 90,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Household energy bills for millions of consumers have increased following the implementation of a new energy price cap. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
-            }
-          ]
-        },
-        {
-          "text": "The adjustment represents a substantial upward shift in standard gas and electricity costs, though authorities have issued one-off financial relief payments to assist vulnerable households. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "3",
-              "type": "fact",
-              "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Energy bills rise for millions as new price cap kicks in",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Energy price cap jumps 26%",
-          "url": "https://news.sky.com/story/energy-price-cap-jumps-26-and-may-not-fall-for-some-time-yet-13628978"
-        },
-        {
-          "id": "3",
-          "label": "The Guardian UK — Millions of households in Great Britain face rise in energy bills",
-          "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "01 Jan 2027, 03:22 GMT"
-    },
-    {
-      "headline": "Lifelong Tobacco Sales Prohibition Takes Effect in the UK",
-      "topic": "Politics & Law",
-      "public_impact": 75,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Legislation aimed at creating a smoke-free generation has come into force, prohibiting the legal sale of tobacco products to individuals born on or after a specified date. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
-            }
-          ]
-        },
-        {
-          "text": "Under the new rules, anyone turning eighteen years of age from the implementation date forward will permanently be barred from purchasing conventional cigarettes legally. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Lifelong smoking ban for under-18s starts in UK",
-          "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Millions of Britons banned from ever buying tobacco from today",
-          "url": "https://news.sky.com/story/born-in-2009-youll-never-be-able-to-buy-tobacco-in-the-uk-13628967"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "01 Jan 2027, 03:22 GMT"
-    },
-    {
-      "headline": "Severe Weather Warnings Issued as Storm Conditions Approach",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 80,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Meteorological authorities have placed various regions under warnings for snow, ice, and high-velocity winds as inclement weather systems arrive. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-            }
-          ]
-        },
-        {
-          "text": "Transport networks and local infrastructure face potential disruptions due to low temperatures and strong gusts across parts of the country. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Storm warnings issued for parts of UK",
-          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Warnings for snow, ice and wind as temperatures drop",
-          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "01 Jan 2027, 03:22 GMT"
-    },
-    {
-      "headline": "Death Reported of Notorious Historical Figure Mary Bell",
-      "topic": "Politics & Law",
-      "public_impact": 40,
-      "scope": "UK National",
-      "region": "All",
-      "paragraphs": [
-        {
-          "text": "Mary Bell, convicted in 1968 for the manslaughter of two young children in Newcastle upon Tyne, has died at the age of sixty-nine. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-            }
-          ]
-        },
-        {
-          "text": "Her case remains a significant point of reference in British legal history regarding juvenile offenders and subsequent protective anonymity measures. ",
-          "cites": [
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC UK News — Child killer Mary Bell has died",
-          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "The Guardian UK — Mary Bell dies",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "01 Jan 2027, 03:22 GMT"
-    },
-    {
-      "headline": "Fatal Vehicle Collision Involves Car and Bus in Dudley",
-      "topic": "Transport & Infrastructure",
-      "public_impact": 65,
-      "scope": "UK Regional",
-      "region": "Midlands",
-      "paragraphs": [
-        {
-          "text": "A seventeen-year-old motorist has died and multiple individuals have sustained serious injuries following a collision between a car and a bus. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-            },
-            {
-              "id": "2",
-              "type": "fact",
-              "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
-            }
-          ]
-        },
-        {
-          "text": "Emergency services responded to the scene to transport several injured passengers and another teenager to hospital for urgent medical care. ",
-          "cites": [
-            {
-              "id": "1",
-              "type": "fact",
-              "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-            }
-          ]
-        }
-      ],
-      "verified_sources": [
-        {
-          "id": "1",
-          "label": "BBC England Regions — Teen dead and eight hurt after car crashes with bus",
-          "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "2",
-          "label": "Sky News UK — Teenage driver dead and eight people in hospital after car and bus crash",
-          "url": "https://news.sky.com/story/teenage-driver-dead-and-eight-people-in-hospital-after-car-and-bus-crash-in-dudley-13628924"
-        }
-      ],
-      "claim_sources": [],
-      "changelog": "Initial automated synthesis published. No corrections logged.",
-      "published_gmt": "01 Jan 2027, 03:22 GMT"
     }
   ]
 };
